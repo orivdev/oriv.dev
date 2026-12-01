@@ -6,6 +6,16 @@
     <description>Updates for Oriv Pulse.</description>
     <language>en</language>
     <item>
+      <title>Oriv Pulse 1.1.0</title>
+      <pubDate>Tue, 01 Dec 2026 15:46:49 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/pulse/releases/tag/v1.1.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Release notes in the update window.&lt;/strong&gt; When an update is available, Pulse shows what's new in it instead of loading its GitHub page.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Animations match Oriv Browser.&lt;/strong&gt; The selection bar and notices use the same, slightly quicker timing as Oriv, and with Reduce Motion on, they cross-fade.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Built on OrivKit.&lt;/strong&gt; Pulse now shares its design scale and its release process with Oriv Browser.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Correction:&lt;/strong&gt; site names for Oriv Browser tabs need Oriv 0.30.5 or later, not 0.30.4 as the 1.0.1 notes said.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/pulse/releases/download/v1.1.0/OrivPulse-1.1.0.dmg" length="4598754" type="application/octet-stream" sparkle:edSignature="/dwJ2rpebKOce8hrGQgo5ifs/r5eOsvkkeafkZq7V8aoHUpCmepXTnhiKTIS+Xe6muC/nCZvrDCpno3PZeTeCA==" />
+    </item>
+    <item>
       <title>Oriv Pulse 1.0.1</title>
       <pubDate>Mon, 30 Nov 2026 15:50:12 GMT</pubDate>
       <sparkle:version>2</sparkle:version>

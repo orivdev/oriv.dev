@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.7</title>
+      <pubDate>Wed, 02 Dec 2026 23:42:52 GMT</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>0.30.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.7</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Failed downloads can be resumed or retried.&lt;/strong&gt; A download that stops partway shows Resume in Downloads, even after you close the tab it came from. If the server can't continue it, Retry starts it again and saves it to the same place.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads continue after a network drop.&lt;/strong&gt; When the connection fails during a download, Oriv resumes it on its own a few seconds later, and if you're offline, it waits until you're back online. A download you pause yourself stays paused.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads continue after you quit.&lt;/strong&gt; Quitting Oriv pauses downloads in progress, and they continue when you next open it. If Oriv can no longer save to the folder you chose, the finished download asks where to save it. Private downloads stop when you quit and leave nothing behind.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On iPhone,&lt;/strong&gt; Downloads also shows Resume and Retry for downloads that stopped, and downloads interrupted while Oriv was in the background continue when you return to it.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.7/Oriv-0.30.7-macOS.dmg" length="13596123" type="application/octet-stream" sparkle:edSignature="16Ya0mqH3ERQEk3QKLEtZrs35nF24tpyaN9grKk4no61rfyuSpPVu2WXb6jijwjYqBhXcH2i3nFNbC+wYWyPCw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.6</title>
       <pubDate>Wed, 02 Dec 2026 06:56:27 GMT</pubDate>
       <sparkle:version>57</sparkle:version>

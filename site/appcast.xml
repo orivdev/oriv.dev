@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.6</title>
+      <pubDate>Wed, 02 Dec 2026 06:56:27 GMT</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.30.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.6</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The downloads icon shows progress.&lt;/strong&gt; While files download, a ring around the icon in the sidebar and toolbar fills as they progress, and a checkmark shows briefly when the last one is saved. With Reduce Motion, the icon changes without moving.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More profile icons, including emoji.&lt;/strong&gt; Choose from 45 symbols, or type or pick any emoji, in Profiles. The sidebar shows each profile's icon in its color instead of a dot. Older versions of Oriv, and devices not yet updated, keep showing the profile's previous symbol.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixes:&lt;/strong&gt;&lt;ul&gt;&lt;li&gt;Oriv no longer quits when a link downloads a file such as a PDF, or when you change a site's privacy settings. Changing cookie-consent or YouTube protection for a page also no longer switches off Oriv's other page features in that tab, such as password field detection.&lt;/li&gt;&lt;li&gt;Returning to a tab, with a shortcut, by clicking it or after closing another tab, gives its page keyboard focus again, so you can keep typing in the field you were using.&lt;/li&gt;&lt;li&gt;The tab list's scroll bar is thinner and sits in the sidebar's margin, so it no longer covers tab titles or close buttons.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.6/Oriv-0.30.6-macOS.dmg" length="13529556" type="application/octet-stream" sparkle:edSignature="r9HYB6AVh2NXkTJaXa2ANkNFoEqK61FGVJ1KHtKZJcEMG0pJwE0PsAcRcpZA0ZsgpS5vHOVaYN1p1IOwAZRECQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.5</title>
       <pubDate>Wed, 02 Dec 2026 02:30:54 GMT</pubDate>
       <sparkle:version>56</sparkle:version>

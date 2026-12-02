@@ -6,6 +6,16 @@
     <description>Updates for Oriv Pulse.</description>
     <language>en</language>
     <item>
+      <title>Oriv Pulse 1.1.1</title>
+      <pubDate>Wed, 02 Dec 2026 03:39:10 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/pulse/releases/tag/v1.1.1</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Helper processes say what they do.&lt;/strong&gt; Processes that macOS and WebKit start for an app, such as &lt;code&gt;com.apple.WebKit.GPU&lt;/code&gt;, now have a plain description: Web page, Web networking, Web graphics and media, macOS audio helper, or macOS helper.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oriv's other web processes are explained.&lt;/strong&gt; A web process Oriv doesn't list is labelled "No website: start page, private tab or spare". Private tabs are still never shared.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/pulse/releases/download/v1.1.1/OrivPulse-1.1.1.dmg" length="4599974" type="application/octet-stream" sparkle:edSignature="ujOrlQLnFvdDqTY4F0s1Ncf+7sUo3dy+NOrQME0lEXhNLmrLPpxWyqCNxkUWAPwRUmkgdpB9ihGXXR0d+GUZAg==" />
+    </item>
+    <item>
       <title>Oriv Pulse 1.1.0</title>
       <pubDate>Tue, 01 Dec 2026 15:46:49 GMT</pubDate>
       <sparkle:version>3</sparkle:version>

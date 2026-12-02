@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.5</title>
+      <pubDate>Wed, 02 Dec 2026 02:30:54 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>0.30.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.5</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Pulse shows which site each Oriv process is running.&lt;/strong&gt; While Oriv Pulse is open on the same Mac, its "Oriv Web Content" processes are labelled with their sites, such as github.com, so you can see which tab is using CPU or memory. Private tabs are never included, and nothing leaves your Mac. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.5/docs/privacy.md#oriv-pulse-mac"&gt;privacy&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Release notes in the update window.&lt;/strong&gt; When an update is available, Oriv shows what's new in it instead of loading its GitHub page.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.5/Oriv-0.30.5-macOS.dmg" length="13454160" type="application/octet-stream" sparkle:edSignature="0DNMN5c4sv6hcoxcSO6u7GtOZUjwKn/Q1888yRsUUpq7cFvhRtE2cECwN/+AO9epEDwG8VbE1eBF9KS+sNl3AQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.4</title>
       <pubDate>Mon, 30 Nov 2026 15:47:31 GMT</pubDate>
       <sparkle:version>55</sparkle:version>

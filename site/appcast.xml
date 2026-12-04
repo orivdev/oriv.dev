@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.10</title>
+      <pubDate>Fri, 04 Dec 2026 17:15:06 GMT</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>0.30.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.10</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Links open next to their page.&lt;/strong&gt; A tab you open from a page, with Open in New Tab, Open in Background, ⌘-click, a link that opens a new window, or Duplicate, now goes right after that page instead of at the end. Links opened one after another stay in the order you opened them. New Tab still adds a tab at the end.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fewer close confirmations on Mac.&lt;/strong&gt; Oriv now asks before closing a tab only while the page holds text you typed and haven't sent, such as a comment, an email or a filled-in form. Search boxes, filters, passwords, checkboxes and menus no longer trigger it, and once the text is sent, deleted or cleared by the site, the tab closes without asking. Quitting Oriv follows the same rule.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.10/Oriv-0.30.10-macOS.dmg" length="13680069" type="application/octet-stream" sparkle:edSignature="Linzq0q89F0dodbJfuLpbN7UOTG75DmXQxziRvsBi/JGGOeeKeSeRjnPm5eM9ybBmiG0M8rP/ya76WdrdTKbAA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.9</title>
       <pubDate>Fri, 04 Dec 2026 10:46:24 GMT</pubDate>
       <sparkle:version>60</sparkle:version>

@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.9</title>
+      <pubDate>Fri, 04 Dec 2026 10:46:24 GMT</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>0.30.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.9</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Inspect Oriv's pages with Safari's Web Inspector.&lt;/strong&gt; Turn on &lt;strong&gt;Allow Web Inspector&lt;/strong&gt; in Settings → General → Developer on Mac, or Settings → Developer on iPhone, and Safari's Develop menu can inspect pages open in Oriv: on the same Mac, or on a Mac your iPhone is connected to. It's off by default, applies to every profile on the device and is never synced. Private tabs are never inspectable. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.9/docs/privacy.md#developer-tools"&gt;privacy&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A Develop menu on Mac.&lt;/strong&gt; While Allow Web Inspector is on, the Develop menu offers Show Page Source (⌥⌘U), Empty Caches (⌥⌘E), Disable JavaScript and User Agent. Each applies to the selected tab until you close it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On iPhone,&lt;/strong&gt; the page menu adds Request Desktop Website, and View Page Source while Allow Web Inspector is on.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.9/Oriv-0.30.9-macOS.dmg" length="13674521" type="application/octet-stream" sparkle:edSignature="gg172M2kERABOq2wyL7GFLRFnexXQjZck7Y7LKxdCdbyoB9Dckll/eizpk6EyWTFbp1JS31kn9wbkYO1NGBVDw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.8</title>
       <pubDate>Thu, 03 Dec 2026 16:29:14 GMT</pubDate>
       <sparkle:version>59</sparkle:version>

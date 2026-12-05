@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.11</title>
+      <pubDate>Sat, 05 Dec 2026 15:43:42 GMT</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>0.30.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.11</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Closing a tab goes back to the page it came from.&lt;/strong&gt; If you open a link in a new tab, or switch straight to a tab a page opened in the background, closing it returns you to that page, and on up through a chain of links. If you visited another tab first, Oriv selects the neighbouring tab as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Close Other Tabs and Close Tabs to the Right ask less on Mac.&lt;/strong&gt; They close straight away unless something couldn't be reopened: a page with text you typed and haven't sent, more than one private tab, or more tabs than Recently Closed keeps (20). The items are dimmed when there's nothing to close.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Closing a private tab on iPhone no longer asks,&lt;/strong&gt; unless it holds text you typed and haven't sent. Closing several private tabs at once, and Close All, still ask.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.11/Oriv-0.30.11-macOS.dmg" length="13699283" type="application/octet-stream" sparkle:edSignature="6c9vkcYxuPuwUtNZC/F7lRv7rsnTLrB9C+P4/t49WInoJMH6PoBJPG4MRd0/RZ4SIwOELmpStU/69ueJgMwxAw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.10</title>
       <pubDate>Fri, 04 Dec 2026 17:15:06 GMT</pubDate>
       <sparkle:version>61</sparkle:version>

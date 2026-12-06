@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.16</title>
+      <pubDate>Sun, 06 Dec 2026 22:08:56 GMT</pubDate>
+      <sparkle:version>67</sparkle:version>
+      <sparkle:shortVersionString>0.30.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.16</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;⌘T opens a command bar on Mac.&lt;/strong&gt; ⌘T, and the sidebar's new-tab button, now open a floating bar instead of a blank tab, and Esc closes it without leaving a tab behind. It lists your recent tabs straight away. Type to find open tabs, bookmarks, history and Oriv's own commands, such as Reopen Closed Tab, Read Page Text, Copy Link, Downloads, Clear Browsing Data or switching profile, to go to an address, or to search. Press Tab after a site keyword, such as yt, wiki, gh or maps, to search that site. Return opens the selected item, and ⌘Return opens it in a background tab. In a private window the bar stays private and shows no history or bookmarks. Open Start Page is a command in the bar. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.16/docs/keyboard-shortcuts.md#command-bar-mac"&gt;keyboard shortcuts&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.16/Oriv-0.30.16-macOS.dmg" length="14119603" type="application/octet-stream" sparkle:edSignature="9NQgfYJxLxsfNz/wvHJbe3vAYafVaYfzCU0esmEj437y0UU/gzKFAyMYZW1TtgipvEXFad57izRdvu7vE0WTDA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.15</title>
       <pubDate>Sun, 06 Dec 2026 19:14:32 GMT</pubDate>
       <sparkle:version>66</sparkle:version>

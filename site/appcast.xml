@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.14</title>
+      <pubDate>Sun, 06 Dec 2026 16:39:05 GMT</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>0.30.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.14</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Profiles show as emoji tiles on Mac.&lt;/strong&gt; The row of profiles at the bottom of the sidebar now shows each profile's emoji in full colour, in a larger tile, with the current profile on a rounded square. Click one to switch. The profile icon picker opens on a grid of emoji, with Oriv's symbols below, and a new profile starts with an emoji no other profile uses. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.14/docs/profiles.md"&gt;profiles&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.14/Oriv-0.30.14-macOS.dmg" length="13761706" type="application/octet-stream" sparkle:edSignature="rgkI+awF3gFRB9Wo9v/CZydkmqF09U3X6U19RHH/shDZcUZsW0ANDfio+fMLDFt21I6C18aXrBGxDF2AmbMRBQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.13</title>
       <pubDate>Sun, 06 Dec 2026 12:30:30 GMT</pubDate>
       <sparkle:version>64</sparkle:version>

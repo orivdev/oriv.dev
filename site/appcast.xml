@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.13</title>
+      <pubDate>Sun, 06 Dec 2026 12:30:30 GMT</pubDate>
+      <sparkle:version>64</sparkle:version>
+      <sparkle:shortVersionString>0.30.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.13</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Find in Page on Mac works like Safari and Chrome.&lt;/strong&gt; Every match is highlighted as you type, the current one stands out, and the find bar shows where you are, as in "3 of 12". Typing more of a word stays on the match you're at. Return and Shift-Return, or ⌘G and ⇧⌘G, go to the next and previous match, and ⌘E finds the text you've selected. Escape closes the find bar and removes the highlights, from the find field or from the page (unless the page uses Escape itself), and ⌘F brings back your last search with its text selected. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.13/docs/keyboard-shortcuts.md"&gt;keyboard shortcuts&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.13/Oriv-0.30.13-macOS.dmg" length="13738989" type="application/octet-stream" sparkle:edSignature="i5HchN0dZLQHt+g5p4XBY5WhQNYdWBr4KIu0KDG5A3yoquU/ewQGY7Eehh4M9bnEAjhsMMwdZZdOxRn+EE1IBQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.12</title>
       <pubDate>Sun, 06 Dec 2026 02:47:19 GMT</pubDate>
       <sparkle:version>63</sparkle:version>

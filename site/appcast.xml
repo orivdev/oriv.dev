@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.15</title>
+      <pubDate>Sun, 06 Dec 2026 19:14:32 GMT</pubDate>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>0.30.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.15</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Each Mac profile has its own look.&lt;/strong&gt; Settings → Appearance → Look, and the Profiles editor, now set each profile's window style (Glass or Flat), its color (13 colors, the profile's own color, or any color you pick), an optional second color the window blends into, and how see-through it is. Low see-through settings lighten the sidebar glass; higher ones let your blurred desktop show through the window. A live preview shows the result. Custom colors keep text as readable as the built-in ones. Your old Glass opacity setting carries over, and Black, Reduce Transparency and Increase Contrast still use an opaque window. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.15/docs/appearance.md#mac-profile-look"&gt;appearance&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.15/Oriv-0.30.15-macOS.dmg" length="13857354" type="application/octet-stream" sparkle:edSignature="P5b9gqO970LfrYcJTpTVyZxIacMMsuGeKAuU+rl+Yxieej/eWcJGnnXz4HJx3UqaYPUWyRgDuTKeDqDB6qN2Cg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.14</title>
       <pubDate>Sun, 06 Dec 2026 16:39:05 GMT</pubDate>
       <sparkle:version>65</sparkle:version>

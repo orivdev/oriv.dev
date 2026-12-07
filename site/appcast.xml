@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.17</title>
+      <pubDate>Mon, 07 Dec 2026 00:09:03 GMT</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>0.30.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.17</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;⌃Tab switches tabs in the order you last used them on Mac.&lt;/strong&gt; A quick Control-Tab goes back to the previous tab, and pressing it again returns. Hold Control and press Tab again, or keep holding for a moment, to see your tabs most recent first: Tab, Shift-Tab and the arrow keys move, letting go of Control switches, and Escape cancels. Tabs you haven't opened since Oriv started follow in sidebar order. To keep the old behaviour, choose Sidebar order in Settings → General → Sidebar and gestures → Control-Tab order. ⌘⇧] and ⌘⇧&lt;a href="https://github.com/orivdev/browser/blob/v0.30.17/docs/keyboard-shortcuts.md#ctrltab-mac"&gt; still follow sidebar order. See [keyboard shortcuts&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.17/Oriv-0.30.17-macOS.dmg" length="14225400" type="application/octet-stream" sparkle:edSignature="7VpGbPjvAj48EO4AFZyJYrWRw0ujYwJkNA3cXHrQ/jZve3mMydMEuDdq3Wn/2UJWuh2RAj366Cg9uN4bkQb/Cw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.16</title>
       <pubDate>Sun, 06 Dec 2026 22:08:56 GMT</pubDate>
       <sparkle:version>67</sparkle:version>

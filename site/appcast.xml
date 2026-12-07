@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.18</title>
+      <pubDate>Mon, 07 Dec 2026 03:10:50 GMT</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.30.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.18</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv can archive tabs you haven't used for a while on Mac.&lt;/strong&gt; It's off until you choose a time in Settings → General → Tabs → Archive unused tabs: 12 hours, 1 day, 1 week or 30 days. Tabs left unused that long close on their own. Pinned and private tabs, the tab you're on, and tabs playing audio, using the camera, microphone or screen, downloading, or holding text you haven't sent stay open. Find archived tabs in ⌘T, where Return reopens one, or in Library → Archived Tabs, where you can also remove them or clear the archive. Archived tabs stay on this Mac, aren't synced, and are cleared with your history. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.18/docs/tab-switching.md#auto-archive-mac"&gt;tab switching&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Control-Tab order is now in Settings → General → Tabs.&lt;/strong&gt; 0.30.17's notes pointed to General, but the setting was under Appearance; it now lives where they said, next to Archive unused tabs.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.18/Oriv-0.30.18-macOS.dmg" length="14301721" type="application/octet-stream" sparkle:edSignature="yN1ca0soWHVADEsigyQO9UFjysg/7q9bzofOxGDeOXEthFe6Vy65zRlVACJt+mzdekPFi0vsb+xu1pM5SiYeBA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.17</title>
       <pubDate>Mon, 07 Dec 2026 00:09:03 GMT</pubDate>
       <sparkle:version>68</sparkle:version>

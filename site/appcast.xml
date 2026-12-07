@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.19</title>
+      <pubDate>Mon, 07 Dec 2026 07:29:38 GMT</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>0.30.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.19</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Split view shows two tabs side by side on Mac.&lt;/strong&gt; Press ⌥⌘\\ (View → Split View with New Tab) to open a new tab beside the one you're on, choose Open in Split View on a tab in the sidebar, or Open Link in Split View on a link. Click a pane to work in it: the address bar, Back and Forward, Find in Page and the page menu follow the focused pane, marked by a short bar along its top edge. Drag the divider to resize, or double-click it for equal widths. Selecting either tab shows both, and the sidebar marks which side each is on. The toolbar's Split View menu swaps panes, equalizes them, closes either side or separates them, as does ⌥⌘\\ again. In a narrow window only the focused pane shows. Pairs of regular tabs are saved with your session on this Mac. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.19/docs/tab-switching.md#split-view-mac"&gt;tab switching&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.19/Oriv-0.30.19-macOS.dmg" length="14454192" type="application/octet-stream" sparkle:edSignature="y0wMVlICQK2rpdto0mDDCGUs8et2+83WHbIaBDKCZMSulL14CwUdS2Jeoq5pyPtgJpbmcZxvcVDndjPmFK3lCg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.18</title>
       <pubDate>Mon, 07 Dec 2026 03:10:50 GMT</pubDate>
       <sparkle:version>69</sparkle:version>

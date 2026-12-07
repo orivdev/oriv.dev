@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.20</title>
+      <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
+      <sparkle:version>71</sparkle:version>
+      <sparkle:shortVersionString>0.30.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.20</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Drag a tab onto the page to open Split View on Mac.&lt;/strong&gt; Drag a tab from the sidebar over the page and the half it would open in lights up; drop it to show it on that side of the current tab. With a split on screen, dropping on a side replaces that pane, and dragging one pane's tab to the other side swaps them. Private and regular tabs can't share a split, and a window too narrow for two panes says so. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.20/docs/tab-switching.md#split-view-mac"&gt;tab switching&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Smaller profile tiles that fit the sidebar.&lt;/strong&gt; The profiles at the bottom of the sidebar are smaller, the current one sits on a light square, and the others are slightly dimmed until you point at them. A few profiles sit spaced apart; with more, the gaps shrink to fit the sidebar's width, and when they don't fit the row scrolls, with its edge fading while more profiles are out of view.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.20/Oriv-0.30.20-macOS.dmg" length="14512442" type="application/octet-stream" sparkle:edSignature="ZRIHa7SzN+hzRt7wA0a6eaInOKfxHWnSQVxIMyYogpCF+QHXaba8rfmQ8/Z/0V53iU00wlwjdJwaLxd2gC64CA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.19</title>
       <pubDate>Mon, 07 Dec 2026 07:29:38 GMT</pubDate>
       <sparkle:version>70</sparkle:version>

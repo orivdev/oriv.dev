@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.22</title>
+      <pubDate>Tue, 15 Dec 2026 11:22:15 GMT</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>0.30.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.22</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Ad blocking stays off on streaming services that act against it.&lt;/strong&gt; JioHotstar can lock an account for "unusual activity" when its player sees blocked ads or missing playback reports. Oriv blocked one of those reports even in Balanced mode. Oriv now leaves ad and tracker blocking off on a built-in list of streaming and music services: JioHotstar, Netflix, Prime Video, Disney+, Hulu, Max, Peacock, Paramount+, Crunchyroll, SonyLIV, ZEE5, JioCinema, Sun NXT, aha and Spotify. Your other protections stay on. Site Privacy says why blocking is off and lets you turn it back on for that site; &lt;strong&gt;Reset Site Protections&lt;/strong&gt; restores the default. Settings → Privacy → &lt;strong&gt;Allow ads on streaming services&lt;/strong&gt; turns the whole list off. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.22/docs/ad-blocking.md#streaming-services"&gt;ad blocking&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.22/Oriv-0.30.22-macOS.dmg" length="14577114" type="application/octet-stream" sparkle:edSignature="0cxpc0AIj+Xrl8KbNbDQI74OLvdIgyRnoD9XVlkzjsnVRaMBrIKXU2fBQts88aCbueQUlG68sw4g+FFd2UgoCg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.21</title>
       <pubDate>Tue, 08 Dec 2026 06:40:16 GMT</pubDate>
       <sparkle:version>72</sparkle:version>

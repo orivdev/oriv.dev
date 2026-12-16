@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.24</title>
+      <pubDate>Wed, 16 Dec 2026 10:44:21 GMT</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>0.30.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.24</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A Passwords window for Oriv Passwords (beta, Mac).&lt;/strong&gt; Open it from &lt;strong&gt;Library → Passwords…&lt;/strong&gt; or &lt;strong&gt;Settings → Passwords → Open Passwords…&lt;/strong&gt;. It unlocks with Touch ID or your Mac password, and locks again when you close it, lock the screen, put the Mac to sleep, or leave Oriv in the background for 5 minutes.&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Find and see logins:&lt;/strong&gt; search by title, user name or website. Showing or copying a password needs a fresh Touch ID check after a minute, and copied passwords are cleared from the clipboard after 90 seconds.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Edit and add:&lt;/strong&gt; change a login's title, user name, password, websites and notes, or add logins and secure notes. Replaced passwords move to the login's &lt;strong&gt;Password History&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Delete with Undo:&lt;/strong&gt; deleted items wait 30 days in Recently Deleted.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Import your passwords&lt;/strong&gt; from Apple Passwords, Chrome, Edge, Brave, Firefox or Bitwarden (CSV, or Bitwarden JSON without encryption). Oriv shows what it found before saving anything, lets you choose which password wins when a login differs, and offers to move the unencrypted export file to the Trash afterwards. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.24/docs/oriv-passwords.md#the-passwords-window"&gt;Oriv Passwords&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.24/Oriv-0.30.24-macOS.dmg" length="15733071" type="application/octet-stream" sparkle:edSignature="Z8zo/SYGMK0xtqn9buJ31jPp/cw/fwleTkn9VcigN8L5dLmhKu3RV5omqxvbER1ddjEDnQGApA+ardVQebZMBw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.23</title>
       <pubDate>Wed, 16 Dec 2026 04:41:28 GMT</pubDate>
       <sparkle:version>74</sparkle:version>

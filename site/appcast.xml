@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.26</title>
+      <pubDate>Wed, 16 Dec 2026 18:06:35 GMT</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>0.30.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.26</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords moves to storage its AutoFill extension can share.&lt;/strong&gt; Nothing to do: at launch, Oriv moves your passwords and this Mac's key into a place only Oriv and its upcoming AutoFill extension can open. The key moves first, and the passwords follow once it's safely in place. This prepares Oriv to fill passwords in Safari and other apps.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer iCloud sync messages.&lt;/strong&gt; When Oriv Passwords can't sync, the message now ends with iCloud's error number. Settings says &lt;strong&gt;Synced with iCloud&lt;/strong&gt; only while sync is working.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.26/Oriv-0.30.26-macOS.dmg" length="15759386" type="application/octet-stream" sparkle:edSignature="k4xkOOUwtB9i0dOE0JF9axQTT7OxEKd0QF80P+/kobfgopyFvE1HxJhLkQgmaYm6iinNM9pSqDtSbhg6HFnzCQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.25</title>
       <pubDate>Wed, 16 Dec 2026 12:28:29 GMT</pubDate>
       <sparkle:version>76</sparkle:version>

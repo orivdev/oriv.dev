@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.25</title>
+      <pubDate>Wed, 16 Dec 2026 12:28:29 GMT</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>0.30.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.25</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords on iPhone (beta).&lt;/strong&gt; Turn it on in &lt;strong&gt;Settings → Passwords → Save and fill passwords with Oriv&lt;/strong&gt;. It's off by default, and it uses the same encrypted passwords as your Mac through iCloud where sync is available.&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Fill:&lt;/strong&gt; tap a username or password field and your saved logins for that site appear above the keyboard. Tap one, then confirm with Face ID or your passcode.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save:&lt;/strong&gt; after you sign in, a card asks to save the password, or to update it if you changed it. Swipe it down for Not Now, or choose &lt;strong&gt;Never for This Website&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Strong passwords:&lt;/strong&gt; sign-up forms offer &lt;strong&gt;Use Strong Password&lt;/strong&gt;, and Oriv saves the login right away. Private tabs can fill but never save.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Passwords screen:&lt;/strong&gt; open it from &lt;strong&gt;Library → Passwords&lt;/strong&gt;. It asks for Face ID, hides itself in the app switcher and locks when Oriv goes to the background. Search, see and copy passwords, edit, add logins and secure notes, delete with Undo, or import from another password manager. Copied passwords stay on the iPhone and are cleared after 90 seconds.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Apple Passwords&lt;/strong&gt; AutoFill still works through the key above the keyboard. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.25/docs/oriv-passwords.md#using-it-on-iphone"&gt;Oriv Passwords&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mac:&lt;/strong&gt; the save card's button now reads &lt;strong&gt;Never for This Website&lt;/strong&gt;, as on iPhone.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.25/Oriv-0.30.25-macOS.dmg" length="15754144" type="application/octet-stream" sparkle:edSignature="FLohpHCRIio7PFa/ABHAcKtyYGZe2DppGg0gw1iJPXZ+RhEt/+fy88eoa8Kvaqhli7iEhudvP2cdhYbUHe3gBg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.24</title>
       <pubDate>Wed, 16 Dec 2026 10:44:21 GMT</pubDate>
       <sparkle:version>75</sparkle:version>

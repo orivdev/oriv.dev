@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.23</title>
+      <pubDate>Wed, 16 Dec 2026 04:41:28 GMT</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>0.30.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.23</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords, Oriv's own password manager (beta, Mac).&lt;/strong&gt; Turn it on in Settings → Passwords → &lt;strong&gt;Save and fill passwords with Oriv&lt;/strong&gt;. It's off by default.&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Save:&lt;/strong&gt; after you sign in, Oriv offers to save the password, or to update it if you changed it. Sign-ins where the username and password are on separate pages are saved as one login.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fill:&lt;/strong&gt; click a username or password field and your saved logins for that site appear under it. Pick one, then confirm with Touch ID or your Mac password.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Strong passwords:&lt;/strong&gt; sign-up forms offer &lt;strong&gt;Use Strong Password&lt;/strong&gt;, and Oriv saves the login right away.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Encryption and iCloud:&lt;/strong&gt; passwords are encrypted on your Mac. Where iCloud sync is available, they're kept in your iCloud, and a one-time recovery key protects them if you lose all your devices. Until then they stay on your Mac.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Private tabs&lt;/strong&gt; can fill but never save.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Apple Passwords:&lt;/strong&gt; the toolbar key and ⌥⇧⌘P still hand over to Apple Passwords on sites where Oriv has nothing saved. See &lt;a href="https://github.com/orivdev/browser/blob/v0.30.23/docs/oriv-passwords.md"&gt;Oriv Passwords&lt;/a&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.23/Oriv-0.30.23-macOS.dmg" length="15211450" type="application/octet-stream" sparkle:edSignature="nq6xBgvN6PZgLoVlMfBZsJ4ddlxU1Rbl6bN/8Tkw3JRb9OwfVl2ynSAK8CBmVy5qs/17aumy2DbVdaOEcSgjBw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.22</title>
       <pubDate>Tue, 15 Dec 2026 11:22:15 GMT</pubDate>
       <sparkle:version>73</sparkle:version>

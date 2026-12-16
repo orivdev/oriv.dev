@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.27</title>
+      <pubDate>Wed, 16 Dec 2026 20:58:54 GMT</pubDate>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>0.30.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.27</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords in Safari and other apps on iPhone.&lt;/strong&gt; Oriv can now fill your passwords outside Oriv, like Apple Passwords does. In Oriv, open &lt;strong&gt;Settings → Passwords&lt;/strong&gt; and tap &lt;strong&gt;Turn On&lt;/strong&gt; next to &lt;strong&gt;Use in Other Apps&lt;/strong&gt;, or choose Oriv in the iPhone's &lt;strong&gt;Settings → General → AutoFill &amp;amp; Passwords&lt;/strong&gt;.&lt;ul&gt;&lt;li&gt;Tap a login field in Safari or an app, and your Oriv logins for that website appear above the keyboard. Every fill asks for Face ID, Touch ID or your passcode.&lt;/li&gt;&lt;li&gt;Tap the key above the keyboard and choose Oriv to see all your logins. A login saved for a different website asks before it fills.&lt;/li&gt;&lt;li&gt;iOS sees only websites and user names. Passwords stay in Oriv's encrypted vault until you pick one, and nothing fills while Oriv Passwords is off.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.27/Oriv-0.30.27-macOS.dmg" length="15781909" type="application/octet-stream" sparkle:edSignature="ty95OCje/jSL4jOaLvhxR0gG3mIK8oIPLwEUF8w6uOQ84a1CoC1WYtUvivJmh8e94Edmexo2oxXK5cVlKh+fCg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.26</title>
       <pubDate>Wed, 16 Dec 2026 18:06:35 GMT</pubDate>
       <sparkle:version>77</sparkle:version>

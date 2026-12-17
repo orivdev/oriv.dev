@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.29</title>
+      <pubDate>Thu, 17 Dec 2026 05:01:55 GMT</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>0.30.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.29</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Security recommendations in Oriv Passwords.&lt;/strong&gt; Open &lt;strong&gt;Security&lt;/strong&gt; at the top of the Passwords window (Mac) or screen (iPhone) to see logins whose password is weak or used on more than one login. Each one explains the risk, with &lt;strong&gt;Change Password on Website&lt;/strong&gt; to go straight to the site's password page, and &lt;strong&gt;Hide Warning&lt;/strong&gt; if you've decided it's fine.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Detect compromised passwords (optional).&lt;/strong&gt; Turn on &lt;strong&gt;Detect Compromised Passwords&lt;/strong&gt; in Security, and Oriv checks your passwords against known data leaks from Have I Been Pwned. Your passwords and websites never leave your device: Oriv sends only the first 5 characters of each password's one-way hash, which thousands of passwords share, and looks for matches itself.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Verification codes in Oriv Passwords.&lt;/strong&gt; Edit a login and paste the site's setup key or &lt;code&gt;otpauth://&lt;/code&gt; link into &lt;strong&gt;Verification Code&lt;/strong&gt;. Oriv shows the current code with a countdown, fills it on the site's code field after Touch ID or Face ID (even when the code is split into one box per digit), and offers it in Safari and other apps through AutoFill. Imports from Apple Passwords, Bitwarden and Credential Exchange bring codes along.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recently Deleted.&lt;/strong&gt; Deleted logins and notes now have their own place for 30 days, with &lt;strong&gt;Recover&lt;/strong&gt;, &lt;strong&gt;Delete Now&lt;/strong&gt; and &lt;strong&gt;Delete All&lt;/strong&gt;. Deleting now also removes the item from iCloud and your other devices.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.29/Oriv-0.30.29-macOS.dmg" length="17858318" type="application/octet-stream" sparkle:edSignature="+LhXF2vp30qKJzPDXelwjivI1B+TlbAjFpIWmC/dlo34X5rJjXdA5q7YHgDL0ZUos/cx23UIQ4f5KC4g/OUWBg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.28</title>
       <pubDate>Thu, 17 Dec 2026 03:23:02 GMT</pubDate>
       <sparkle:version>79</sparkle:version>

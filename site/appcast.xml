@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.31</title>
+      <pubDate>Thu, 17 Dec 2026 07:05:10 GMT</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>0.30.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.31</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;On iPhone, a login that has only a passkey shows its passkey above the verification code when you edit it.&lt;/li&gt;&lt;li&gt;In the Mac Passwords window, the Copy buttons no longer shift the buttons beside them when they change to Copied.&lt;/li&gt;&lt;li&gt;Verification codes are easier to read, and their countdown ring grows with your text size.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.31/Oriv-0.30.31-macOS.dmg" length="18292653" type="application/octet-stream" sparkle:edSignature="vW6WwvwU2lRw2b7bfYLAxGTAoFRdlH06Ry2MsDnCRzsvYCYrvxafZfwEcF75nUf2oVTphtYFMczFPivPw+oBCQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.30</title>
       <pubDate>Thu, 17 Dec 2026 06:26:30 GMT</pubDate>
       <sparkle:version>81</sparkle:version>

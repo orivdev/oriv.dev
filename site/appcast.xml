@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.32</title>
+      <pubDate>Thu, 17 Dec 2026 08:16:28 GMT</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>0.30.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.32</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tighter AI agent sign-in.&lt;/strong&gt; Allowing an agent on a website now covers exactly that website, not its other subdomains or ports, and agents are offered only logins saved for that exact site. After you decline, agents can't ask again for a minute (longer if you keep declining), and a request approved just as you turn agent access off is dropped.&lt;/li&gt;&lt;li&gt;Fixed: a malformed request from an agent could quit Oriv. Long replies to agents are no longer cut short.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.32/Oriv-0.30.32-macOS.dmg" length="18295034" type="application/octet-stream" sparkle:edSignature="YqCQi0GVUy/YKYWtP3oGSSzS0k91iBT0744cLAj+gNtXRaDx7B4vnLU9h4MVZ6FfulnlIdM8a0SQ5oFFRCoQCg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.31</title>
       <pubDate>Thu, 17 Dec 2026 07:05:10 GMT</pubDate>
       <sparkle:version>82</sparkle:version>

@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.30</title>
+      <pubDate>Thu, 17 Dec 2026 06:26:30 GMT</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>0.30.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.30</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Passkeys in Oriv Passwords, for Safari and other apps.&lt;/strong&gt; When a website or app offers to create a passkey, choose Oriv Passwords: it's saved after Touch ID or Face ID and syncs to your other devices through iCloud. Sign in later by picking it in the website's sign-in sheet. Each passkey shows in its login's details, with &lt;strong&gt;Remove Passkey&lt;/strong&gt; in Edit. Passkeys also move in and out with &lt;strong&gt;Export Data to Another App&lt;/strong&gt;. Websites inside Oriv's own tabs can't use them yet; that needs a permission from Apple that Oriv is still waiting for.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Let AI agents sign in for you (Mac, beta).&lt;/strong&gt; Turn on &lt;strong&gt;Let AI agents sign in for you&lt;/strong&gt; in &lt;strong&gt;Settings → Passwords → AI agents&lt;/strong&gt; and add the shown MCP settings to an agent such as Claude. The agent can ask to sign in on the website in Oriv's front tab; you allow it with Touch ID for up to 8 hours, and Oriv fills the login or verification code itself. Agents never see a password or code. Settings lists what's allowed, with &lt;strong&gt;Revoke&lt;/strong&gt;, and what agents did.&lt;/li&gt;&lt;li&gt;Logins that hold only a verification code or a passkey are no longer offered in password fields inside Oriv.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scan a verification code's QR code&lt;/strong&gt; from the setup page open in Oriv with &lt;strong&gt;Scan QR Code on Current Page&lt;/strong&gt;, and remove a code with the clear button. The setup key stays hidden until you show it.&lt;/li&gt;&lt;li&gt;Passkey-only logins read as passkeys (&lt;strong&gt;Edit Passkey&lt;/strong&gt;, &lt;strong&gt;Delete Passkey…&lt;/strong&gt;), AutoFill sheets for codes and passkeys say what they fill, and VoiceOver reads verification codes once.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.30/Oriv-0.30.30-macOS.dmg" length="18283330" type="application/octet-stream" sparkle:edSignature="tDCzdr1J8FbGt+VUQKma0NOpNXLUgED8UZfg6xrtIcG681ryzrVV31Xm3Gu1IK+Jdoqs/afmuBbwrddBSWdiBQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.29</title>
       <pubDate>Thu, 17 Dec 2026 05:01:55 GMT</pubDate>
       <sparkle:version>80</sparkle:version>

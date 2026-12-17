@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.28</title>
+      <pubDate>Thu, 17 Dec 2026 03:23:02 GMT</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>0.30.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.28</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords in Safari and other apps on Mac.&lt;/strong&gt; Choose &lt;strong&gt;Turn On…&lt;/strong&gt; next to &lt;strong&gt;Use in Safari and other apps&lt;/strong&gt; in &lt;strong&gt;Settings → Passwords&lt;/strong&gt;, or choose Oriv in &lt;strong&gt;System Settings → General → AutoFill &amp;amp; Passwords&lt;/strong&gt;. Your Oriv logins appear in login fields' passwords menu; each fill asks for Touch ID or your Mac password. Pick &lt;strong&gt;Oriv Passwords…&lt;/strong&gt; to search all your logins, and use the arrow keys and Return to fill.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Import without a file.&lt;/strong&gt; In Apple Passwords, choose &lt;strong&gt;Export Data to Another App&lt;/strong&gt;, then &lt;strong&gt;Oriv&lt;/strong&gt;. Other password managers that support Credential Exchange work the same way. You review what arrives before anything is saved, and nothing is written to disk.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Export to another app.&lt;/strong&gt; &lt;strong&gt;Export to Another App…&lt;/strong&gt; in the Passwords window (Mac) or &lt;strong&gt;⋯&lt;/strong&gt; on the Passwords screen (iPhone) sends your logins and secure notes to the password manager you pick, after Touch ID or Face ID.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fix:&lt;/strong&gt; development builds of Oriv without a signing team can find their Oriv Passwords key again after a restart.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.28/Oriv-0.30.28-macOS.dmg" length="17381528" type="application/octet-stream" sparkle:edSignature="+3kSAc8fIbRRNk22rK0qZswDSmiUegEuB6tpaSVD1ZXrBKpAuANJSBzia4s6KlDJ7crPm1GG/2lPYomYSWXGBA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.27</title>
       <pubDate>Wed, 16 Dec 2026 20:58:54 GMT</pubDate>
       <sparkle:version>78</sparkle:version>

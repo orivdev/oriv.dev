@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oriv Passwords — Encrypted vault, AutoFill &amp; AI agent sign-in</title>
+    <meta
+      name="description"
+      content="How Oriv Passwords stores, syncs and fills logins. Beta and off by default. Includes Mac agent permissions, passkeys and recovery."
+    />
+    <link rel="canonical" href="https://oriv.dev/passwords/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/passwords/" />
+    <meta property="og:title" content="Oriv Passwords — Encrypted vault, AutoFill &amp; AI agent sign-in" />
+    <meta
+      property="og:description"
+      content="How Oriv Passwords stores, syncs and fills logins. Beta and off by default. Includes Mac agent permissions, passkeys and recovery."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oriv Passwords — Encrypted vault, AutoFill &amp; AI agent sign-in" />
+    <meta
+      name="twitter:description"
+      content="How Oriv Passwords stores, syncs and fills logins. Beta and off by default. Includes Mac agent permissions, passkeys and recovery."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#FCF8F2" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+      const dark = document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+    </script>
+    <link rel="stylesheet" href="/assets/tokens.css" />
+    <link rel="stylesheet" href="/assets/landing.css" />
+    <script src="/assets/landing.js" defer></script>
+  </head>
+  <body id="opening">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap-xl header-inner">
+        <a class="brand" href="/">
+          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
+          <span>Oriv</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/#browsing">Features</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/#passwords">Passwords</a>
+          <a href="/#iphone">iPhone</a>
+          <a href="/#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                stroke="none"
+                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+              />
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+            >Download
+          </button>
+          <button
+            class="icon-btn"
+            id="menu-toggle"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden>
+        <a href="/#browsing">Features</a>
+        <a href="/#privacy">Privacy</a>
+        <a href="/#passwords">Passwords</a>
+        <a href="/#iphone">iPhone</a>
+        <a href="/#faq">FAQ</a>
+
+        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
+        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
+        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      </nav>
+    </header>
+    <main id="main-content" class="wrap band guide" tabindex="-1">
+      <div class="section-header">
+        <div class="eyebrow-row">
+          <span class="eyebrow">Security guide</span><span class="badge badge-beta">Beta</span
+          ><span class="badge badge-beta">Off by default</span
+          ><span class="badge badge-success">Zero Oriv servers</span>
+        </div>
+        <h1>Oriv <em>Passwords.</em></h1>
+        <p class="lead">
+          Turn on Save and fill passwords with Oriv in Settings → Passwords on each device. Apple Passwords
+          AutoFill works alongside Oriv and remains available when you have nothing saved for a site. iPhone
+          release plans start with TestFlight, then App Store.
+        </p>
+      </div>
+      <div class="reference">
+        <nav class="index" aria-label="On this page">
+          <strong>On this page</strong><a href="#vault">Vault & recovery</a><a href="#everyday">Daily use</a
+          ><a href="#autofill">AutoFill & passkeys</a><a href="#import">Import & export</a
+          ><a href="#agents">AI agents</a>
+        </nav>
+        <div>
+          <section id="vault">
+            <h2>Inside the vault</h2>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>One key, individually sealed items</strong
+                ><span
+                  >Oriv generates a random 256-bit key and keeps it in the device keychain. It pads each item to a
+                  multiple of 256 bytes and seals it with AES-GCM. The item ID, format and key fingerprint are
+                  bound to the ciphertext as associated data. Moving or altering it breaks verification.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Private iCloud storage</strong
+                ><span
+                  >The CloudKit zone OrivVaultV1 holds encrypted OrivVaultItemV1 records and a wrapped recovery
+                  copy. A separate OrivVaultKeyV1 zone holds the key in an end-to-end encrypted field. A reset of
+                  iCloud encryption can remove the key zone while leaving the sealed items intact.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Recovery and backups</strong
+                ><span
+                  >Save the 28-character recovery key when Oriv shows it once. It encodes 128 random bits in
+                  Crockford base32 with a typo check. Oriv uses HKDF-SHA256 and AES-GCM to wrap a copy of the vault
+                  key. A device with the key can restore the key zone. Oriv keeps the seven most recent daily
+                  backups of sealed files locally.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Site matching</strong
+                ><span
+                  >Inside Oriv, logins match the same host first, then the same registrable site. The Public Suffix
+                  List keeps one.github.io separate from two.github.io. HTTPS logins are never offered on HTTP
+                  inside Oriv. System AutoFill in other apps matches website names and may offer them on
+                  HTTP.</span
+                >
+              </li>
+            </ul>
+          </section>
+          <section id="everyday">
+            <h2>Saving &amp; filling</h2>
+            <p>
+              After submitting a regular sign-in, choose Save, Not Now or Never for This Website. Oriv joins
+              two-step sign-ins and prompts when a saved password changes. Use Strong Password saves a generated
+              20-character password with about 70 bits of randomness immediately. Private tabs can fill but never
+              save.
+            </p>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Library → Passwords</strong
+                ><span
+                  >Unlock with Touch ID or Face ID. The Mac window locks on close, sleep, screen lock or five
+                  minutes in the background. iPhone locks on backgrounding. Copied passwords clear after 90
+                  seconds. Enable AutoFill to use logins and codes in Safari and other apps. On Mac you can also
+                  lock the vault manually. iPhone hides the screen in the app switcher and keeps copied passwords
+                  off Universal Clipboard.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>History &amp; Recently Deleted</strong
+                ><span
+                  >The last 20 replaced passwords stay in Password History. Recover a deleted item within 30 days.
+                  Delete Now removes it across synced devices.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Verification codes</strong
+                ><span
+                  >Choose Scan QR Code on Current Page, paste the setup key or add an otpauth link. Oriv supports
+                  time-based TOTP codes (RFC 6238), including 6–8 digits and split input boxes. Counter-based HOTP
+                  is unsupported.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Security warnings</strong
+                ><span
+                  >Weak and reused password checks run locally. Choose Change Password on Website to open the
+                  site’s password page. Detect Compromised Passwords is off by default. Its k-anonymity check sends
+                  just the first five characters of the SHA-1 hash to Have I Been Pwned and compares returned
+                  suffixes inside the vault.</span
+                >
+              </li>
+            </ul>
+          </section>
+          <section id="autofill">
+            <h2>AutoFill &amp; passkeys</h2>
+            <div class="table-wrap" role="region" aria-label="Oriv Passwords AutoFill" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Where</th>
+                    <th scope="col">Logins &amp; verification codes</th>
+                    <th scope="col">Passkeys</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Oriv on Mac</th>
+                    <td>Click a field, the key or ⌥⇧⌘P. Confirm with Touch ID or Mac password.</td>
+                    <td>Waiting for Apple’s browser permission.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Oriv on iPhone</th>
+                    <td>Use the strip above the keyboard. Confirm with Face ID or passcode.</td>
+                    <td>Waiting for the same permission.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Safari &amp; other Mac apps</th>
+                    <td>Enable Use in Safari and other apps. Confirm each fill.</td>
+                    <td>Create and sign in via Oriv Passwords.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Safari &amp; other iPhone apps</th>
+                    <td>Enable Use in Other Apps. Confirm each fill.</td>
+                    <td>Create and sign in via Oriv Passwords.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              In Oriv, one check covers a minute of password fills. System AutoFill asks for every fill. Enable
+              Oriv in General → AutoFill &amp; Passwords in system settings. A passkey created in Safari or another
+              app stays sealed with its login and syncs through iCloud. Oriv supports ES256 passkeys.
+            </p>
+          </section>
+          <section id="import">
+            <h2>Move your logins</h2>
+            <div class="table-wrap" role="region" aria-label="Import and export methods" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Manager</th>
+                    <th scope="col">Method</th>
+                    <th scope="col">Direction</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Apple Passwords</th>
+                    <td>Credential Exchange · Export Data to Another App</td>
+                    <td>Both ways</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bitwarden, 1Password, Dashlane</th>
+                    <td>Credential Exchange where supported</td>
+                    <td>Both ways</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Apple Passwords</th>
+                    <td>Export All Passwords to File · CSV</td>
+                    <td>Import</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Chrome, Edge, Brave</th>
+                    <td>Password Manager → Settings → Export passwords · CSV</td>
+                    <td>Import</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Firefox</th>
+                    <td>Passwords → Export Passwords · CSV</td>
+                    <td>Import</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bitwarden</th>
+                    <td>Export vault · CSV or unencrypted JSON</td>
+                    <td>Import</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Credential Exchange moves logins, verification codes and passkeys without creating an export file. On
+              Mac, exporting from Apple Passwords to Oriv opens the Passwords window for authentication and review.
+              Export to Another App also sends secure notes. Recently Deleted items stay behind.
+            </p>
+            <p>
+              For files, use Import and review new, duplicate and changed items. Keep saved passwords by default or
+              move them to history by accepting changes. Unsupported items are counted and skipped. Choose Move
+              Export File to Trash to remove the unencrypted file from its folder.
+            </p>
+          </section>
+          <section id="agents">
+            <h2>Agent sign-in</h2>
+            <article class="card-spotlight">
+              <div>
+                <div class="eyebrow-row">
+                  <span class="badge spotlight-badge">AI agents</span
+                  ><span class="badge spotlight-badge">Mac only</span
+                  ><span class="badge spotlight-badge">Beta</span
+                  ><span class="badge spotlight-badge">Off by default</span>
+                </div>
+                <h3>You approve the site. <em>Oriv fills the login.</em></h3>
+                <p>
+                  In Settings → Passwords → AI agents, turn on “Let AI agents sign in for you”. Connect an MCP
+                  agent such as Claude over a local Unix socket available only to your macOS user.
+                </p>
+                <p>
+                  Touch ID asks you to approve that agent for the exact website in your front tab for five minutes
+                  to eight hours. Oriv fills the username, password or verification code directly. The agent never
+                  receives the password, code, notes or passkeys.
+                </p>
+              </div>
+              <ul class="safety-rails">
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Exact origin only. No other subdomains, ports or
+                  private windows.
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Revoke in Settings. Access ends on vault lock or
+                  quit.
+                </li>
+                <li><span class="check" aria-hidden="true">✓</span>Declining pauses requests for 1–10 minutes.</li>
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Inspect or clear the encrypted activity log on
+                  this Mac.
+                </li>
+              </ul>
+            </article>
+            <h3>How an MCP request works</h3>
+            <ol>
+              <li>
+                Copy the connection from Connect an agent into the agent’s MCP settings. Oriv checks that the
+                process runs as your macOS user. The vault must be unlocked.
+              </li>
+              <li>
+                Open the site in the selected regular tab of the front window. <code>current_site</code> identifies
+                the site. Focus the login field.
+              </li>
+              <li>
+                The agent calls <code>request_sign_in_access</code>. Confirm with Touch ID. The default request
+                lasts one hour. A grant covers one agent and the exact scheme, host and port.
+              </li>
+              <li>
+                <code>list_logins</code> returns matching IDs, titles and usernames. <code>fill_login</code> lets
+                Oriv fill the form after rechecking the frame’s origin. For a second factor, focus the code field
+                and use <code>fill_verification_code</code>.
+              </li>
+              <li>
+                Oriv seals grants, refusals and fills in the local activity log, <code>agent-log.sealed</code>.
+                Grants themselves live in memory. Turning the feature off revokes them. Declining blocks requests
+                from all agents for a minute, doubling up to ten minutes.
+              </li>
+            </ol>
+            <p>
+              The agent supplies its own name. Check the site and the request before approving. MCP tools cannot
+              reveal secrets, read password history, export the vault or use a passkey.
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"
+              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
+            >
+            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
+          </div>
+          <div>
+            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
+            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
+          </div>
+          <div>
+            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
+            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
+            ><a href="/#download">System requirements</a>
+          </div>
+          <div>
+            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
+            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
+            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
+          </div>
+        </div>
+        <div class="credits">
+          MIT License · Built with SwiftUI &amp; Apple WebKit · No cookies, analytics, or telemetry.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

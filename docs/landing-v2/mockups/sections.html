@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oriv landing-v2 — Representative Sections Mockup</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var t = p.get('theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      var only = p.get('only');
+      if (only) {
+        document.addEventListener('DOMContentLoaded', function () {
+          document.querySelectorAll('main > section[id]').forEach(function (s) {
+            if (s.id !== only) s.style.display = 'none';
+          });
+        });
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap-xl header-inner">
+      <a class="brand" href="opening.html">
+        <img src="../../../site/assets/Oriv-Icon-Default.png" width="32" height="32" alt="">
+        <span>Oriv</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#browsing">Browsing</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#passwords">Passwords</a>
+        <a href="#iphone">iPhone &amp; FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button class="btn btn-primary btn-sm" type="button">Download</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION A: Browsing & Tabs Bento -->
+    <section class="band" id="browsing" aria-labelledby="browsing-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Browsing &amp; tabs</span>
+            <span class="badge badge-info">Mac</span>
+          </div>
+          <h2 id="browsing-title">Every tab, <em>where you left it.</em></h2>
+          <p class="lead">A floating Liquid Glass sidebar, memory-aware live tabs, and fast keyboard workflows that stay out of your way.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card span-7">
+            <div class="card-top">
+              <span class="icon-pill" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></span>
+              <span class="badge badge-info">Mac</span>
+            </div>
+            <h3>Floating Liquid Glass sidebar &amp; favicon rail</h3>
+            <p>Resize between 220 and 360 pt, collapse into a 72 pt favicon rail, or keep a 4-column pinned grid where pins stay put—<kbd>⌘W</kbd> returns to your last tab instead of closing a pin.</p>
+            <p>Profiles sit as emoji or symbol tiles at the bottom of the sidebar; swipe with two fingers on the trackpad to switch in place without losing form text.</p>
+            <div class="kbd-strip">
+              <span class="kbd-pair"><kbd>⌥⌘S</kbd> Toggle rail</span>
+              <span class="kbd-pair"><kbd>⇧⌘A</kbd> Search tabs</span>
+              <span class="kbd-pair"><kbd>⌃⌘M</kbd> Mute tab</span>
+              <span class="kbd-pair"><kbd>⌥⌘←</kbd><kbd>⌥⌘→</kbd> Profiles</span>
+            </div>
+          </article>
+
+          <article class="card span-5">
+            <div class="card-top">
+              <span class="icon-pill icon-pill--success" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4"/></svg></span>
+              <span class="badge badge-success">Memory-aware</span>
+            </div>
+            <h3>Tabs stay loaded, not reloaded</h3>
+            <p>Each profile keeps 8 to 32 pages resident based on your Mac’s RAM (1 page per GB), preserving scroll position, video time, and typed drafts.</p>
+            <p>Links open right next to their source tab, and closing them walks back up the chain. Close prompts appear only for unsent typed text.</p>
+          </article>
+
+          <article class="card span-4">
+            <div class="card-top">
+              <span class="icon-pill" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+              <kbd>⌘T</kbd>
+            </div>
+            <h3>Command bar</h3>
+            <p>Opens a floating bar instead of a blank tab—Escape closes cleanly. Search recent tabs, bookmarks, history, and Oriv commands locally. Press <kbd>Tab</kbd> after <kbd>yt</kbd>, <kbd>gh</kbd>, or <kbd>wiki</kbd> to search that site.</p>
+          </article>
+
+          <article class="card span-4">
+            <div class="card-top">
+              <span class="icon-pill" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span>
+              <kbd>⌃Tab</kbd>
+            </div>
+            <h3>Control-Tab MRU switcher</h3>
+            <p>Tap <kbd>⌃Tab</kbd> to jump straight back to your previous tab, or hold Control to step through tabs most-recent-first like macOS <kbd>⌘Tab</kbd>. Sidebar order remains optional in Settings.</p>
+          </article>
+
+          <article class="card span-4">
+            <div class="card-top">
+              <span class="icon-pill" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M12 4v16"/></svg></span>
+              <kbd>⌥⌘\</kbd>
+            </div>
+            <h3>Drag-to-Split View</h3>
+            <p>Drag any sidebar tab onto the left or right half of the page to view two sites side by side. Drag the divider to resize, double-click to equalize, or swap panes from the toolbar.</p>
+          </article>
+
+          <article class="card span-6">
+            <div class="card-top">
+              <span class="icon-pill icon-pill--info" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/></svg></span>
+              <span class="badge badge-beta">Off by default</span>
+            </div>
+            <h3>Auto-archive unused tabs</h3>
+            <p>Choose 12 hours, 1 day, 1 week, or 30 days in Settings. Pinned, private, active, split, audio, camera/mic, download, and edited-form tabs are never archived. Reopen up to 200 archived tabs via <kbd>⌘T</kbd> on this Mac.</p>
+          </article>
+
+          <article class="card span-6">
+            <div class="card-top">
+              <span class="icon-pill" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12M4 18h8"/></svg></span>
+              <span class="badge badge-neutral">Reader &amp; Find</span>
+            </div>
+            <h3>Read Page Text &amp; floating Find</h3>
+            <p>Extract an article into a clean, temporary reading sheet with adjustable text size on Mac. Floating Find (<kbd>⌘F</kbd>) highlights every match as you type (“3 of 12”), supports <kbd>⌘G</kbd> and <kbd>⌘E</kbd>, and clears on Escape.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B: Privacy & Ad Blocking -->
+    <section class="band band-subtle" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Privacy &amp; protection</span>
+            <span class="badge badge-success"><span class="badge-dot"></span>No analytics or telemetry</span>
+          </div>
+          <h2 id="privacy-title">Protected by default, <em>site by site.</em></h2>
+          <p class="lead">Bundled WebKit content rules, automatic cookie-banner rejection, clean tracking links, and isolated private windows—updated only with Oriv releases.</p>
+        </div>
+
+        <div class="bento" style="align-items:start;">
+          <div class="span-5">
+            <div class="stage-mat stage-mat--warm">
+              <img class="shot-popover" src="../../../site/assets/shots/mac-site-privacy.webp" width="720" height="1118" alt="Site Privacy popover showing Balanced mode and per-site toggles">
+            </div>
+            <div class="card" style="margin-top:1.25rem;">
+              <div class="card-top">
+                <span class="icon-pill icon-pill--private" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="7" cy="14" r="3"/><circle cx="17" cy="14" r="3"/><path d="M10 14h4M4 14l2-6h2M20 14l-2-6h-2"/></svg></span>
+                <span class="badge badge-private">Private by default</span>
+              </div>
+              <h3>Isolated private tabs &amp; external links</h3>
+              <p>Dedicated Amethyst Dusk private windows (<kbd>⌥⇧⌘N</kbd>) and per-tab private isolation keep cookies and caches separate and memory-only. Links opened from other apps start signed out privately with one click to move the URL to a profile.</p>
+            </div>
+          </div>
+
+          <div class="span-7" style="display:grid;gap:1.25rem;">
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Ad, tracker &amp; YouTube filtering</strong>
+                <span>Built on bundled EasyList and EasyPrivacy rules, plus an MIT YouTube filter and optional Skip Ad switch. Strict mode adds AdGuard’s CNAME-cloaked tracker list (~139 MiB cache).</span>
+              </li>
+              <li class="layer-item">
+                <strong>Automatic cookie-banner rejection</strong>
+                <span>Defaults to <em>Reject</em> using bundled DuckDuckGo Autoconsent opt-out recipes with an EasyList Cookie cosmetic fallback.</span>
+              </li>
+              <li class="layer-item">
+                <strong>Clean tracking links &amp; HTTPS upgrades</strong>
+                <span>Strips <code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, and 25+ tracking keys, unwraps Google/Facebook/Instagram wrappers, and upgrades public HTTP while exempting local LAN addresses.</span>
+              </li>
+              <li class="layer-item">
+                <strong>Streaming playback care &amp; Forget This Site</strong>
+                <span>Leaves ad blocking off by default on 15 streaming services (JioHotstar, Netflix, Prime Video, Disney+, Spotify, and more) so accounts aren’t locked—all overridable per site or in Settings.</span>
+              </li>
+            </ul>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Blocking mode</th><th>Active rules</th><th>Notes</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Off</th><td>None</td><td>Removes Oriv’s content rules for this profile.</td></tr>
+                  <tr><th scope="row">Balanced <span class="badge badge-success" style="margin-left:4px;">Default</span></th><td>EasyList + EasyPrivacy network subset &amp; light cosmetics</td><td>Everyday protection with low breakage.</td></tr>
+                  <tr><th scope="row">Strict</th><td>Broader cosmetics, first-party analytics &amp; AdGuard CNAME trackers</td><td>Uses ~139 MiB compiled cache; cleared when unused.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C: Oriv Passwords & AI Agents -->
+    <section class="band" id="passwords" aria-labelledby="passwords-title">
+      <div class="wrap">
+        <div class="section-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Oriv Passwords</span>
+            <span class="badge badge-beta">Beta</span>
+            <span class="badge badge-beta">Off by default</span>
+            <span class="badge badge-success">Zero Oriv servers</span>
+          </div>
+          <h2 id="passwords-title">Save a login once. <em>Fill it everywhere.</em></h2>
+          <p class="lead">An optional, end-to-end encrypted password manager synced through your own iCloud—working alongside Apple Passwords AutoFill on Mac and iPhone.</p>
+        </div>
+
+        <div class="bento">
+          <div class="span-7" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.125rem;">
+            <article class="card">
+              <h3>Encrypted vault &amp; recovery key</h3>
+              <p>256-bit AES-GCM per-item encryption on device. Syncs through your private iCloud database with an E2E encrypted key, a one-time 28-char recovery key, and 7 daily local backups.</p>
+            </article>
+            <article class="card">
+              <h3>AutoFill in Safari &amp; other apps</h3>
+              <p>Turn on <em>Use in Safari and other apps</em> on Mac or iPhone. Every fill requires Touch ID or Face ID; copied passwords clear after 90 seconds.</p>
+            </article>
+            <article class="card">
+              <h3>Passkeys &amp; verification codes</h3>
+              <p>Save and sync passkeys in Safari and other apps (passkeys inside Oriv’s own tabs wait on an Apple entitlement). Scan TOTP QR codes directly from the current page in Oriv.</p>
+            </article>
+            <article class="card">
+              <h3>File-free import &amp; export</h3>
+              <p>Move logins, codes, and passkeys directly with Apple Passwords, Bitwarden, 1Password, or Dashlane via Credential Exchange—or import CSV/JSON with Trash cleanup.</p>
+            </article>
+            <article class="card" style="grid-column:span 2;">
+              <h3>Security warnings, opt-in leak check &amp; 30-day recovery</h3>
+              <p>Flags weak and reused passwords locally with <em>Change Password on Website</em>. Optionally enable Have I Been Pwned k-anonymity checks (first 5 SHA-1 hash characters only). Deleted logins wait 30 days in Recently Deleted; old passwords stay in Password History.</p>
+            </article>
+          </div>
+
+          <article class="card-spotlight span-5">
+            <div>
+              <div class="eyebrow-row">
+                <span class="badge spotlight-badge">AI agents</span>
+                <span class="badge spotlight-badge">Mac only</span>
+                <span class="badge spotlight-badge">Beta · Off by default</span>
+              </div>
+              <h3>You approve the site. <em>Oriv fills the login.</em></h3>
+              <p>Connect an MCP-compatible agent (such as Claude) over a local Unix socket readable only by your macOS user. Touch ID approves sign-in on the exact site in your front tab for up to 8 hours—Oriv fills the login or verification code directly so the agent never sees a secret.</p>
+            </div>
+            <ul class="safety-rails">
+              <li><span class="check" aria-hidden="true">✓</span><span>Exact origin only—never subdomains, other ports, or private windows</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>Revoke anytime in Settings; grants clear on lock or quit</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>Cooldown after decline (1–10 min) &amp; encrypted local activity log</span></li>
+              <li><span class="check" aria-hidden="true">✓</span><span>Agents can never reveal passwords, notes, history, or passkeys</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION D: iPhone Continuity & FAQ -->
+    <section class="band band-subtle" id="iphone" aria-labelledby="iphone-title">
+      <div class="wrap">
+        <div class="bento" style="align-items:center;">
+          <div class="span-6">
+            <div class="eyebrow-row">
+              <span class="eyebrow">iPhone &amp; Continuity</span>
+              <span class="badge badge-neutral">TestFlight, then App Store</span>
+            </div>
+            <h2 id="iphone-title">Pick up on <em>iPhone.</em></h2>
+            <p class="lead" style="margin-top:0.75rem;margin-bottom:1.5rem;">Same SwiftUI and WebKit core with bottom glass controls, swipe-up tab grid, safe non-loading link previews, Handoff, and opt-in iCloud Continuity.</p>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Syncs via your iCloud (opt-in)</th><th>Stays on each device</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Profiles, bookmarks &amp; up to 500 history pages</td><td>Website cookies &amp; login sessions</td></tr>
+                  <tr><td>Regular tabs (Other devices) &amp; Open on Device</td><td>Private tabs &amp; private site rules</td></tr>
+                  <tr><td>Appearance, search engine, zoom &amp; blocking mode</td><td>Downloads, forms &amp; archived tabs</td></tr>
+                  <tr><td>Oriv Passwords (separate opt-in, E2E)</td><td>Mac profile Look &amp; Web Inspector</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="span-6">
+            <div class="stage-mat stage-mat--cool">
+              <div class="iphone-pair">
+                <div class="frame-iphone">
+                  <img src="../../../site/assets/shots/iphone-tabs.webp" width="804" height="1748" alt="Oriv iPhone tab grid with Tabs and Private switcher">
+                </div>
+                <div class="frame-iphone frame-iphone--offset">
+                  <img src="../../../site/assets/shots/iphone-page.webp" width="804" height="1748" alt="Article reading view in Oriv on iPhone with bottom glass bar">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ preview -->
+        <div id="faq" style="margin-top:4.5rem;">
+          <div class="section-header section-header--center">
+            <div class="eyebrow-row"><span class="eyebrow">Questions</span></div>
+            <h2>Straight answers, <em>no fine print.</em></h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>When is the iPhone app coming out?</summary>
+              <p>The iPhone app targets iOS 26+ and is built alongside Mac with Apple’s default-browser entitlement. It is not on the App Store yet—the rollout is TestFlight beta first, then the App Store.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I use passkeys in Oriv right now?</summary>
+              <p>Yes in Safari and other apps via Oriv Passwords AutoFill on Mac and iPhone. Websites inside Oriv’s own tabs still wait on a browser passkey entitlement from Apple.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Does Oriv collect any analytics or telemetry?</summary>
+              <p>No. Neither Oriv nor oriv.dev includes analytics, crash reporters, or telemetry. Address suggestions stay on your device, and blocking lists ship inside the app.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme');
+      document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>

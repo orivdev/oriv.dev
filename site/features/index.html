@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Features — Oriv for Mac &amp; iPhone</title>
+    <meta
+      name="description"
+      content="Browse Mac shortcuts, privacy controls, iCloud sync, developer tools, media playback and Oriv Pulse."
+    />
+    <link rel="canonical" href="https://oriv.dev/features/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/features/" />
+    <meta property="og:title" content="Features — Oriv for Mac &amp; iPhone" />
+    <meta
+      property="og:description"
+      content="Browse Mac shortcuts, privacy controls, iCloud sync, developer tools, media playback and Oriv Pulse."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Features — Oriv for Mac &amp; iPhone" />
+    <meta
+      name="twitter:description"
+      content="Browse Mac shortcuts, privacy controls, iCloud sync, developer tools, media playback and Oriv Pulse."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#FCF8F2" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+      const dark = document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+    </script>
+    <link rel="stylesheet" href="/assets/tokens.css" />
+    <link rel="stylesheet" href="/assets/landing.css" />
+    <script src="/assets/landing.js" defer></script>
+  </head>
+  <body id="opening">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap-xl header-inner">
+        <a class="brand" href="/">
+          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
+          <span>Oriv</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/#browsing">Features</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/#passwords">Passwords</a>
+          <a href="/#iphone">iPhone</a>
+          <a href="/#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                stroke="none"
+                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+              />
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+            >Download
+          </button>
+          <button
+            class="icon-btn"
+            id="menu-toggle"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden>
+        <a href="/#browsing">Features</a>
+        <a href="/#privacy">Privacy</a>
+        <a href="/#passwords">Passwords</a>
+        <a href="/#iphone">iPhone</a>
+        <a href="/#faq">FAQ</a>
+
+        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
+        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
+        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      </nav>
+    </header>
+    <main id="main-content" class="wrap band guide" tabindex="-1">
+      <div class="section-header">
+        <div class="eyebrow-row"><span class="eyebrow">Feature reference</span></div>
+        <h1>Oriv for Mac <em>&amp; iPhone.</em></h1>
+        <p class="lead">
+          Find a shortcut, check what syncs or adjust protection for a single site. Mac is in public beta. iPhone
+          is coming to TestFlight, then the App Store.
+        </p>
+      </div>
+      <div class="reference">
+        <nav class="index" aria-label="On this page">
+          <strong>On this page</strong><a href="#tabs">Tabs</a><a href="#profiles">Profiles</a
+          ><a href="#privacy">Privacy</a><a href="#shortcuts">Shortcuts</a><a href="#continuity">Continuity</a
+          ><a href="#developer">Developer tools</a><a href="#media">Media</a><a href="#pulse">Oriv Pulse</a>
+        </nav>
+        <div>
+          <section id="tabs">
+            <h2>Tabs &amp; sidebar</h2>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Floating Liquid Glass sidebar &amp; favicon rail</strong
+                ><span
+                  >Resize the sidebar from 220 to 360 pt, collapse it to a 72 pt rail, or find tabs by title or
+                  host. Adaptive favicons keep the four-column pinned grid easy to scan.</span
+                >
+              </li>
+            </ul>
+            <p>
+              The active Mac profile keeps one page live per GB of RAM, from 8 to 32 pages. Inactive profiles get
+              half that limit. Live pages keep your scroll position, video time and drafts.
+            </p>
+            <p>
+              Above the limit, Oriv unloads pages idle for ten minutes, oldest first, sparing the three most recent
+              tabs. Under memory pressure, macOS can still cause unused pages to unload.
+            </p>
+            <h3>Split View &amp; archiving</h3>
+            <p>
+              Drag a sidebar tab onto either half of a page or right-click a link to open it alongside the current
+              tab. The address bar, navigation and Find follow the pane you click.
+            </p>
+            <p>
+              Drag the divider to resize, double-click to equalize or swap panes in the toolbar. Regular pairs save
+              with your session.
+            </p>
+            <p>
+              Choose 12 hours, 1 day, 1 week or 30 days in Settings → General → Tabs. Current, pinned, private and
+              visible split tabs stay open, as do tabs with audio, camera, microphone, screen sharing, downloads or
+              unsent text.
+            </p>
+            <p>
+              Reopen up to 200 tabs from <kbd>⌘T</kbd> or Library → Archived Tabs. The archive stays on this Mac
+              and clears with history.
+            </p>
+            <h3>Downloads, Reader &amp; Find</h3>
+            <p>
+              Track downloads with a progress ring and save to external drives. Downloads resume after a connection
+              drop. Regular downloads continue when you reopen Oriv. Private downloads stop on quit.
+            </p>
+            <p>
+              Find (<kbd>⌘F</kbd>) highlights matches as you type. Use <kbd>⌘G</kbd> or <kbd>⇧⌘G</kbd> to move,
+              <kbd>⌘E</kbd> for selected text and Escape to clear. On Mac only, Read Page Text opens a temporary
+              sheet with adjustable type.
+            </p>
+          </section>
+          <section id="profiles">
+            <h2>Profiles &amp; appearance</h2>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Separate by profile</strong
+                ><span
+                  >Each profile has its own tabs, WebKit cookies and site storage, bookmarks, history, downloads
+                  and preferences. Switch in place without rebuilding the window or losing form text.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Switch on Mac</strong
+                ><span
+                  >Choose from 45 symbols or any emoji. Click a tile in the sidebar, swipe with two fingers on the
+                  trackpad, or use <kbd>⌃1…9</kbd> and <kbd>⌥⌘←</kbd> / <kbd>⌥⌘→</kbd>.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Archive or delete</strong
+                ><span
+                  >Archive a profile on this device once downloads and edited forms are clear. Deleting an
+                  additional profile removes its local data and propagates to updated devices when they sync.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Four appearances</strong
+                ><span
+                  >System follows your device. Light and Dark use Graphite, while Black has a true black canvas.
+                  Your choice can sync per profile between Mac and iPhone.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>A different look on each Mac</strong
+                ><span
+                  >Choose Glass or opaque Flat. Use Graphite, your profile color, a preset or a custom macOS color.
+                  Add a second color for a diagonal blend. Glass offers a 0–100% see-through slider with contrast
+                  guards.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Adapts to the page</strong
+                ><span
+                  >The glass toolbar picks up a site’s pinned header or background. Oriv respects Reduce Motion,
+                  Reduce Transparency and Increase Contrast.</span
+                >
+              </li>
+            </ul>
+            <div class="more"><a href="/#profiles">Preview profile colors →</a></div>
+          </section>
+          <section id="privacy">
+            <h2>Site Privacy</h2>
+            <div class="table-wrap" role="region" aria-label="Ad and tracker blocking" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Mode</th>
+                    <th scope="col">What runs</th>
+                    <th scope="col">Best for</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Off</th>
+                    <td>
+                      Disables ad, tracker and YouTube blocking. Other privacy layers have separate controls.
+                    </td>
+                    <td>Troubleshooting a site.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Balanced <span class="badge badge-success">Default</span></th>
+                    <td>Supported EasyList and EasyPrivacy network rules with light cosmetic filtering.</td>
+                    <td>Everyday browsing.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Strict</th>
+                    <td>
+                      Broader cosmetics, first-party analytics rules and AdGuard’s CNAME-cloaked tracker list.
+                    </td>
+                    <td>
+                      Extra protection. The ~139 MiB cache clears on the next launch if no profile uses Strict.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Streaming exceptions</h3>
+            <p>
+              To avoid playback failures and account locks, Oriv leaves ad and tracker blocking off on JioHotstar,
+              Netflix, Prime Video, Disney+, Hulu, Max, Peacock, Paramount+, Crunchyroll, SonyLIV, ZEE5, JioCinema,
+              Sun NXT, aha and Spotify. Link cleaning, HTTPS, cookie controls and available GPC stay on. Override a
+              site in Site Privacy or disable the list in Settings → Privacy.
+            </p>
+            <p>
+              On by default on YouTube hosts with ad blocking enabled. Oriv’s MIT-licensed filter has an optional
+              “Skip ads that still start” switch.
+            </p>
+            <p>
+              Choose “Site broken? Turn protections off for this site” and reload later to keep an unfinished form.
+              Reset Site Protections restores defaults. Forget This Site clears a domain’s cookies, website data,
+              history, history suggestions, cached icons and snapshots in this profile. Your bookmarks stay.
+            </p>
+            <h3>Cookie banners</h3>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Reject · default</strong
+                ><span
+                  >Try a bundled DuckDuckGo Autoconsent opt-out. If it fails, matching EasyList Cookie rules can
+                  hide a banner. Hiding leaves consent undecided.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Hide</strong
+                ><span
+                  >Apply EasyList Cookie network and cosmetic rules immediately. Oriv also releases recognized
+                  OneTrust and Cookiebot scroll locks.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Off</strong><span>Let the site handle the banner and consent choices.</span>
+              </li>
+            </ul>
+            <h3>Clean links, HTTPS &amp; GPC</h3>
+            <p>
+              Copy Link, full-address Copy and Share clean tracking keys without a network request. Oriv removes
+              campaign tags (<code>utm_*</code>), ad click IDs (fbclid, gclid, msclkid, twclid), email markers
+              (mc_eid, mc_cid) and other known tracking keys. It removes <code>si</code> only on supported YouTube
+              hosts. Generic ref, source and id stay intact.
+            </p>
+            <p>
+              Eligible navigation also unwraps known Google /url, Facebook /l.php and Instagram l.instagram.com
+              links. Copy and Share preserve nested destinations. Ordinary same-host clicks skip parameter
+              cleaning.
+            </p>
+            <p>
+              Known signatures, credentials, tokens, OAuth code and state, SAML, checkout, login, callback and
+              password reset links are preserved byte for byte. For unknown signing schemes, use Copy Original Link
+              or disable navigation cleaning for the site.
+            </p>
+            <p>
+              Eligible public HTTP visits upgrade to HTTPS with confirmation before falling back. Localhost, .local
+              and private networks are exempt. On macOS and iOS 27+, native GPC sends <code>Sec-GPC: 1</code>.
+            </p>
+            <h3>Private browsing</h3>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>Private windows &amp; tabs</strong
+                ><span
+                  >Open a separate Amethyst Dusk session with <kbd>⌥⇧⌘N</kbd> or an in-window private tab with
+                  <kbd>⌘⇧N</kbd>. By default each new Oriv private tab has fresh memory-only cookies, local
+                  storage, IndexedDB and caches. Site-created pop-ups share the opener’s store until the group
+                  closes.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Links from other apps</strong
+                ><span
+                  >Links from Mail, Messages and other apps open signed out by default in a separate private window
+                  or iPhone tab group. In the “Opened privately” banner, choose a profile to move just the URL.
+                  Cookies and sessions stay behind.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>Local suggestions</strong
+                ><span
+                  >Address suggestions stay on your device. Site icons come directly from the site over a
+                  cookieless connection. Blocking lists ship with Oriv and update with the app.</span
+                >
+              </li>
+            </ul>
+          </section>
+          <section id="shortcuts">
+            <h2>Mac keyboard shortcuts</h2>
+            <div class="table-wrap" role="region" aria-label="Mac keyboard shortcuts" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Action</th>
+                    <th scope="col">Mac shortcut</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Command bar · open a tab, run a command or search</th>
+                    <td><kbd>⌘T</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">New Private Tab in the current window</th>
+                    <td><kbd>⌘⇧N</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">New Private Window</th>
+                    <td><kbd>⌥⇧⌘N</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Reopen Closed Tab</th>
+                    <td><kbd>⌘⇧T</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Switch tabs, most recently used first</th>
+                    <td><kbd>Ctrl+Tab</kbd> / <kbd>Ctrl+Shift+Tab</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Next / previous tab (existing alternatives)</th>
+                    <td><kbd>⌘⇧]</kbd> / <kbd>⌘⇧[</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Split View with New Tab, or separate the split on screen</th>
+                    <td><kbd>⌥⌘\</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Reload</th>
+                    <td><kbd>⌘R</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Reload from origin, bypassing cache</th>
+                    <td><kbd>⌘⇧R</kbd> or <kbd>⌥⌘R</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Open Location</th>
+                    <td><kbd>⌘L</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">AutoFill Password… (focused login field)</th>
+                    <td><kbd>⌥⇧⌘P</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Find in Page</th>
+                    <td><kbd>⌘F</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Find Next / Find Previous</th>
+                    <td>
+                      <kbd>⌘G</kbd> / <kbd>⇧⌘G</kbd>, or <kbd>Return</kbd> / <kbd>Shift-Return</kbd> in the find
+                      field
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Use Selection for Find</th>
+                    <td><kbd>⌘E</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Close the find bar and its highlights</th>
+                    <td><kbd>Escape</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Select profile 1–9 in Profiles menu order</th>
+                    <td><kbd>⌃1…9</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Previous / next profile, wrapping</th>
+                    <td><kbd>⌥⌘←</kbd> / <kbd>⌥⌘→</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Show Web Inspector (Develop menu)</th>
+                    <td><kbd>⌥⌘I</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Show JavaScript Console (Develop menu)</th>
+                    <td><kbd>⌥⌘C</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Start Element Selection (Develop menu)</th>
+                    <td><kbd>⇧⌘C</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Show Page Source (Develop menu)</th>
+                    <td><kbd>⌥⌘U</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Empty Caches (Develop menu)</th>
+                    <td><kbd>⌥⌘E</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Search tabs by title or host</th>
+                    <td><kbd>⇧⌘A</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Expand sidebar / collapse to favicon rail</th>
+                    <td><kbd>⌥⌘S</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Dismiss rail search or clear expanded search</th>
+                    <td><kbd>Escape</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Highlight pinned tiles and tab rows</th>
+                    <td>Arrows, Home, End, Page Up, Page Down</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Activate a focused tab</th>
+                    <td><kbd>Return</kbd> or <kbd>Space</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Enter the selected tab from the sidebar toggle</th>
+                    <td>Down Arrow</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Close a regular tab or return from a pin to the previous tab</th>
+                    <td><kbd>⌘W</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mute or unmute the selected tab</th>
+                    <td><kbd>⌃⌘M</kbd></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Select tabs in pinned-first visual order</th>
+                    <td><kbd>⌘1…8</kbd> · <kbd>⌘9</kbd> selects the last tab</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>Inside the command bar</h3>
+            <div class="table-wrap" role="region" aria-label="Command bar keys" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Action</th>
+                    <th scope="col">Keys</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Select and run a result</th>
+                    <td>↑ / ↓, then Return</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Open in background</th>
+                    <td>⌘Return</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Search a site</th>
+                    <td>Type yt, wiki, gh or maps, then Tab</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Exit site search</th>
+                    <td>Backspace in the empty search field</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Close without creating a tab</th>
+                    <td>Escape</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Type an address, a command, a tab title or a search. Results stay local until you open one. With
+              nothing typed, recent tabs and common commands come first. Private searches omit history, bookmarks
+              and archived tabs. Open Start Page creates a tab with the start page.
+            </p>
+            <h3>Control-Tab &amp; address editing</h3>
+            <p>
+              Tap Control-Tab to toggle between two tabs. Hold Control and use Tab, Shift-Tab or arrows to step
+              through the list. Release Control to switch or press Escape to cancel. Control-Shift-Tab starts with
+              the least recent tab. Choose sidebar order in Settings → General → Tabs.
+            </p>
+            <p>
+              In either address editor, ↑ and ↓ choose a suggestion, Tab or → accepts the inline host, Return opens
+              and Escape cancels. On iPhone these work with a hardware keyboard.
+            </p>
+            <p>
+              In the sidebar, Tab and Shift-Tab move between controls. Profile shortcuts work in regular windows.
+              Mission Control can take precedence over Control plus a digit. Develop shortcuts require Allow Web
+              Inspector. Read Page Text is a Mac menu command without a shortcut.
+            </p>
+          </section>
+          <section id="continuity">
+            <h2>Continuity</h2>
+            <p>
+              Enable sync in Settings → Continuity on Mac or Settings → Mac &amp; iPhone → Continuity on iPhone.
+              Use Handoff to continue a regular web page or choose Open on iPhone or Open on Mac from the page
+              menu. The page opens in a new tab in the matching profile when the other device receives it.
+            </p>
+            <p>
+              Other devices shows snapshots of regular tabs. Opening one creates a new tab without replacing live
+              pages or forms. Handoff and Open on Device use regular HTTP or HTTPS pages only.
+            </p>
+            <div class="table-wrap" role="region" aria-label="Continuity boundaries" tabindex="0">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Syncs via iCloud (opt-in)</th>
+                    <th scope="col">Stays on each device</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Profile identity, name, color and icon</th>
+                    <td>Website cookies and active sessions</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      Regular tabs in Library → Other devices, with titles, URLs, pin state and order
+                    </th>
+                    <td>Private tabs, private site exceptions and rules</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bookmarks and up to 500 recent distinct history pages per profile</th>
+                    <td>Downloads, forms and archived tabs</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      Appearance, search engine, restore-tabs choice, zoom, blocking mode, regular site exceptions
+                      and rules
+                    </th>
+                    <td>
+                      Mac profile Look, Web Inspector setting, active profile, archive status and device
+                      permissions
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Oriv Passwords uses separate opt-in, end-to-end encrypted sync</th>
+                    <td>Apple Passwords sync is managed separately by Apple</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="more"><a href="/passwords/">How Oriv Passwords sync works →</a></div>
+          </section>
+          <section id="developer">
+            <h2>Developer tools</h2>
+            <p>
+              Enable Allow Web Inspector in Settings → General → Developer to connect Safari’s Develop menu to
+              regular Mac and iPhone tabs. Private tabs are never inspectable.
+            </p>
+            <p>
+              On Mac, use Web Inspector (<kbd>⌥⌘I</kbd>), JavaScript Console (<kbd>⌥⌘C</kbd>), Element Selection
+              (<kbd>⇧⌘C</kbd>) and Inspect Element. If Apple removes the undocumented WebKit hooks, Oriv hides
+              these items. Safari can still attach.
+            </p>
+            <p>
+              Show Page Source (<kbd>⌥⌘U</kbd>), Empty Caches (<kbd>⌥⌘E</kbd>), Disable JavaScript and per-tab User
+              Agent are also available on Mac. On iPhone, use View Page Source. Request Desktop Website is
+              available to everyone.
+            </p>
+            <ul class="layer-list">
+              <li class="layer-item">
+                <strong>1 · Connect Safari</strong
+                ><span
+                  >Allow Web Inspector is off in release builds. It applies to this device and never syncs. An
+                  attached inspector can read page content, cookies and requests, and run scripts.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>2 · Inspect source and change settings</strong
+                ><span
+                  >Empty Caches clears cached website files for the profile while keeping cookies and site data.
+                  You can also change JavaScript and the user agent for a tab.</span
+                >
+              </li>
+              <li class="layer-item">
+                <strong>3 · Inspect inside Oriv for Mac</strong
+                ><span
+                  >The inspector opens in a separate window. Closing the tab or disabling inspection closes its
+                  inspector. Open inspectors keep tabs from being discarded in the background.</span
+                >
+              </li>
+            </ul>
+          </section>
+          <section id="media">
+            <h2>Media compatibility</h2>
+            <p>
+              Oriv uses the system WKWebView, so WebKit security fixes arrive through Apple updates. A desktop
+              Safari compatibility token helps sites like YouTube live chat work.
+            </p>
+            <p>
+              Webpage fullscreen and AirPlay are enabled. Audio requires user action. H.264/AAC and HLS are common
+              baselines. HEVC, VP9, AV1 and playback quality depend on hardware, OS and player support. iPhone
+              supports inline playback and Picture in Picture where available. Oriv doesn’t ship Widevine DRM.
+            </p>
+            <p>
+              System updates supply the engine. Muted video follows platform autoplay rules. Hardware decoding, HDR
+              and maximum resolution depend on the stream, device and player.
+            </p>
+          </section>
+          <section id="pulse">
+            <h2>Oriv Pulse</h2>
+            <p>
+              macOS labels website processes “Oriv Web Content”. Run Oriv Pulse alongside Oriv to see the regular
+              tab hostnames, such as github.com, behind CPU and memory use. Private tabs, page titles, paths and
+              history stay out of the list. This happens entirely on your Mac.
+            </p>
+            <p>
+              While Pulse runs, Oriv writes process IDs and regular hostnames to
+              <code>Library/Caches/Oriv Pulse/web-processes.json</code> in its sandbox at most once a second. Pulse
+              keeps the names in memory. Oriv removes the file when either app quits, or at next launch after an
+              unexpected stop.
+            </p>
+            <div class="more"><a href="https://github.com/orivdev/pulse">View Oriv Pulse on GitHub →</a></div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"
+              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
+            >
+            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
+          </div>
+          <div>
+            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
+            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
+          </div>
+          <div>
+            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
+            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
+            ><a href="/#download">System requirements</a>
+          </div>
+          <div>
+            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
+            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
+            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
+          </div>
+        </div>
+        <div class="credits">
+          MIT License · Built with SwiftUI &amp; Apple WebKit · No cookies, analytics, or telemetry.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

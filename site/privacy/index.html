@@ -22,7 +22,7 @@
 <main>
   <p class="eyebrow">Privacy Policy</p>
   <h1>Oriv doesn&rsquo;t collect your data.</h1>
-  <p class="lead">This policy covers the Oriv browser for Mac and iPhone and this website, oriv.dev. Last updated 30 November 2026.</p>
+  <p class="lead">This policy covers the Oriv browser for Mac and iPhone and this website, oriv.dev. Last updated 18 December 2026.</p>
 
   <h2>The short version</h2>
   <ul>
@@ -51,11 +51,14 @@
   </div>
   <div class="card">
     <h2>Optional iCloud sync</h2>
-    <p>If you turn on sync, Oriv stores your tabs, bookmarks, history and profile settings in your private iCloud database, using Apple&rsquo;s CloudKit, so your other devices can read them. Website logins, cookies and passwords never sync. Apple handles this data under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>; the developer can&rsquo;t read it.</p>
+    <p>If you turn on sync, Oriv stores your tabs, bookmarks, history and profile settings in your private iCloud database, using Apple&rsquo;s CloudKit, so your other devices can read them. Cookies and website data never sync. Passwords sync only through Oriv Passwords, described below. Apple handles this data under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>; the developer can&rsquo;t read it.</p>
   </div>
   <div class="card">
     <h2>Passwords</h2>
-    <p>Oriv fills passwords through Apple Passwords AutoFill. macOS and iOS handle your saved passwords, and Oriv never sees, stores or sends them.</p>
+    <p>Oriv can fill passwords from Apple Passwords through AutoFill. Those stay with macOS and iOS; Oriv never sees, stores or sends them.</p>
+    <p><strong>Oriv Passwords</strong> is Oriv&rsquo;s own password manager. It&rsquo;s in beta and off until you turn it on. Logins, notes, verification codes and passkeys you save in it are encrypted on your device with a key that never leaves your devices unencrypted. With iCloud, the encrypted items sync through your private iCloud database. The key syncs only in an end-to-end encrypted field, and as a copy locked by a recovery key that only you hold. There&rsquo;s no Oriv server, and the developer can&rsquo;t read any of it.</p>
+    <p><strong>Detect Compromised Passwords</strong> is off until you turn it on. When it&rsquo;s on, Oriv sends the first 5 characters of each password&rsquo;s SHA-1 hash, never the password or the full hash, to <a href="https://haveibeenpwned.com/Privacy">Have I Been Pwned</a> and checks the answer on your device.</p>
+    <p><strong>AI agents (Mac, beta)</strong> is off until you turn it on. Agents on your Mac can then ask Oriv to sign in on the site in your front tab, and Oriv fills the login only after you approve with Touch ID. Agents never receive a password, code or passkey. Everything stays on your Mac, and Oriv keeps an encrypted activity log there that you can clear in Settings.</p>
   </div>
   <div class="card">
     <h2>Updates (Mac)</h2>

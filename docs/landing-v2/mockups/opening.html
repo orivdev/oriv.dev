@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oriv landing-v2 — Opening View Mockup</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = new URLSearchParams(location.search).get('theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap-xl header-inner">
+      <a class="brand" href="#opening">
+        <img src="../../../site/assets/Oriv-Icon-Default.png" width="32" height="32" alt="">
+        <span>Oriv</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="sections.html#browsing">Features</a>
+        <a href="sections.html#privacy">Privacy</a>
+        <a href="sections.html#passwords">Passwords</a>
+        <a href="sections.html#iphone">iPhone</a>
+        <a href="sections.html#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a class="btn btn-secondary btn-sm" href="https://github.com/orivdev/browser">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="btn btn-primary btn-sm" type="button">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+          <span>Download</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="opening">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-stage">
+        <!-- Inlined hero-concept.svg so CSS theme variables switch live -->
+        <div class="hero-art" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--sky-top)"/>
+                <stop offset="46%" stop-color="var(--sky-mid)"/>
+                <stop offset="72%" stop-color="var(--sky-low)"/>
+                <stop offset="100%" stop-color="var(--water-top)"/>
+              </linearGradient>
+              <radialGradient id="celestialHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="var(--celestial-rim)" stop-opacity="0.72"/>
+                <stop offset="32%" stop-color="var(--halo)" stop-opacity="0.42"/>
+                <stop offset="70%" stop-color="var(--halo)" stop-opacity="0.12"/>
+                <stop offset="100%" stop-color="var(--halo)" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="celestialDisc" cx="38%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="var(--celestial-rim)"/>
+                <stop offset="100%" stop-color="var(--celestial)"/>
+              </radialGradient>
+              <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--mist)" stop-opacity="0"/>
+                <stop offset="65%" stop-color="var(--mist)" stop-opacity="0.52"/>
+                <stop offset="100%" stop-color="var(--mist)" stop-opacity="0.88"/>
+              </linearGradient>
+              <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--water-top)"/>
+                <stop offset="40%" stop-color="var(--water-mid)"/>
+                <stop offset="100%" stop-color="var(--water-deep)"/>
+              </linearGradient>
+              <radialGradient id="waterGlow" cx="50%" cy="12%" r="65%">
+                <stop offset="0%" stop-color="var(--water-glint)" stop-opacity="0.58"/>
+                <stop offset="48%" stop-color="var(--halo)" stop-opacity="0.24"/>
+                <stop offset="100%" stop-color="var(--halo)" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="beaconRadial" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="var(--beacon)" stop-opacity="1"/>
+                <stop offset="35%" stop-color="var(--beacon)" stop-opacity="0.42"/>
+                <stop offset="100%" stop-color="var(--beacon)" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="canvasFade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="var(--canvas-fade)" stop-opacity="0"/>
+                <stop offset="68%" stop-color="var(--canvas-fade)" stop-opacity="0.58"/>
+                <stop offset="100%" stop-color="var(--canvas-fade)" stop-opacity="1"/>
+              </linearGradient>
+              <path id="bird" d="M-16,-4 C-9,-6 -4,-3 0,1 C4,-5 10,-8 16,-7 C9,-5 4,-1 1,4 L-1,3 C-4,-1 -9,-3 -16,-4 Z"/>
+              <g id="cypress">
+                <path d="M0,-68 C5,-56 9,-44 7,-38 C12,-33 15,-22 12,-15 C16,-11 18,-3 14,0 L-14,0 C-18,-3 -16,-11 -12,-15 C-15,-22 -12,-33 -7,-38 C-9,-44 -5,-56 0,-68 Z"/>
+              </g>
+            </defs>
+
+            <rect width="1600" height="900" fill="url(#skyGrad)"/>
+            <g fill="#FFF5E6" opacity="var(--star-op)">
+              <circle cx="148" cy="112" r="1.4"/><circle cx="264" cy="78" r="1.1"/><circle cx="388" cy="154" r="1.3"/>
+              <circle cx="512" cy="88" r="0.9"/><circle cx="1116" cy="96" r="1.2"/><circle cx="1264" cy="72" r="1.5"/>
+              <circle cx="1392" cy="138" r="1.1"/><circle cx="1478" cy="92" r="1.3"/><circle cx="192" cy="224" r="1.0"/>
+              <circle cx="1340" cy="212" r="1.2"/><circle cx="1442" cy="256" r="0.9"/><circle cx="96" cy="268" r="1.1"/>
+            </g>
+            <g transform="translate(1196 426)">
+              <circle r="290" fill="url(#celestialHalo)"/>
+              <circle r="108" fill="var(--halo)" opacity="0.22"/>
+              <circle r="54" fill="url(#celestialDisc)"/>
+            </g>
+            <g fill="var(--cloud)" opacity="0.62">
+              <path d="M-40,340 C95,332 185,352 292,356 C355,358 410,364 468,366 L-40,366 Z"/>
+              <path d="M1050,362 C1118,354 1172,340 1246,345 C1308,349 1356,336 1435,340 C1505,344 1565,338 1640,342 L1640,372 L1050,372 Z"/>
+            </g>
+            <g fill="var(--cloud)" opacity="0.40">
+              <path d="M140,428 C218,419 288,424 374,428 C412,430 448,434 476,436 L140,436 Z"/>
+              <path d="M980,452 C1048,444 1106,447 1188,450 C1238,452 1278,456 1310,458 L980,458 Z"/>
+            </g>
+            <g fill="var(--bird)" opacity="0.72">
+              <use href="#bird" transform="translate(318 392) rotate(10) scale(0.86)"/>
+              <use href="#bird" transform="translate(362 374) rotate(-6) scale(0.60)"/>
+              <use href="#bird" transform="translate(392 406) rotate(14) scale(0.45)"/>
+              <use href="#bird" transform="translate(1062 478) rotate(-8) scale(0.50)"/>
+              <use href="#bird" transform="translate(1098 466) rotate(-14) scale(0.36)"/>
+            </g>
+            <path fill="var(--ridge-far)" d="M0,456 C110,432 215,448 345,498 C455,540 572,588 710,596 C838,604 958,564 1082,534 C1216,502 1365,442 1510,404 L1600,384 L1600,640 L0,640 Z"/>
+            <rect x="0" y="452" width="1600" height="190" fill="url(#mistBand)" opacity="0.58"/>
+            <path fill="var(--ridge-mid)" d="M0,488 C125,478 242,516 376,558 C496,596 618,620 756,622 C910,624 1044,586 1188,548 C1322,512 1468,474 1600,458 L1600,640 L0,640 Z"/>
+            <rect x="0" y="518" width="1600" height="122" fill="url(#mistBand)" opacity="0.72"/>
+            <path fill="var(--ridge-near)" d="M0,522 C118,546 254,584 412,608 C520,624 606,632 678,635 L0,640 Z M1600,506 C1465,536 1326,574 1170,602 C1082,618 1004,628 936,635 L1600,640 Z"/>
+            <g fill="var(--headland)">
+              <path d="M0,562 C92,588 214,616 364,634 C432,642 486,646 530,648 L0,652 Z"/>
+              <path d="M1600,554 C1496,584 1372,614 1236,632 C1176,640 1126,645 1084,648 L1600,652 Z"/>
+              <path d="M1262,626 L1264.5,604 L1269.5,604 L1272,626 Z"/>
+              <rect x="1263.5" y="601" width="7" height="3" rx="0.8"/>
+              <path d="M1263,601 L1267,596 L1271,601 Z"/>
+            </g>
+            <g opacity="var(--beacon-op)">
+              <circle cx="1267" cy="602.5" r="16" fill="url(#beaconRadial)"/>
+              <circle cx="1267" cy="602.5" r="2.2" fill="var(--beacon)"/>
+            </g>
+            <rect x="0" y="634" width="1600" height="266" fill="url(#waterGrad)"/>
+            <path fill="var(--ridge-near)" opacity="0.34" d="M0,636 L530,648 C430,660 280,672 140,686 L0,698 Z M1600,636 L1084,648 C1190,660 1340,674 1480,688 L1600,700 Z"/>
+            <ellipse cx="1196" cy="706" rx="285" ry="128" fill="url(#waterGlow)"/>
+            <g fill="var(--water-glint)">
+              <rect x="1152" y="644" width="88" height="2.2" rx="1.1" opacity="0.72"/>
+              <rect x="1136" y="654" width="118" height="2.4" rx="1.2" opacity="0.64"/>
+              <rect x="1162" y="665" width="76" height="2.6" rx="1.3" opacity="0.76"/>
+              <rect x="1124" y="678" width="142" height="2.8" rx="1.4" opacity="0.58"/>
+              <rect x="1156" y="693" width="96" height="3.0" rx="1.5" opacity="0.68"/>
+              <rect x="1116" y="710" width="160" height="3.2" rx="1.6" opacity="0.52"/>
+              <rect x="1148" y="729" width="112" height="3.4" rx="1.7" opacity="0.46"/>
+              <rect x="520" y="656" width="84" height="1.8" rx="0.9" opacity="0.28"/>
+              <rect x="688" y="668" width="112" height="2.0" rx="1.0" opacity="0.30"/>
+              <rect x="448" y="694" width="96" height="2.2" rx="1.1" opacity="0.24"/>
+              <rect x="612" y="716" width="128" height="2.4" rx="1.2" opacity="0.26"/>
+            </g>
+            <g transform="translate(960 676)">
+              <g opacity="0.44">
+                <rect x="-56" y="4" width="112" height="3" rx="1.5" fill="var(--hull)"/>
+                <rect x="-42" y="11" width="84" height="2.5" rx="1.2" fill="var(--sail-jib)" opacity="0.65"/>
+                <rect x="-4" y="17" width="46" height="2.6" rx="1.3" fill="var(--water-glint)" opacity="0.72"/>
+                <rect x="-32" y="24" width="32" height="2.4" rx="1.2" fill="var(--sail-jib)" opacity="0.55"/>
+                <rect x="2" y="31" width="36" height="2.6" rx="1.3" fill="var(--water-glint)" opacity="0.55"/>
+              </g>
+              <path fill="var(--water-glint)" opacity="0.72" d="M-136,1 L58,-1 L92,1.5 L-22,3.2 Z"/>
+              <rect x="-3" y="-118" width="2.4" height="108" fill="var(--hull)"/>
+              <rect x="-44" y="-18" width="88" height="2.2" rx="1" fill="var(--hull)"/>
+              <path fill="var(--sail-jib)" d="M-6,-108 C-34,-66 -44,-34 -46,-19 C-29,-23 -16,-21 -6,-19 Z"/>
+              <path fill="var(--sail-jib)" d="M-3,-118 L-24,-113 L-3,-109 Z"/>
+              <path fill="var(--sail-main)" d="M1,-112 C38,-72 47,-38 48,-19 C26,-24 12,-22 1,-19 Z"/>
+              <path fill="var(--sail-shade)" opacity="0.55" d="M1,-112 C38,-72 47,-38 48,-19 L41,-20 C35,-55 24,-85 1,-112 Z"/>
+              <g transform="translate(18 -46) scale(0.022)" fill="none" stroke="var(--sail-jib)" stroke-width="76" stroke-linecap="round" opacity="0.88">
+                <rect x="-220" y="-220" width="440" height="440" rx="140" transform="rotate(14)"/>
+                <rect x="-220" y="-220" width="440" height="440" rx="140" transform="rotate(-31)"/>
+              </g>
+              <path fill="var(--hull)" d="M-54,-12 C-12,-7 22,-8 54,-14 L40,0 L-36,0 C-46,-2 -50,-6 -54,-12 Z"/>
+            </g>
+            <g fill="var(--fore-shore)">
+              <path d="M0,596 C58,616 116,642 178,668 C242,695 294,714 368,732 C260,750 130,766 0,782 Z"/>
+              <use href="#cypress" transform="translate(36 626) scale(2.2)"/>
+              <use href="#cypress" transform="translate(88 648) scale(1.65)"/>
+              <use href="#cypress" transform="translate(132 670) scale(1.18)"/>
+              <use href="#cypress" transform="translate(184 686) scale(0.86)"/>
+              <path d="M1600,584 C1536,610 1472,642 1408,672 C1344,702 1288,722 1218,740 C1330,756 1468,770 1600,784 Z"/>
+              <use href="#cypress" transform="translate(1564 614) scale(2.35)"/>
+              <use href="#cypress" transform="translate(1510 642) scale(1.75)"/>
+              <use href="#cypress" transform="translate(1458 666) scale(1.22)"/>
+              <use href="#cypress" transform="translate(1408 688) scale(0.88)"/>
+            </g>
+            <rect x="0" y="742" width="1600" height="158" fill="url(#canvasFade)"/>
+          </svg>
+        </div>
+
+        <div class="hero-intro">
+          <div class="hero-pill tabular"><span class="dot"></span> Public beta · v0.30.33 · macOS 26+</div>
+          <h1 id="headline">Quiet by <em>design.</em></h1>
+          <p class="lead">Oriv is a free, open-source browser for Mac and iPhone—built natively with SwiftUI and Apple WebKit. Profiles, Split View, built-in ad and cookie-banner blocking, and an optional encrypted password manager, with zero telemetry.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+              Download for Mac
+            </button>
+            <a class="btn btn-secondary btn-lg" href="sections.html#browsing">Explore features</a>
+          </div>
+          <p class="hero-meta tabular">Free &amp; MIT open source <span>·</span> Apple silicon &amp; Intel <span>·</span> iPhone: TestFlight, then App Store</p>
+        </div>
+      </div>
+
+      <!-- Docked real Mac browser showcase -->
+      <div class="hero-showcase wrap">
+        <div class="switcher-bar">
+          <div class="segmented" role="group" aria-label="Preview Oriv for Mac views">
+            <button type="button" aria-pressed="true" data-shot="mac-page-personal.webp"><span class="swatch" style="background:var(--oriv-swatch-mulberry)"></span>Personal</button>
+            <button type="button" aria-pressed="false" data-shot="mac-profile-work.webp"><span class="swatch" style="background:var(--oriv-swatch-ocean)"></span>Work</button>
+            <button type="button" aria-pressed="false" data-shot="mac-profile-study.webp"><span class="swatch" style="background:var(--oriv-swatch-fern)"></span>Study</button>
+            <button type="button" aria-pressed="false" data-shot="mac-start.webp">Start page</button>
+            <button type="button" aria-pressed="false" data-shot="mac-address.webp">Address bar</button>
+            <button type="button" aria-pressed="false" data-shot="mac-private.webp"><span class="swatch" style="background:var(--oriv-private-ink)"></span>Private</button>
+          </div>
+        </div>
+        <div class="mac-frame">
+          <img id="hero-shot" src="../../../site/assets/shots/mac-page-personal.webp" width="2880" height="1696" alt="Oriv for Mac showing the Personal profile with Liquid Glass sidebar and clean article page">
+        </div>
+        <p class="showcase-caption">Real screenshots of Oriv for Mac. Each profile keeps its own tabs, cookies, bookmarks, history, and window look.</p>
+      </div>
+    </section>
+
+    <!-- What's New Release Strip -->
+    <section class="band-subtle release-strip" aria-labelledby="releases-title">
+      <div class="wrap">
+        <div class="release-head">
+          <h2 id="releases-title" style="font-family:var(--oriv-font-sans);font-size:1rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--oriv-ink-tertiary);">What’s new in the public beta</h2>
+          <a href="https://github.com/orivdev/browser/releases">All releases on GitHub →</a>
+        </div>
+        <div class="release-grid">
+          <article class="release-card">
+            <span class="release-ver tabular">v0.30.33</span>
+            <h3>Direct Apple Passwords transfer</h3>
+            <p>Exporting to Oriv from Apple Passwords opens the Passwords window straight away on Mac to review what arrived.</p>
+          </article>
+          <article class="release-card">
+            <span class="release-ver tabular">v0.30.30–32</span>
+            <h3>Passkeys &amp; AI agent sign-in</h3>
+            <p>Save and use passkeys in Safari and other apps, and optionally approve Mac AI agents on the exact front-tab site via Touch ID.</p>
+          </article>
+          <article class="release-card">
+            <span class="release-ver tabular">v0.30.29</span>
+            <h3>Security checks &amp; TOTP codes</h3>
+            <p>Spot weak or reused passwords, opt into private HIBP leak checks, fill verification codes, and recover deleted items for 30 days.</p>
+          </article>
+          <article class="release-card">
+            <span class="release-ver tabular">v0.30.16–22</span>
+            <h3>Command bar &amp; Split View</h3>
+            <p>Floating ⌘T command bar, drag-to-split panes, Control-Tab MRU switching, optional tab archiving, and streaming site care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme');
+      document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+    });
+    var btns = document.querySelectorAll('[data-shot]');
+    var img = document.getElementById('hero-shot');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        img.src = '../../../site/assets/shots/' + b.dataset.shot;
+      });
+    });
+  </script>
+</body>
+</html>

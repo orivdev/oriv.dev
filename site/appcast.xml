@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.33</title>
+      <pubDate>Fri, 18 Dec 2026 04:50:08 GMT</pubDate>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>0.30.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.33</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;Fixed: on Mac, choosing Oriv in Apple Passwords' &lt;strong&gt;Export Data to Another App&lt;/strong&gt; did nothing. Oriv now opens its Passwords window straight away, asks for Touch ID, and shows what arrived for you to review, even if no browser window is open or Oriv wasn't running. If the transfer fails, Oriv now says so instead of doing nothing.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg" length="18303799" type="application/octet-stream" sparkle:edSignature="jCqzEOmEunc1TFz5Apfbd3pZoswy4ELsDoyUhTH4LqXUrH+DRXZoLiLmhNYo7pGpVYjqv2/ZewBoVfhep0l/Dg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.32</title>
       <pubDate>Thu, 17 Dec 2026 08:16:28 GMT</pubDate>
       <sparkle:version>83</sparkle:version>

@@ -1,201 +1,1469 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="x-dns-prefetch-control" content="off">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oriv — Quiet by design. A private browser for Mac</title>
-  <meta name="description" content="Meet Oriv, a free, open-source browser with Split View, ad and tracker blocking and optional Oriv Passwords. Public beta for macOS 26+. iPhone coming later.">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff8ef">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#211524">
-  <link rel="canonical" href="https://oriv.dev/">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Oriv">
-  <meta property="og:url" content="https://oriv.dev/">
-  <meta property="og:title" content="Oriv — Quiet by design.">
-  <meta property="og:description" content="A free, open-source browser for Mac with built-in ad blocking and optional Oriv Passwords. Public beta for macOS 26+.">
-  <meta property="og:image" content="https://oriv.dev/assets/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Oriv — Quiet by design.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Oriv — Quiet by design.">
-  <meta name="twitter:description" content="A free, open-source browser for Mac. Public beta for macOS 26+.">
-  <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg">
-  <link rel="stylesheet" href="assets/landing.css">
-  <script src="assets/landing.js" defer></script>
-</head>
-<body id="opening">
-  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
-    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
-    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
-  </svg>
-  <a class="skip" href="#story">Skip to content</a>
-  <header class="wrap">
-    <a class="brand" href="#opening"><img src="assets/Oriv-Icon-Default.png" width="38" height="38" alt="">Oriv</a>
-    <nav aria-label="Main" id="links">
-      <a href="#features">Features</a>
-      <a href="#passwords">Passwords</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#sync">iPhone</a>
-    </nav>
-    <div class="actions">
-      <a class="source" href="https://github.com/orivdev/browser"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-      <button class="button" data-download aria-haspopup="dialog"><svg aria-hidden="true"><use href="#download"/></svg>Download</button>
-      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
-      </button>
-    </div>
-  </header>
-  <main id="story">
-    <section class="hero" aria-labelledby="headline">
-      <div class="scene" aria-hidden="true">
-        <img src="assets/lake.svg" width="1600" height="880" alt="" fetchpriority="high">
-        <i></i>
-      </div>
-      <div class="intro wrap">
-        <h1 id="headline">Quiet by <em>design.</em></h1>
-        <p>Oriv is a free, open-source browser for Mac with built&#8209;in ad blocking and an optional password manager.</p>
-        <div class="actions">
-          <button class="button" data-download aria-haspopup="dialog"><svg aria-hidden="true"><use href="#download"/></svg>Download for Mac</button>
-          <a class="button secondary" href="#features">Explore Oriv <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        </div>
-        <small>macOS 26+ <span>·</span> Public beta</small>
-      </div>
-    </section>
-
-    <section class="section wrap" id="features" aria-labelledby="features-title">
-      <div class="center">
-        <p class="label" id="profiles">Profiles</p>
-        <h2 id="features-title">A place for <em>every tab.</em></h2>
-        <p>Keep work and personal browsing in separate profiles. Each gets its own tabs, cookies, bookmarks and history, right down to the colour of the window.</p>
-        <div role="group" aria-label="Preview a Mac profile" class="chooser">
-          <button aria-pressed="true" data-shot="page-personal">Personal</button>
-          <button aria-pressed="false" data-shot="profile-work">Work</button>
-          <button aria-pressed="false" data-shot="profile-study">Study</button>
-        </div>
-      </div>
-      <img class="window" id="preview" src="assets/shots/mac-page-personal.webp" alt="Oriv on Mac with the Personal profile and its purple sidebar" width="2880" height="1696" loading="lazy">
-      <div class="tools" id="address">
-        <article>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8H5a3 3 0 1 1 3-3v14a3 3 0 1 1-3-3h14a3 3 0 1 1-3 3V5a3 3 0 1 1 3 3H8Z"/></svg>
-          <h3>Command bar</h3>
-          <p>Press <kbd>⌘T</kbd> to search tabs, bookmarks, history and commands. Use <kbd>Control-Tab</kbd> to jump back to your last tab.</p>
-        </article>
-        <article>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 4v16M5 8h4"/></svg>
-          <h3>Split View</h3>
-          <p>Drag a tab from the sidebar onto the page to read two sites side by side. Drag the divider to give either one more room.</p>
-        </article>
-        <article>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11q0 2 2 2h12q2 0 2-2V8M10 12h4"/></svg>
-          <h3>Tab archive</h3>
-          <p>Choose when to archive unused tabs, from 12 hours to 30 days. Find them again with <kbd>⌘T</kbd> on the same Mac.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="passwords" aria-labelledby="passwords-title">
-      <div class="section wrap columns">
-        <div>
-          <p class="label">Beta · Off by default</p>
-          <h2 id="passwords-title">Oriv <em>Passwords.</em></h2>
-          <p>Save a login once. Fill it in Oriv, Safari and other apps. Turn on Oriv Passwords in Settings to encrypt passwords on your device and sync them through iCloud where available.</p>
-          <details>
-            <summary>Bring your logins with you</summary>
-            <p>Transfer directly from Apple Passwords or import a file from Chrome, Firefox or Bitwarden. Review everything before you save.</p>
-          </details>
-          <details>
-            <summary>Passkeys and verification codes</summary>
-            <p>Save and use passkeys in Safari and other apps. Websites in Oriv’s own tabs still need a permission from Apple before they can use passkeys.</p>
-            <p>Scan a setup QR code on the current page to save a verification code. Oriv can fill it next time you sign in.</p>
-          </details>
-          <details>
-            <summary>Security warnings and recovery</summary>
-            <p>See weak or reused passwords and opt into checks for leaked passwords. Recover logins and secure notes from Recently Deleted for 30 days.</p>
-          </details>
-        </div>
-        <article class="agents">
-          <div class="key-art" aria-hidden="true">
-            <svg viewBox="0 0 380 218">
-              <defs>
-                <linearGradient id="gold" x2=".4" y2="1">
-                  <stop stop-color="#fff1bd"/><stop offset=".4" stop-color="#e89a62"/>
-                  <stop offset=".7" stop-color="#ffdda2"/><stop offset="1" stop-color="#bc693e"/>
-                </linearGradient>
-                <path id="key" d="M-6 -10a48 48 0 1 0 0 23h96l6 13h12v-9h10v14h13V18h8V-5l-7-5Z"/>
-              </defs>
-              <g transform="translate(163 90) rotate(23)">
-                <use href="#key" y="5" fill="#893e32"/>
-                <use href="#key" fill="url(#gold)" stroke="#ffe2aa"/>
-                <path d="M-6 -3h139M-6 1h139" stroke="#aa5f40"/>
-                <circle cx="-52" cy="1" r="37" stroke="#fff4ce"/>
-                <circle cx="-52" cy="1" r="35" fill="#783044" stroke="#97492e" stroke-width="3"/>
-                <image href="assets/Oriv-Mark.svg" x="-85" y="-32" width="66" height="66"/>
-              </g>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oriv — Quiet by design. A private browser for Mac</title>
+    <meta
+      name="description"
+      content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
+    />
+    <link rel="canonical" href="https://oriv.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/" />
+    <meta property="og:title" content="Oriv — Quiet by design. A private browser for Mac" />
+    <meta
+      property="og:description"
+      content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oriv — Quiet by design. A private browser for Mac" />
+    <meta
+      name="twitter:description"
+      content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#FCF8F2" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+      const dark = document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+    </script>
+    <link rel="stylesheet" href="/assets/tokens.css" />
+    <link rel="stylesheet" href="/assets/landing.css" />
+    <script src="/assets/landing.js" defer></script>
+  </head>
+  <body id="opening">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap-xl header-inner">
+        <a class="brand" href="#opening">
+          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
+          <span>Oriv</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#browsing">Features</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#passwords">Passwords</a>
+          <a href="#iphone">iPhone</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
             </svg>
-            <div>••••••••</div>
+          </button>
+          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                stroke="none"
+                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+              />
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+            >Download
+          </button>
+          <button
+            class="icon-btn"
+            id="menu-toggle"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden>
+        <a href="#browsing">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#passwords">Passwords</a>
+        <a href="#iphone">iPhone</a>
+        <a href="#faq">FAQ</a>
+
+        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
+        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
+        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-stage">
+          <div class="hero-art" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+              <defs>
+                <!-- Sky gradient -->
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--sky-top)" />
+                  <stop offset="46%" stop-color="var(--sky-mid)" />
+                  <stop offset="72%" stop-color="var(--sky-low)" />
+                  <stop offset="100%" stop-color="var(--water-top)" />
+                </linearGradient>
+
+                <!-- Sun / Moon atmospheric halo -->
+                <radialGradient id="celestialHalo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--celestial-rim)" stop-opacity="0.72" />
+                  <stop offset="32%" stop-color="var(--halo)" stop-opacity="0.42" />
+                  <stop offset="70%" stop-color="var(--halo)" stop-opacity="0.12" />
+                  <stop offset="100%" stop-color="var(--halo)" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Celestial disc gradient -->
+                <radialGradient id="celestialDisc" cx="38%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="var(--celestial-rim)" />
+                  <stop offset="100%" stop-color="var(--celestial)" />
+                </radialGradient>
+
+                <!-- Horizon mist band -->
+                <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--mist)" stop-opacity="0" />
+                  <stop offset="65%" stop-color="var(--mist)" stop-opacity="0.52" />
+                  <stop offset="100%" stop-color="var(--mist)" stop-opacity="0.88" />
+                </linearGradient>
+
+                <!-- Water depth gradient -->
+                <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--water-top)" />
+                  <stop offset="40%" stop-color="var(--water-mid)" />
+                  <stop offset="100%" stop-color="var(--water-deep)" />
+                </linearGradient>
+
+                <!-- Reflected sun/moon column on water -->
+                <radialGradient id="waterGlow" cx="50%" cy="12%" r="65%">
+                  <stop offset="0%" stop-color="var(--water-glint)" stop-opacity="0.58" />
+                  <stop offset="48%" stop-color="var(--halo)" stop-opacity="0.24" />
+                  <stop offset="100%" stop-color="var(--halo)" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Lighthouse / headland lantern glow -->
+                <radialGradient id="beaconRadial" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--beacon)" stop-opacity="1" />
+                  <stop offset="35%" stop-color="var(--beacon)" stop-opacity="0.42" />
+                  <stop offset="100%" stop-color="var(--beacon)" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Seamless bottom merge into page canvas -->
+                <linearGradient id="canvasFade" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--canvas-fade)" stop-opacity="0" />
+                  <stop offset="68%" stop-color="var(--canvas-fade)" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="var(--canvas-fade)" stop-opacity="1" />
+                </linearGradient>
+
+                <!-- Reusable soaring seabird -->
+                <path
+                  id="bird"
+                  d="M-16,-4 C-9,-6 -4,-3 0,1 C4,-5 10,-8 16,-7 C9,-5 4,-1 1,4 L-1,3 C-4,-1 -9,-3 -16,-4 Z"
+                />
+
+                <!-- Reusable coastal cypress / pine silhouette (clean geometric woodblock style) -->
+                <g id="cypress">
+                  <path
+                    d="M0,-68 C5,-56 9,-44 7,-38 C12,-33 15,-22 12,-15 C16,-11 18,-3 14,0 L-14,0 C-18,-3 -16,-11 -12,-15 C-15,-22 -12,-33 -7,-38 C-9,-44 -5,-56 0,-68 Z"
+                  />
+                </g>
+              </defs>
+
+              <!-- 1. Open sky canvas (y = 0..460 kept intentionally airy for display type) -->
+              <rect width="1600" height="900" fill="url(#skyGrad)" />
+
+              <!-- 2. Quiet night stars (visible in dark theme only) -->
+              <g fill="#FFF5E6" opacity="var(--star-op)">
+                <circle cx="148" cy="112" r="1.4" />
+                <circle cx="264" cy="78" r="1.1" />
+                <circle cx="388" cy="154" r="1.3" />
+                <circle cx="512" cy="88" r="0.9" />
+                <circle cx="1116" cy="96" r="1.2" />
+                <circle cx="1264" cy="72" r="1.5" />
+                <circle cx="1392" cy="138" r="1.1" />
+                <circle cx="1478" cy="92" r="1.3" />
+                <circle cx="192" cy="224" r="1.0" />
+                <circle cx="1340" cy="212" r="1.2" />
+                <circle cx="1442" cy="256" r="0.9" />
+                <circle cx="96" cy="268" r="1.1" />
+              </g>
+
+              <!-- 3. Celestial body & concentric atmospheric glow (anchored right-of-center, clear of headline) -->
+              <g transform="translate(1196 426)">
+                <circle r="290" fill="url(#celestialHalo)" />
+                <circle r="108" fill="var(--halo)" opacity="0.22" />
+                <circle r="54" fill="url(#celestialDisc)" />
+              </g>
+
+              <!-- 4. High wispy horizon clouds (pausable gentle drift) -->
+              <g fill="var(--cloud)" opacity="0.62" class="cloud-drift-slow">
+                <path d="M-40,340 C95,332 185,352 292,356 C355,358 410,364 468,366 L-40,366 Z" />
+                <path
+                  d="M1050,362 C1118,354 1172,340 1246,345 C1308,349 1356,336 1435,340 C1505,344 1565,338 1640,342 L1640,372 L1050,372 Z"
+                />
+              </g>
+              <g fill="var(--cloud)" opacity="0.40" class="cloud-drift-fast">
+                <path d="M140,428 C218,419 288,424 374,428 C412,430 448,434 476,436 L140,436 Z" />
+                <path d="M980,452 C1048,444 1106,447 1188,450 C1238,452 1278,456 1310,458 L980,458 Z" />
+              </g>
+
+              <!-- 5. Distant birds gliding across calm sky -->
+              <g fill="var(--bird)" opacity="0.72">
+                <use href="#bird" transform="translate(318 392) rotate(10) scale(0.86)" />
+                <use href="#bird" transform="translate(362 374) rotate(-6) scale(0.60)" />
+                <use href="#bird" transform="translate(392 406) rotate(14) scale(0.45)" />
+                <use href="#bird" transform="translate(1062 478) rotate(-8) scale(0.50)" />
+                <use href="#bird" transform="translate(1098 466) rotate(-14) scale(0.36)" />
+              </g>
+
+              <!-- 6. Receding mountain ranges (smooth architectural Bézier curves) -->
+              <!-- Far range -->
+              <path
+                fill="var(--ridge-far)"
+                d="
+    M0,456
+    C110,432 215,448 345,498
+    C455,540 572,588 710,596
+    C838,604 958,564 1082,534
+    C1216,502 1365,442 1510,404
+    L1600,384 L1600,640 L0,640 Z"
+              />
+
+              <!-- Soft veil between far and mid ridges -->
+              <rect x="0" y="452" width="1600" height="190" fill="url(#mistBand)" opacity="0.58" />
+
+              <!-- Mid range -->
+              <path
+                fill="var(--ridge-mid)"
+                d="
+    M0,488
+    C125,478 242,516 376,558
+    C496,596 618,620 756,622
+    C910,624 1044,586 1188,548
+    C1322,512 1468,474 1600,458
+    L1600,640 L0,640 Z"
+              />
+
+              <!-- Second atmospheric mist veil -->
+              <rect x="0" y="518" width="1600" height="122" fill="url(#mistBand)" opacity="0.72" />
+
+              <!-- Near coastal ridges framing the calm bay -->
+              <path
+                fill="var(--ridge-near)"
+                d="
+    M0,522
+    C118,546 254,584 412,608
+    C520,624 606,632 678,635
+    L0,640 Z
+    M1600,506
+    C1465,536 1326,574 1170,602
+    C1082,618 1004,628 936,635
+    L1600,640 Z"
+              />
+
+              <!-- Quiet distant headland point + tiny architectural lighthouse beacon on far right spit -->
+              <g fill="var(--headland)">
+                <path d="M0,562 C92,588 214,616 364,634 C432,642 486,646 530,648 L0,652 Z" />
+                <path d="M1600,554 C1496,584 1372,614 1236,632 C1176,640 1126,645 1084,648 L1600,652 Z" />
+                <!-- Subtle lighthouse silhouette on the right headland spit -->
+                <path d="M1262,630 L1264.5,604 L1269.5,604 L1272,630 Z" />
+                <rect x="1263.5" y="601" width="7" height="3" rx="0.8" />
+                <path d="M1263,601 L1267,596 L1271,601 Z" />
+              </g>
+              <g opacity="var(--beacon-op)">
+                <g class="beacon-glow">
+                  <circle cx="1267" cy="602.5" r="16" fill="url(#beaconRadial)" />
+                  <circle cx="1267" cy="602.5" r="2.2" fill="var(--beacon)" />
+                </g>
+              </g>
+
+              <!-- 7. Still bay water -->
+              <rect x="0" y="634" width="1600" height="266" fill="url(#waterGrad)" />
+
+              <!-- Reflected headland shadows in calm water -->
+              <path
+                fill="var(--ridge-near)"
+                opacity="0.34"
+                d="
+    M0,636 L530,648 C430,660 280,672 140,686 L0,698 Z
+    M1600,636 L1084,648 C1190,660 1340,674 1480,688 L1600,700 Z"
+              />
+
+              <!-- Reflected celestial light pool on water -->
+              <ellipse cx="1196" cy="706" rx="285" ry="128" fill="url(#waterGlow)" />
+
+              <!-- Clean geometric water ripples & specular light ribbons (hand-composed, balanced) -->
+              <g fill="var(--water-glint)" class="glint-pulse">
+                <!-- Celestial reflection column -->
+                <rect x="1152" y="644" width="88" height="2.2" rx="1.1" opacity="0.72" />
+                <rect x="1136" y="654" width="118" height="2.4" rx="1.2" opacity="0.64" />
+                <rect x="1162" y="665" width="76" height="2.6" rx="1.3" opacity="0.76" />
+                <rect x="1124" y="678" width="142" height="2.8" rx="1.4" opacity="0.58" />
+                <rect x="1156" y="693" width="96" height="3.0" rx="1.5" opacity="0.68" />
+                <rect x="1116" y="710" width="160" height="3.2" rx="1.6" opacity="0.52" />
+                <rect x="1148" y="729" width="112" height="3.4" rx="1.7" opacity="0.46" />
+                <rect x="1102" y="750" width="178" height="3.6" rx="1.8" opacity="0.38" />
+                <rect x="1144" y="774" width="124" height="3.8" rx="1.9" opacity="0.30" />
+                <!-- Ambient calm water lines across the open bay -->
+                <rect x="520" y="656" width="84" height="1.8" rx="0.9" opacity="0.28" />
+                <rect x="688" y="668" width="112" height="2.0" rx="1.0" opacity="0.30" />
+                <rect x="820" y="652" width="66" height="1.8" rx="0.9" opacity="0.26" />
+                <rect x="448" y="694" width="96" height="2.2" rx="1.1" opacity="0.24" />
+                <rect x="612" y="716" width="128" height="2.4" rx="1.2" opacity="0.26" />
+                <rect x="780" y="738" width="94" height="2.6" rx="1.3" opacity="0.24" />
+                <rect x="960" y="724" width="78" height="2.4" rx="1.2" opacity="0.28" />
+                <rect x="364" y="754" width="116" height="2.6" rx="1.3" opacity="0.20" />
+                <rect x="546" y="784" width="144" height="2.8" rx="1.4" opacity="0.18" />
+              </g>
+
+              <!-- 8. Focal Sailboat with integrated Oriv woven mark (positioned at x=960, always visible across crops) -->
+              <g class="boat-bob">
+                <g transform="translate(960 676)">
+                  <!-- Water reflection below hull -->
+                  <g opacity="0.44">
+                    <rect x="-56" y="4" width="112" height="3" rx="1.5" fill="var(--hull)" />
+                    <rect x="-42" y="11" width="84" height="2.5" rx="1.2" fill="var(--sail-jib)" opacity="0.65" />
+                    <rect
+                      x="-4"
+                      y="17"
+                      width="46"
+                      height="2.6"
+                      rx="1.3"
+                      fill="var(--water-glint)"
+                      opacity="0.72"
+                    />
+                    <rect x="-32" y="24" width="32" height="2.4" rx="1.2" fill="var(--sail-jib)" opacity="0.55" />
+                    <rect x="2" y="31" width="36" height="2.6" rx="1.3" fill="var(--water-glint)" opacity="0.55" />
+                    <rect
+                      x="-18"
+                      y="39"
+                      width="42"
+                      height="2.4"
+                      rx="1.2"
+                      fill="var(--water-glint)"
+                      opacity="0.38"
+                    />
+                  </g>
+                  <!-- Subtle wake ribbon -->
+                  <path fill="var(--water-glint)" opacity="0.72" d="M-136,1 L58,-1 L92,1.5 L-22,3.2 Z" />
+                  <!-- Mast & boom -->
+                  <rect x="-3" y="-118" width="2.4" height="108" fill="var(--hull)" />
+                  <rect x="-44" y="-18" width="88" height="2.2" rx="1" fill="var(--hull)" />
+                  <!-- Aft / jib sail (mulberry crimson) -->
+                  <path fill="var(--sail-jib)" d="M-6,-108 C-34,-66 -44,-34 -46,-19 C-29,-23 -16,-21 -6,-19 Z" />
+                  <!-- Pennant flag -->
+                  <path fill="var(--sail-jib)" d="M-3,-118 L-24,-113 L-3,-109 Z" />
+                  <!-- Main sail (warm porcelain cream with sunlit edge shadow) -->
+                  <path fill="var(--sail-main)" d="M1,-112 C38,-72 47,-38 48,-19 C26,-24 12,-22 1,-19 Z" />
+                  <path
+                    fill="var(--sail-shade)"
+                    opacity="0.55"
+                    d="M1,-112 C38,-72 47,-38 48,-19 L41,-20 C35,-55 24,-85 1,-112 Z"
+                  />
+                  <!-- Integrated geometric Oriv woven-ring emblem on mainsail -->
+                  <g
+                    transform="translate(20 -48) scale(.032)"
+                    fill="none"
+                    stroke="var(--sail-jib)"
+                    stroke-width="72"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M-43,178 -76,153 -107,126 -136,96 -163,64 -186,31 -206,-2 -221,-36 -233,-69 -240,-100 -242,-130 -240,-157 -233,-181 -221,-201 -206,-218 -186,-231 -163,-239 -136,-242 -107,-241 -76,-235 -43,-224 M43,-178 76,-153 107,-126 136,-96 163,-64 186,-31 206,2 221,36 233,69 240,100 242,130 240,157 233,181 221,201 206,218 186,231 163,239 136,242 107,241 76,235 43,224 M178,43 153,76 126,107 96,136 64,163 31,186 -2,206 -36,221 -69,233 -100,240 -130,242 -157,240 -181,233 -201,221 -218,206 -231,186 -239,163 -242,136 -241,107 -235,76 -224,43 M-178,-43 -153,-76 -126,-107 -96,-136 -64,-163 -31,-186 2,-206 36,-221 69,-233 100,-240 130,-242 157,-240 181,-233 201,-221 218,-206 231,-186 239,-163 242,-136 241,-107 235,-76 224,-43"
+                    />
+                  </g>
+                  <!-- Hull -->
+                  <path
+                    fill="var(--hull)"
+                    d="M-54,-12 C-12,-7 22,-8 54,-14 L40,0 L-36,0 C-46,-2 -50,-6 -54,-12 Z"
+                  />
+                </g>
+              </g>
+
+              <!-- 9. Framing near coves with restrained architectural cypress silhouettes (kept cleanly at edges) -->
+              <g fill="var(--fore-shore)">
+                <!-- Left cove -->
+                <path d="M0,596 C58,616 116,642 178,668 C242,695 294,714 368,732 C260,750 130,766 0,782 Z" />
+                <use href="#cypress" transform="translate(36 626) scale(2.2)" />
+                <use href="#cypress" transform="translate(88 648) scale(1.65)" />
+                <use href="#cypress" transform="translate(132 670) scale(1.18)" />
+                <use href="#cypress" transform="translate(184 686) scale(0.86)" />
+                <use href="#cypress" transform="translate(232 706) scale(0.62)" />
+                <!-- Right cove -->
+                <path
+                  d="M1600,584 C1536,610 1472,642 1408,672 C1344,702 1288,722 1218,740 C1330,756 1468,770 1600,784 Z"
+                />
+                <use href="#cypress" transform="translate(1564 614) scale(2.35)" />
+                <use href="#cypress" transform="translate(1510 642) scale(1.75)" />
+                <use href="#cypress" transform="translate(1458 666) scale(1.22)" />
+                <use href="#cypress" transform="translate(1408 688) scale(0.88)" />
+                <use href="#cypress" transform="translate(1360 710) scale(0.60)" />
+              </g>
+
+              <!-- 10. Seamless bottom fade into page canvas so the real Mac window bridges naturally over the bay -->
+              <rect x="0" y="742" width="1600" height="158" fill="url(#canvasFade)" />
+            </svg>
           </div>
-          <p class="label">AI agents · Mac beta</p>
-          <h3>You approve the site.<br>Oriv fills the login.</h3>
-          <p>Use Touch ID to let an AI agent sign in on the exact site in your front tab. Access lasts up to eight hours. Revoke it anytime in Settings. The agent never sees your password or verification code.</p>
-        </article>
-      </div>
-    </section>
+          <div class="hero-grain"></div>
+          <div class="hero-intro">
+            <div class="hero-pill tabular">
+              <span class="dot"></span> Public beta · <span class="oriv-version">v0.30.33</span> · macOS 26+
+            </div>
+            <h1 id="headline">Quiet by <em>design.</em></h1>
+            <p class="lead">
+              Oriv is a free, open-source browser for Mac and iPhone, built with SwiftUI and Apple WebKit. It
+              includes profiles, Split View, ad and cookie-banner blocking, and an optional encrypted password
+              manager. No telemetry.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+                >Download for Mac
+              </button>
+              <a class="btn btn-secondary btn-lg" href="#browsing">Explore features</a>
+            </div>
+            <p class="hero-meta tabular">
+              Free &amp; MIT open source <span>·</span> Apple silicon &amp; Intel <span class="separator">·</span>
+              <span class="rollout">iPhone · TestFlight, then App Store</span>
+            </p>
+          </div>
+          <button id="motion-toggle" aria-pressed="false">Pause motion</button>
+        </div>
 
-    <div class="wrap section columns pair">
-      <section id="privacy" aria-labelledby="privacy-title">
-        <p class="label">Privacy</p>
-        <h2 id="privacy-title">Site by <em>site.</em></h2>
-        <p>Block ads and trackers, then adjust the rules for any site. Oriv leaves blocking off by default on some streaming services to keep playback working.</p>
-        <p id="private">Private windows keep pages out of your history and discard site data when you close them. Oriv has no analytics or telemetry.</p>
-        <div class="panel">
-          <img src="assets/shots/mac-site-privacy.webp" alt="Site Privacy settings for blocking ads, cleaning tracking links and handling cookie banners" width="720" height="1118" loading="lazy">
+        <!-- Docked real Mac browser showcase -->
+        <div class="hero-showcase wrap">
+          <div class="switcher-bar">
+            <div class="segmented" role="group" aria-label="Preview Oriv for Mac views">
+              <button type="button" aria-pressed="true" data-shot="mac-page-personal.webp">
+                <span class="swatch" style="background: var(--oriv-swatch-mulberry)"></span>Personal
+              </button>
+              <button type="button" aria-pressed="false" data-shot="mac-profile-work.webp">
+                <span class="swatch" style="background: var(--oriv-swatch-ocean)"></span>Work
+              </button>
+              <button type="button" aria-pressed="false" data-shot="mac-profile-study.webp">
+                <span class="swatch" style="background: var(--oriv-swatch-fern)"></span>Study
+              </button>
+              <button type="button" aria-pressed="false" data-shot="mac-start.webp">Start page</button>
+              <button type="button" aria-pressed="false" data-shot="mac-address.webp">Address bar</button>
+              <button type="button" aria-pressed="false" data-shot="mac-private.webp">
+                <span class="swatch" style="background: var(--oriv-private-ink)"></span>Private
+              </button>
+            </div>
+          </div>
+          <div class="mac-frame">
+            <img
+              id="hero-shot"
+              src="/assets/shots/mac-page-personal.webp"
+              width="2880"
+              height="1696"
+              alt="Oriv for Mac showing the Personal profile with Liquid Glass sidebar and clean article page"
+            />
+          </div>
+          <p class="showcase-caption">
+            Real screenshots of Oriv for Mac. Each profile keeps its own tabs, cookies, bookmarks, history, and
+            window look.
+          </p>
         </div>
       </section>
-      <section id="sync" aria-labelledby="phone-title">
-        <p class="label">iPhone · Coming later</p>
-        <h2 id="phone-title">Pick up on <em>iPhone.</em></h2>
-        <p>Use Handoff to take a page from one device to the other. Turn on iCloud sync to share tabs, bookmarks and history across your devices.</p>
-        <p>The plan for iPhone is TestFlight, then App Store. The public beta is available on Mac today.</p>
-        <div class="panel">
-          <img src="assets/shots/iphone-tabs.webp" alt="Open tabs in Oriv’s iPhone tab grid" width="804" height="1748" loading="lazy">
-          <img src="assets/shots/iphone-page.webp" alt="An article open in Oriv on iPhone" width="804" height="1748" loading="lazy">
+      <section id="releases" class="band-subtle release-strip" aria-labelledby="releases-title">
+        <div class="wrap">
+          <div class="release-head">
+            <h2 id="releases-title">What’s new in the public beta</h2>
+            <a href="https://github.com/orivdev/browser/releases">All releases on GitHub →</a>
+          </div>
+          <div class="release-grid">
+            <article class="release-card">
+              <span class="release-ver tabular">v0.30.33 · Dec 2026</span>
+              <h3>Direct Apple Passwords transfer</h3>
+              <p>
+                Exporting to Oriv from Apple Passwords opens the Passwords window straight away on Mac to review
+                what arrived.
+              </p>
+            </article>
+            <article class="release-card">
+              <span class="release-ver tabular">v0.30.30–32</span>
+              <h3>Passkeys &amp; AI agent sign-in</h3>
+              <p>
+                Save and use passkeys in Safari and other apps, and approve Mac AI sign-ins with Touch ID. Both
+                features are in beta and off by default.
+              </p>
+            </article>
+            <article class="release-card">
+              <span class="release-ver tabular">v0.30.29</span>
+              <h3>Security checks &amp; TOTP codes</h3>
+              <p>
+                Spot weak or reused passwords, opt into private Have I Been Pwned leak checks, fill verification
+                codes, and recover deleted items for 30 days.
+              </p>
+            </article>
+            <article class="release-card">
+              <span class="release-ver tabular">v0.30.16–22</span>
+              <h3>Command bar &amp; Split View</h3>
+              <p>
+                Floating ⌘T command bar, drag-to-split panes, Control-Tab recent tabs, optional tab archiving, and
+                streaming exceptions.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
-    </div>
-
-    <section class="center section wrap" id="open-source" aria-labelledby="source-title">
-      <img src="assets/Oriv-Icon-Default.png" width="76" height="76" alt="" loading="lazy">
-      <h2 id="source-title">Made in the <em>open.</em></h2>
-      <p>Built with SwiftUI and Apple WebKit. Free and open source.</p>
-      <div class="actions">
-        <button class="button" data-download aria-haspopup="dialog"><svg aria-hidden="true"><use href="#download"/></svg>Download for Mac</button>
-        <a class="button secondary" href="https://github.com/orivdev/browser"><svg aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+      <div id="features">
+        <section id="browsing" class="band">
+          <div class="wrap">
+            <div class="section-header">
+              <div class="eyebrow-row">
+                <span class="eyebrow">Browsing &amp; tabs</span><span class="badge badge-info">Mac</span>
+              </div>
+              <h2>Every tab, <em>where you left it.</em></h2>
+              <p class="lead">
+                A floating Liquid Glass sidebar, memory-aware live tabs and predictable tab placement. Links open
+                beside their source. Closing them takes you back up the chain. Oriv asks before closing a page with
+                unsent text you typed.
+              </p>
+            </div>
+            <div class="bento">
+              <article class="card span-7">
+                <div class="card-top">
+                  <span class="icon-pill" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <rect x="3" y="4" width="18" height="16" rx="3" />
+                      <path d="M9 4v16" /></svg
+                  ></span>
+                  <span class="badge badge-info">Mac</span>
+                </div>
+                <h3>Floating Liquid Glass sidebar &amp; favicon rail</h3>
+                <p>
+                  Resize the sidebar from 220 to 360 pt, collapse it to a 72 pt rail, or find tabs by title or
+                  host. Adaptive favicons keep the four-column pinned grid easy to scan.
+                </p>
+                <p>
+                  Pins have no close button. Press <kbd>⌘W</kbd> on a pin to return to your last tab. Click a
+                  speaker icon to mute a tab.
+                </p>
+                <div class="kbd-strip">
+                  <span class="kbd-pair"><kbd>⌥⌘S</kbd> Toggle rail</span>
+                  <span class="kbd-pair"><kbd>⇧⌘A</kbd> Search tabs</span>
+                  <span class="kbd-pair"><kbd>⌃⌘M</kbd> Mute tab</span>
+                  <span class="kbd-pair"><kbd>⌥⌘←</kbd><kbd>⌥⌘→</kbd> Profiles</span>
+                </div>
+              </article>
+              <article class="card span-5">
+                <div class="card-top">
+                  <span class="icon-pill icon-pill--success" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4" /></svg
+                  ></span>
+                  <span class="badge badge-success">Memory-aware</span>
+                </div>
+                <h3>Tabs that stay loaded</h3>
+                <p>
+                  The active Mac profile keeps one page live per GB of RAM, from 8 to 32 pages. Inactive profiles
+                  get half that limit. Live pages keep your scroll position, video time and drafts.
+                </p>
+                <p>
+                  Above the limit, Oriv unloads pages idle for ten minutes, oldest first, sparing the three most
+                  recent tabs. Under memory pressure, macOS can still cause unused pages to unload.
+                </p>
+              </article>
+              <article class="card span-4" id="address">
+                <div class="card-top">
+                  <span class="icon-pill" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="m20 20-3.5-3.5" /></svg
+                  ></span>
+                  <kbd>⌘T</kbd>
+                </div>
+                <h3>Command bar</h3>
+                <p>
+                  Search recent and open tabs, bookmarks, history and commands on your Mac. Escape closes the bar
+                  without creating a tab. Pages can’t take focus while you type.
+                </p>
+                <p>
+                  Press Tab after yt, wiki, gh or maps to search that site. <kbd>⌘Return</kbd> opens a result in
+                  the background.
+                </p>
+              </article>
+              <article class="card span-4">
+                <div class="card-top">
+                  <span class="icon-pill" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <path d="M17 2l4 4-4 4" />
+                      <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+                      <path d="M7 22l-4-4 4-4" />
+                      <path d="M21 13v1a4 4 0 0 1-4 4H3" /></svg
+                  ></span>
+                  <kbd>⌃Tab</kbd>
+                </div>
+                <h3>Control-Tab switcher</h3>
+                <p>
+                  Tap Control-Tab to return to the previous tab. Hold Control to browse recent tabs with Tab or the
+                  arrows, like <kbd>⌘Tab</kbd> for apps.
+                </p>
+                <p>
+                  Choose sidebar order in Settings → General → Tabs. <kbd>⌘⇧]</kbd> and <kbd>⌘⇧[</kbd> always
+                  follow that order.
+                </p>
+              </article>
+              <article class="card span-4">
+                <div class="card-top">
+                  <span class="icon-pill" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <rect x="3" y="4" width="18" height="16" rx="3" />
+                      <path d="M12 4v16" /></svg
+                  ></span>
+                  <kbd>⌥⌘\</kbd>
+                </div>
+                <h3>Split View</h3>
+                <p>
+                  Drag a sidebar tab onto either half of a page or right-click a link to open it alongside the
+                  current tab. The address bar, navigation and Find follow the pane you click.
+                </p>
+                <p>
+                  Drag the divider to resize, double-click to equalize or swap panes in the toolbar. Regular pairs
+                  save with your session.
+                </p>
+              </article>
+              <article class="card span-6">
+                <div class="card-top">
+                  <span class="icon-pill icon-pill--info" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24">
+                      <rect x="3" y="4" width="18" height="5" rx="1" />
+                      <path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4" /></svg
+                  ></span>
+                  <span class="badge badge-beta">Off by default</span>
+                </div>
+                <h3>Auto-archive unused tabs</h3>
+                <p>
+                  Choose 12 hours, 1 day, 1 week or 30 days in Settings → General → Tabs. Current, pinned, private
+                  and visible split tabs stay open, as do tabs with audio, camera, microphone, screen sharing,
+                  downloads or unsent text.
+                </p>
+                <p>
+                  Reopen up to 200 tabs from <kbd>⌘T</kbd> or Library → Archived Tabs. The archive stays on this
+                  Mac and clears with history.
+                </p>
+              </article>
+              <article class="card span-6">
+                <div class="card-top">
+                  <span class="icon-pill" aria-hidden="true"
+                    ><svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12M4 18h8" /></svg
+                  ></span>
+                  <span class="badge badge-neutral">Reader &amp; Find</span>
+                </div>
+                <h3>Downloads, Reader &amp; Find</h3>
+                <p>
+                  Track downloads with a progress ring and save to external drives. Downloads resume after a
+                  connection drop. Regular downloads continue when you reopen Oriv. Private downloads stop on quit.
+                </p>
+                <p>
+                  Find (<kbd>⌘F</kbd>) highlights matches as you type. Use <kbd>⌘G</kbd> or <kbd>⇧⌘G</kbd> to move,
+                  <kbd>⌘E</kbd> for selected text and Escape to clear. On Mac only, Read Page Text opens a
+                  temporary sheet with adjustable type.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
-  </main>
-  <footer class="wrap">
-    <a class="brand" href="#opening"><img src="assets/Oriv-Icon-Default.png" width="32" height="32" alt="" loading="lazy">Oriv</a>
-    <nav aria-label="Footer">
-      <a href="privacy/">Privacy policy</a>
-      <a href="support/">Support</a>
-      <a href="pulse/">Oriv Pulse</a>
-      <a href="https://github.com/orivdev/browser/releases">Releases <svg aria-hidden="true"><use href="#external"/></svg></a>
-    </nav>
-  </footer>
-  <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
-    <form method="dialog"><button id="dl-close" aria-label="Close download dialog">×</button></form>
-    <img src="assets/Oriv-Icon-Default.png" width="60" height="60" alt="">
-    <h2 id="dl-modal-title">Download Oriv</h2>
-    <p>Free public beta for macOS 26+.</p>
-    <p>Download the disk image directly from GitHub. Oriv uses Sparkle for automatic updates. You can change this in Settings.</p>
-    <!-- The release script updates this URL in place. -->
-    <a class="button dl-ready" href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"><svg aria-hidden="true"><use href="#download"/></svg>Download DMG</a>
-  </dialog>
-</body>
+      <section id="profiles" class="band band-subtle">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row"><span class="eyebrow">Profiles &amp; themes</span></div>
+            <h2>Separate spaces, <em>styled to match.</em></h2>
+            <p class="lead">Keep Personal, Work, Study and side projects apart. Give each its own window look.</p>
+          </div>
+          <div class="bento align-center">
+            <div class="span-6 stack">
+              <ul class="layer-list">
+                <li class="layer-item">
+                  <strong>Separate by profile</strong
+                  ><span
+                    >Each profile has its own tabs, WebKit cookies and site storage, bookmarks, history, downloads
+                    and preferences. Switch in place without rebuilding the window or losing form text.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Switch on Mac</strong
+                  ><span
+                    >Choose from 45 symbols or any emoji. Click a tile in the sidebar, swipe with two fingers on
+                    the trackpad, or use <kbd>⌃1…9</kbd> and <kbd>⌥⌘←</kbd> / <kbd>⌥⌘→</kbd>.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Archive or delete</strong
+                  ><span
+                    >Archive a profile on this device once downloads and edited forms are clear. Deleting an
+                    additional profile removes its local data and propagates to updated devices when they
+                    sync.</span
+                  >
+                </li>
+              </ul>
+              <ul class="layer-list">
+                <li class="layer-item">
+                  <strong>Four appearances</strong
+                  ><span
+                    >System follows your device. Light and Dark use Graphite, while Black has a true black canvas.
+                    Your choice can sync per profile between Mac and iPhone.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Adapts to the page</strong
+                  ><span
+                    >The glass toolbar picks up a site’s pinned header or background. Oriv respects Reduce Motion,
+                    Reduce Transparency and Increase Contrast.</span
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="span-6 card">
+              <h3>A different look on each Mac</h3>
+              <p>
+                Choose Glass or opaque Flat. Use Graphite, your profile color, a preset or a custom macOS color.
+                Add a second color for a diagonal blend. Glass offers a 0–100% see-through slider with contrast
+                guards.
+              </p>
+              <div class="tint-preview">
+                <div class="mac-frame">
+                  <img
+                    src="/assets/shots/mac-start.webp"
+                    width="2880"
+                    height="1696"
+                    alt="Oriv’s Mac start page"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+              <div class="swatches" role="group" aria-label="Preview a frame tint">
+                <button
+                  aria-label="Mulberry"
+                  title="Mulberry"
+                  style="--tone: var(--oriv-swatch-mulberry)"
+                  aria-pressed="true"
+                ></button
+                ><button
+                  aria-label="Ocean"
+                  title="Ocean"
+                  style="--tone: var(--oriv-swatch-ocean)"
+                  aria-pressed="false"
+                ></button
+                ><button
+                  aria-label="Fern"
+                  title="Fern"
+                  style="--tone: var(--oriv-swatch-fern)"
+                  aria-pressed="false"
+                ></button
+                ><button
+                  aria-label="Amber"
+                  title="Amber"
+                  style="--tone: var(--oriv-swatch-amber)"
+                  aria-pressed="false"
+                ></button
+                ><button
+                  aria-label="Slate"
+                  title="Slate"
+                  style="--tone: var(--oriv-swatch-slate)"
+                  aria-pressed="false"
+                ></button
+                ><button aria-label="Rose" title="Rose" style="--tone: #df95ac" aria-pressed="false"></button
+                ><button aria-label="Peach" title="Peach" style="--tone: #f7b494" aria-pressed="false"></button
+                ><button aria-label="Butter" title="Butter" style="--tone: #e9ce7e" aria-pressed="false"></button
+                ><button aria-label="Mint" title="Mint" style="--tone: #97decb" aria-pressed="false"></button
+                ><button aria-label="Sage" title="Sage" style="--tone: #9fba94" aria-pressed="false"></button
+                ><button aria-label="Sky" title="Sky" style="--tone: #9ecaea" aria-pressed="false"></button
+                ><button
+                  aria-label="Lavender"
+                  title="Lavender"
+                  style="--tone: #baa8e4"
+                  aria-pressed="false"
+                ></button>
+              </div>
+              <p class="caption" aria-live="polite">Frame tint · Mulberry</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="privacy" class="band">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row">
+              <span class="eyebrow">Privacy &amp; protection</span
+              ><span class="badge badge-success">No telemetry</span>
+            </div>
+            <h2>Protected by default, <em>site by site.</em></h2>
+            <p class="lead">
+              WebKit applies bundled ad, tracker and cookie-banner rules. No background list downloads, remote
+              suggestion servers or analytics.
+            </p>
+          </div>
+          <div class="bento">
+            <div class="span-5 stage-mat stage-mat--warm">
+              <img
+                class="shot-popover"
+                src="/assets/shots/mac-site-privacy.webp"
+                width="720"
+                height="1118"
+                alt="Site Privacy popover showing Balanced mode and site controls"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="span-7">
+              <ul class="layer-list">
+                <li class="layer-item">
+                  <strong>Ad &amp; tracker blocking</strong
+                  ><span
+                    >Choose Off, Balanced or Strict for bundled EasyList and EasyPrivacy rules. Adjust protection
+                    for the exact hostname in Site Privacy.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>YouTube filtering</strong
+                  ><span
+                    >On by default on YouTube hosts with ad blocking enabled. Oriv’s MIT-licensed filter has an
+                    optional “Skip ads that still start” switch.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Cookie banners</strong
+                  ><span
+                    >Reject tries DuckDuckGo Autoconsent opt-outs by default. If that fails, EasyList Cookie rules
+                    can hide the banner without deciding consent. Choose Hide or Off instead.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Clean links</strong
+                  ><span
+                    >Remove <code>utm_*</code>, fbclid, gclid, msclkid, mc_eid, twclid and other tracking keys on
+                    eligible visits, Copy Link and Share. Navigation also unwraps known Google, Facebook and
+                    Instagram links. Recognized signed, OAuth and checkout links stay intact. Copy Original Link
+                    keeps the raw URL.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>HTTPS &amp; Global Privacy Control</strong
+                  ><span
+                    >Eligible public HTTP visits upgrade to HTTPS with confirmation before falling back. Localhost,
+                    .local and private networks are exempt. On macOS and iOS 27+, native GPC sends
+                    <code>Sec-GPC: 1</code>.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="table-wrap" role="region" aria-label="Ad and tracker blocking" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Mode</th>
+                  <th scope="col">What runs</th>
+                  <th scope="col">Best for</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Off</th>
+                  <td>Disables ad, tracker and YouTube blocking. Other privacy layers have separate controls.</td>
+                  <td>Troubleshooting a site.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Balanced <span class="badge badge-success">Default</span></th>
+                  <td>Supported EasyList and EasyPrivacy network rules with light cosmetic filtering.</td>
+                  <td>Everyday browsing.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Strict</th>
+                  <td>Broader cosmetics, first-party analytics rules and AdGuard’s CNAME-cloaked tracker list.</td>
+                  <td>
+                    Extra protection. The ~139 MiB cache clears on the next launch if no profile uses Strict.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bento">
+            <article class="card span-6">
+              <h3>Streaming defaults</h3>
+              <p>
+                To avoid playback failures and account locks, Oriv leaves ad and tracker blocking off on
+                JioHotstar, Netflix, Prime Video, Disney+, Hulu, Max, Peacock, Paramount+, Crunchyroll, SonyLIV,
+                ZEE5, JioCinema, Sun NXT, aha and Spotify. Link cleaning, HTTPS, cookie controls and available GPC
+                stay on. Override a site in Site Privacy or disable the list in Settings → Privacy.
+              </p>
+            </article>
+            <article class="card span-6">
+              <h3>Fix or forget a site</h3>
+              <p>
+                Choose “Site broken? Turn protections off for this site” and reload later to keep an unfinished
+                form. Reset Site Protections restores defaults. Forget This Site clears a domain’s cookies, website
+                data, history, history suggestions, cached icons and snapshots in this profile. Your bookmarks
+                stay.
+              </p>
+            </article>
+          </div>
+          <div id="private" class="bento align-center">
+            <div class="span-7">
+              <div class="mac-frame">
+                <img
+                  src="/assets/shots/mac-private.webp"
+                  width="2880"
+                  height="1696"
+                  alt="Oriv private window with Amethyst Dusk sidebar"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+            <div class="span-5">
+              <span class="badge badge-private">Private</span>
+              <ul class="layer-list">
+                <li class="layer-item">
+                  <strong>Private windows &amp; tabs</strong
+                  ><span
+                    >Open a separate Amethyst Dusk session with <kbd>⌥⇧⌘N</kbd> or an in-window private tab with
+                    <kbd>⌘⇧N</kbd>. By default each new Oriv private tab has fresh memory-only cookies, local
+                    storage, IndexedDB and caches. Site-created pop-ups share the opener’s store until the group
+                    closes.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Links from other apps</strong
+                  ><span
+                    >Links from Mail, Messages and other apps open signed out by default in a separate private
+                    window or iPhone tab group. In the “Opened privately” banner, choose a profile to move just the
+                    URL. Cookies and sessions stay behind.</span
+                  >
+                </li>
+                <li class="layer-item">
+                  <strong>Local suggestions</strong
+                  ><span
+                    >Address suggestions stay on your device. Site icons come directly from the site over a
+                    cookieless connection. Blocking lists ship with Oriv and update with the app.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="passwords" class="band band-subtle">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row">
+              <span class="eyebrow">Oriv Passwords</span><span class="badge badge-beta">Beta</span
+              ><span class="badge badge-beta">Off by default</span
+              ><span class="badge badge-success">Zero Oriv servers</span>
+            </div>
+            <h2>Save a login once. <em>Fill it everywhere.</em></h2>
+            <p class="lead">
+              Oriv’s end-to-end encrypted password manager syncs through your own iCloud on Mac and iPhone. Apple
+              Passwords AutoFill keeps working alongside it.
+            </p>
+          </div>
+          <div class="vault-layout">
+            <div class="vault-grid">
+              <article class="card">
+                <h3>Encrypted vault &amp; recovery key</h3>
+                <p>
+                  Oriv pads and seals each login, secure note, verification code and passkey on device with 256-bit
+                  AES-GCM. Your private iCloud holds an end-to-end encrypted key copy. Keep the 28-character
+                  recovery key safe. Oriv retains seven daily local backups.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Passwords &amp; AutoFill</h3>
+                <p>
+                  Unlock with Touch ID or Face ID. The Mac window locks on close, sleep, screen lock or five
+                  minutes in the background. iPhone locks on backgrounding. Copied passwords clear after 90
+                  seconds. Enable AutoFill to use logins and codes in Safari and other apps.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Passkeys</h3>
+                <p>
+                  Create, use and sync passkeys through Oriv Passwords in Safari and other apps on Mac and iPhone.
+                  Credential Exchange can move them. Passkeys in Oriv’s own tabs still need Apple’s browser
+                  permission.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Verification codes</h3>
+                <p>
+                  Store time-based codes with a login. Choose Scan QR Code on Current Page in Oriv or paste a setup
+                  key. After authentication, choose a code to fill it, even across individual digit boxes.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Import &amp; export</h3>
+                <p>
+                  Use file-free Credential Exchange with Apple Passwords, or with Bitwarden, 1Password and Dashlane
+                  where supported. Review CSV imports from Chrome, Edge, Brave and Firefox or CSV and unencrypted
+                  JSON from Bitwarden. Move the export to Trash afterward.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Warnings &amp; recovery</h3>
+                <p>
+                  Check weak and reused passwords locally and open the site’s password page. Optional leak checks
+                  send only five SHA-1 hash characters to Have I Been Pwned and match locally. Recently Deleted
+                  keeps items for 30 days. Password History keeps the last 20 replacements.
+                </p>
+              </article>
+            </div>
+            <article class="card-spotlight">
+              <div>
+                <div class="eyebrow-row">
+                  <span class="badge spotlight-badge">AI agents</span
+                  ><span class="badge spotlight-badge">Mac only</span
+                  ><span class="badge spotlight-badge">Beta</span
+                  ><span class="badge spotlight-badge">Off by default</span>
+                </div>
+                <h3>You approve the site. <em>Oriv fills the login.</em></h3>
+                <p>
+                  In Settings → Passwords → AI agents, turn on “Let AI agents sign in for you”. Connect an MCP
+                  agent such as Claude over a local Unix socket available only to your macOS user.
+                </p>
+                <p>
+                  Touch ID asks you to approve that agent for the exact website in your front tab for five minutes
+                  to eight hours. Oriv fills the username, password or verification code directly. The agent never
+                  receives the password, code, notes or passkeys.
+                </p>
+              </div>
+              <ul class="safety-rails">
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Exact origin only. No other subdomains, ports or
+                  private windows.
+                </li>
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Revoke in Settings. Access ends on vault lock or
+                  quit.
+                </li>
+                <li><span class="check" aria-hidden="true">✓</span>Declining pauses requests for 1–10 minutes.</li>
+                <li>
+                  <span class="check" aria-hidden="true">✓</span>Inspect or clear the encrypted activity log on
+                  this Mac.
+                </li>
+              </ul>
+            </article>
+          </div>
+          <div class="more"><a href="/passwords/">Read the full Oriv Passwords &amp; security guide →</a></div>
+        </div>
+      </section>
+      <div id="sync">
+        <section id="iphone" class="band">
+          <div class="wrap">
+            <div class="bento align-center">
+              <div class="span-6">
+                <div class="section-header">
+                  <div class="eyebrow-row">
+                    <span class="eyebrow">iPhone &amp; Continuity</span
+                    ><span class="badge badge-neutral">TestFlight, then App Store</span>
+                  </div>
+                  <h2>Pick up on <em>iPhone.</em></h2>
+                  <p class="lead">
+                    The same SwiftUI and WebKit core with bottom glass controls, a swipe-up tab grid and opt-in
+                    iCloud Continuity. Coming to TestFlight first, then the App Store.
+                  </p>
+                </div>
+                <div class="table-wrap" role="region" aria-label="Continuity boundaries" tabindex="0">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Syncs via iCloud (opt-in)</th>
+                        <th scope="col">Stays on each device</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Profile identity, name, color and icon</th>
+                        <td>Website cookies and active sessions</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">
+                          Regular tabs in Library → Other devices, with titles, URLs, pin state and order
+                        </th>
+                        <td>Private tabs, private site exceptions and rules</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Bookmarks and up to 500 recent distinct history pages per profile</th>
+                        <td>Downloads, forms and archived tabs</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">
+                          Appearance, search engine, restore-tabs choice, zoom, blocking mode, regular site
+                          exceptions and rules
+                        </th>
+                        <td>
+                          Mac profile Look, Web Inspector setting, active profile, archive status and device
+                          permissions
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Oriv Passwords uses separate opt-in, end-to-end encrypted sync</th>
+                        <td>Apple Passwords sync is managed separately by Apple</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="span-6 stack">
+                <div class="stage-mat stage-mat--cool">
+                  <div class="iphone-pair">
+                    <div class="frame-iphone">
+                      <img
+                        src="/assets/shots/iphone-tabs.webp"
+                        width="804"
+                        height="1748"
+                        alt="iPhone tab grid with Tabs and Private switcher"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="frame-iphone frame-iphone--offset">
+                      <img
+                        src="/assets/shots/iphone-page.webp"
+                        width="804"
+                        height="1748"
+                        alt="Article with Oriv’s bottom address bar on iPhone"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <ul class="layer-list">
+                  <li class="layer-item">
+                    <strong>Handoff &amp; Open on Device</strong
+                    ><span
+                      >Use Handoff to continue a regular web page or choose Open on iPhone or Open on Mac from the
+                      page menu. The page opens in a new tab in the matching profile when the other device receives
+                      it.</span
+                    >
+                  </li>
+                  <li class="layer-item">
+                    <strong>Private by design</strong
+                    ><span
+                      >Use per-tab private isolation, Request Desktop Website and Oriv Passwords AutoFill across
+                      iOS. Long-press a link to check its address. The destination stays unloaded until you choose
+                      Load Preview or open it.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="craft" class="band band-subtle">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row"><span class="eyebrow">Under the hood</span></div>
+            <h2>Native speed, <em>honest tools.</em></h2>
+            <p class="lead">
+              Apple’s system WebKit engine, native inspection tools and a companion monitor for a closer look at
+              website processes.
+            </p>
+          </div>
+          <div class="bento">
+            <article class="card span-4">
+              <div class="eyebrow-row">
+                <span class="badge badge-beta">Off by default</span
+                ><span class="badge badge-private">Private tabs excluded</span>
+              </div>
+              <h3>Developer tools</h3>
+              <p>
+                Enable Allow Web Inspector in Settings → General → Developer to connect Safari’s Develop menu to
+                regular Mac and iPhone tabs. Private tabs are never inspectable.
+              </p>
+              <p>
+                On Mac, use Web Inspector (<kbd>⌥⌘I</kbd>), JavaScript Console (<kbd>⌥⌘C</kbd>), Element Selection
+                (<kbd>⇧⌘C</kbd>) and Inspect Element. If Apple removes the undocumented WebKit hooks, Oriv hides
+                these items. Safari can still attach.
+              </p>
+              <p>
+                Show Page Source (<kbd>⌥⌘U</kbd>), Empty Caches (<kbd>⌥⌘E</kbd>), Disable JavaScript and per-tab
+                User Agent are also available on Mac. On iPhone, use View Page Source. Request Desktop Website is
+                available to everyone.
+              </p>
+            </article>
+            <article class="card span-4">
+              <div class="eyebrow-row"><span class="badge badge-info">Mac &amp; iPhone</span></div>
+              <h3>WebKit &amp; media</h3>
+              <p>
+                Oriv uses the system WKWebView, so WebKit security fixes arrive through Apple updates. A desktop
+                Safari compatibility token helps sites like YouTube live chat work.
+              </p>
+              <p>
+                Webpage fullscreen and AirPlay are enabled. Audio requires user action. H.264/AAC and HLS are
+                common baselines. HEVC, VP9, AV1 and playback quality depend on hardware, OS and player support.
+                iPhone supports inline playback and Picture in Picture where available. Oriv doesn’t ship Widevine
+                DRM.
+              </p>
+            </article>
+            <article class="card span-4">
+              <div class="eyebrow-row">
+                <span class="badge badge-info">Mac</span><span class="badge badge-success">Open source</span>
+              </div>
+              <h3>Oriv Pulse</h3>
+              <p>
+                macOS labels website processes “Oriv Web Content”. Run Oriv Pulse alongside Oriv to see the regular
+                tab hostnames, such as github.com, behind CPU and memory use. Private tabs, page titles, paths and
+                history stay out of the list. This happens entirely on your Mac.
+              </p>
+              <p><a href="/features/#pulse">Explore Oriv Pulse →</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="shortcuts" class="band">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row">
+              <span class="eyebrow">Keyboard first</span><span class="badge badge-info">Mac</span>
+            </div>
+            <h2>Fast without <em>lifting your hands.</em></h2>
+          </div>
+          <div class="key-grid">
+            <div class="shortcut-row">
+              <span>Command bar</span><span><kbd>⌘T</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Recent tabs · hold for list</span><span><kbd>Ctrl+Tab</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Open or separate Split View</span><span><kbd>⌥⌘\</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Search tabs in profile</span><span><kbd>⇧⌘A</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Toggle sidebar rail</span><span><kbd>⌥⌘S</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Switch profiles</span><span><kbd>⌥⌘←</kbd> / <kbd>⌥⌘→</kbd> / <kbd>⌃1…9</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Private tab / window</span><span><kbd>⌘⇧N</kbd> / <kbd>⌥⇧⌘N</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Find / next / use selection</span><span><kbd>⌘F</kbd> / <kbd>⌘G</kbd> / <kbd>⌘E</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>AutoFill Password</span><span><kbd>⌥⇧⌘P</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Mute or unmute tab</span><span><kbd>⌃⌘M</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Select tab / last tab</span><span><kbd>⌘1…8</kbd> / <kbd>⌘9</kbd></span>
+            </div>
+            <div class="shortcut-row">
+              <span>Web Inspector / source (Developer on)</span><span><kbd>⌥⌘I</kbd> / <kbd>⌥⌘U</kbd></span>
+            </div>
+          </div>
+          <div class="more"><a href="/features/#shortcuts">See all Mac shortcuts →</a></div>
+        </div>
+      </section>
+      <section id="download" class="band band-subtle">
+        <div class="wrap">
+          <div class="section-header">
+            <div class="eyebrow-row"><span class="eyebrow">Get Oriv</span></div>
+            <h2>Ready on Mac. <em>iPhone up next.</em></h2>
+          </div>
+          <div class="bento">
+            <article class="card span-6">
+              <div class="eyebrow-row">
+                <span class="badge badge-beta">Public beta · <span class="oriv-version">v0.30.33</span></span>
+              </div>
+              <h3>Oriv for Mac</h3>
+              <p>macOS 26 or later · Universal build for Apple silicon and Intel.</p>
+              <p>
+                Get the signed, notarized DMG and its .sha256 checksum on GitHub Releases. Sparkle updates Oriv in
+                the background using <a href="/appcast.xml">oriv.dev/appcast.xml</a>. Adjust or disable updates in
+                Settings → About.
+              </p>
+              <div class="actions">
+                <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+                  >Download for Mac</button
+                ><a href="https://github.com/orivdev/browser/releases">Release notes</a>
+              </div>
+            </article>
+            <article class="card span-6">
+              <div class="eyebrow-row"><span class="badge badge-neutral">TestFlight, then App Store</span></div>
+              <h3>Oriv for iPhone</h3>
+              <p>iOS 26 or later · iPhone only.</p>
+              <p>
+                Built alongside the Mac app with Apple’s default-browser entitlement. Oriv isn’t on the App Store
+                yet. The TestFlight beta comes first.
+              </p>
+              <p><a href="https://github.com/orivdev/browser/releases">Follow releases on GitHub →</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="band">
+        <div class="wrap">
+          <div class="section-header section-header--center">
+            <div class="eyebrow-row"><span class="eyebrow">Questions</span></div>
+            <h2>Straight answers, <em>no fine print.</em></h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Is Oriv really free and open source?</summary>
+              <p>
+                Yes. Oriv is released under the MIT license — the browser code, privacy list converter, and
+                documentation are public on GitHub. There are no subscriptions, accounts, ads, or sponsored tiles.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Does Oriv collect any analytics or telemetry?</summary>
+              <p>
+                No. Neither Oriv nor oriv.dev includes analytics, crash reporters, tracking pixels, or telemetry.
+                Address bar suggestions stay on your device, and blocking lists update only when you update Oriv.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>When is the iPhone app coming out?</summary>
+              <p>
+                The iPhone app is built alongside the Mac browser and targets iOS 26+. It is not on the App Store
+                yet — it will launch through a TestFlight beta first, then the App Store.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>How does Oriv Passwords relate to Apple Passwords?</summary>
+              <p>
+                Oriv Passwords is in beta and off by default. Until you turn it on, Oriv uses Apple Passwords
+                AutoFill as usual — and even after you turn it on, Apple Passwords still works for sites where Oriv
+                has nothing saved. You can also move logins, verification codes, and passkeys directly between
+                Apple Passwords and Oriv using Credential Exchange without creating a file on disk.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I use passkeys in Oriv right now?</summary>
+              <p>
+                Yes in Safari and other apps via Oriv Passwords AutoFill on Mac and iPhone. Websites inside Oriv's
+                own browser tabs cannot use passkeys yet — WebKit requires a browser-specific entitlement from
+                Apple that Oriv is still waiting for.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>How safe is AI agent sign-in on Mac?</summary>
+              <p>
+                It is Mac-only, beta, and off by default. When enabled, a local MCP agent can ask to sign in on the
+                exact website open in your front tab (never other subdomains, other ports, or private windows). You
+                must approve each grant with Touch ID for up to 8 hours. Oriv fills the login or verification code
+                itself, so the agent never sees your password, code, notes, or passkeys. You can revoke access or
+                inspect the encrypted local log anytime in Settings.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Why is ad blocking off by default on Netflix, JioHotstar, or Spotify?</summary>
+              <p>
+                Some streaming and music services lock accounts or stop playback when their players detect blocked
+                ads or missing playback pings. Oriv leaves ad and tracker blocking off on a built-in list of those
+                services while keeping link cleaning, HTTPS upgrades, cookie-banner handling, and GPC where
+                available. You can override any site in Site Privacy or disable the entire list in Settings.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>How do updates work on Mac?</summary>
+              <p>
+                Oriv checks oriv.dev/appcast.xml about once a day via Sparkle, downloads signed updates from GitHub
+                Releases in the background, and installs them the next time you quit — or when you click
+                <strong>Relaunch to Update</strong> in the sidebar. You can turn off automatic checks or installs
+                anytime in Settings → About.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="open-source" class="band band-subtle">
+        <div class="wrap">
+          <img src="/assets/Oriv-Icon-Default.png" width="64" height="64" alt="" />
+          <h2>Made in the <em>open.</em></h2>
+          <p>Built with SwiftUI and Apple WebKit. Free, inspectable and MIT-licensed.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+              >Download for Mac</button
+            ><a class="btn btn-lg btn-secondary" href="https://github.com/orivdev/browser"
+              >View source on GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"
+              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
+            >
+            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
+          </div>
+          <div>
+            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
+            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
+          </div>
+          <div>
+            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
+            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
+            ><a href="/#download">System requirements</a>
+          </div>
+          <div>
+            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
+            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
+            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
+          </div>
+        </div>
+        <div class="credits">
+          MIT License · Built with SwiftUI &amp; Apple WebKit · No cookies, analytics, or telemetry.
+        </div>
+      </div>
+    </footer>
+    <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
+      <form method="dialog">
+        <button class="icon-btn" aria-label="Close" autofocus>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </form>
+      <img src="/assets/Oriv-Icon-Default.png" width="56" height="56" alt="" />
+      <h2 id="dl-modal-title">Download Oriv</h2>
+      <span class="badge badge-beta"><span class="oriv-version">v0.30.33</span> · Public beta</span>
+      <p>macOS 26+ · Apple silicon &amp; Intel</p>
+      <p>
+        Open the signed, notarized disk image and drag Oriv to Applications. Sparkle keeps Oriv up to date. Change
+        automatic updates in Settings → About.
+      </p>
+      <!-- The release script updates this URL in place. -->
+      <a
+        class="btn btn-primary dl-ready"
+        href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"
+        ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+        >Download DMG</a
+      >
+      <div class="more">
+        <a href="https://github.com/orivdev/browser/releases">Releases &amp; .sha256 checksums →</a>
+      </div>
+    </dialog>
+  </body>
 </html>

@@ -1,91 +1,273 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Privacy Policy — Oriv</title>
-<meta name="description" content="How Oriv for Mac and iPhone, and the oriv.dev website, handle your data." />
-<link rel="canonical" href="https://oriv.dev/privacy/" />
-<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
-<link rel="stylesheet" href="../assets/page.css" />
-</head>
-<body>
-<header class="top">
-  <a class="brand" href="../"><img src="../assets/favicon-32.png" alt="" width="28" height="28" />Oriv</a>
-  <nav aria-label="Site">
-    <a href="../">Home</a>
-    <a href="./" aria-current="page">Privacy</a>
-    <a href="../support/">Support</a>
-  </nav>
-</header>
-<main>
-  <p class="eyebrow">Privacy Policy</p>
-  <h1>Oriv doesn&rsquo;t collect your data.</h1>
-  <p class="lead">This policy covers the Oriv browser for Mac and iPhone and this website, oriv.dev. Last updated 18 December 2026.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Oriv</title>
+    <meta name="description" content="How Oriv for Mac and iPhone, and the oriv.dev website, handle your data." />
+    <link rel="canonical" href="https://oriv.dev/privacy/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/privacy/" />
+    <meta property="og:title" content="Privacy Policy — Oriv" />
+    <meta
+      property="og:description"
+      content="How Oriv for Mac and iPhone, and the oriv.dev website, handle your data."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Privacy Policy — Oriv" />
+    <meta
+      name="twitter:description"
+      content="How Oriv for Mac and iPhone, and the oriv.dev website, handle your data."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#FCF8F2" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+      const dark = document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+    </script>
+    <link rel="stylesheet" href="/assets/tokens.css" />
+    <link rel="stylesheet" href="/assets/landing.css" />
+    <script src="/assets/landing.js" defer></script>
+  </head>
+  <body id="opening">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap-xl header-inner">
+        <a class="brand" href="/">
+          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
+          <span>Oriv</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/#browsing">Features</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/#passwords">Passwords</a>
+          <a href="/#iphone">iPhone</a>
+          <a href="/#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                stroke="none"
+                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+              />
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
+            >Download
+          </button>
+          <button
+            class="icon-btn"
+            id="menu-toggle"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden>
+        <a href="/#browsing">Features</a>
+        <a href="/#privacy">Privacy</a>
+        <a href="/#passwords">Passwords</a>
+        <a href="/#iphone">iPhone</a>
+        <a href="/#faq">FAQ</a>
 
-  <h2>The short version</h2>
-  <ul>
-    <li>Oriv has no analytics, telemetry, tracking or advertising.</li>
-    <li>The developer receives nothing about what you browse, search or save.</li>
-    <li>Your tabs, bookmarks, history and settings stay on your devices, plus in your own iCloud account if you turn on sync.</li>
-    <li>Oriv has no accounts and no servers of its own that receive your browsing.</li>
-  </ul>
+        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
+        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
+        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      </nav>
+    </header>
+    <main id="main-content" class="wrap band prose" tabindex="-1">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Oriv doesn&rsquo;t collect your data.</h1>
+      <p class="lead">
+        This policy covers the Oriv browser for Mac and iPhone and this website, oriv.dev. Last updated 18 December
+        2026.
+      </p>
 
-  <h2>What stays on your device</h2>
-  <p>Oriv stores your tabs, bookmarks, history, profile settings and website data (such as cookies) locally, separately for each profile. Private tabs and private windows keep their website data in memory and discard it when they close; they don&rsquo;t add to history.</p>
-  <p>Address bar suggestions come from your own open tabs, bookmarks and history on the device. Oriv doesn&rsquo;t use a remote suggestion service.</p>
+      <h2>The short version</h2>
+      <ul>
+        <li>Oriv has no analytics, telemetry, tracking or advertising.</li>
+        <li>The developer receives nothing about what you browse, search or save.</li>
+        <li>
+          Your tabs, bookmarks, history and settings stay on your devices, plus in your own iCloud account if you
+          turn on sync.
+        </li>
+        <li>Oriv has no accounts and no servers of its own that receive your browsing.</li>
+      </ul>
 
-  <h2>What leaves your device, and where it goes</h2>
-  <div class="card">
-    <h2>Websites you visit</h2>
-    <p>Like any browser, Oriv connects to the websites you open. Those sites see your IP address and the requests your browser makes, under their own privacy policies. Oriv&rsquo;s content blocking reduces third-party trackers and ads, but it can&rsquo;t hide your IP address.</p>
-  </div>
-  <div class="card">
-    <h2>Your search engine</h2>
-    <p>When you submit a search, Oriv sends it to the search engine you chose in Settings. Nothing is sent while you type.</p>
-  </div>
-  <div class="card">
-    <h2>Site icons</h2>
-    <p>To show a site&rsquo;s icon, Oriv requests it from that same site, without cookies. Oriv doesn&rsquo;t use a third-party icon service.</p>
-  </div>
-  <div class="card">
-    <h2>Optional iCloud sync</h2>
-    <p>If you turn on sync, Oriv stores your tabs, bookmarks, history and profile settings in your private iCloud database, using Apple&rsquo;s CloudKit, so your other devices can read them. Cookies and website data never sync. Passwords sync only through Oriv Passwords, described below. Apple handles this data under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>; the developer can&rsquo;t read it.</p>
-  </div>
-  <div class="card">
-    <h2>Passwords</h2>
-    <p>Oriv can fill passwords from Apple Passwords through AutoFill. Those stay with macOS and iOS; Oriv never sees, stores or sends them.</p>
-    <p><strong>Oriv Passwords</strong> is Oriv&rsquo;s own password manager. It&rsquo;s in beta and off until you turn it on. Logins, notes, verification codes and passkeys you save in it are encrypted on your device with a key that never leaves your devices unencrypted. With iCloud, the encrypted items sync through your private iCloud database. The key syncs only in an end-to-end encrypted field, and as a copy locked by a recovery key that only you hold. There&rsquo;s no Oriv server, and the developer can&rsquo;t read any of it.</p>
-    <p><strong>Detect Compromised Passwords</strong> is off until you turn it on. When it&rsquo;s on, Oriv sends the first 5 characters of each password&rsquo;s SHA-1 hash, never the password or the full hash, to <a href="https://haveibeenpwned.com/Privacy">Have I Been Pwned</a> and checks the answer on your device.</p>
-    <p><strong>AI agents (Mac, beta)</strong> is off until you turn it on. Agents on your Mac can then ask Oriv to sign in on the site in your front tab, and Oriv fills the login only after you approve with Touch ID. Agents never receive a password, code or passkey. Everything stays on your Mac, and Oriv keeps an encrypted activity log there that you can clear in Settings.</p>
-  </div>
-  <div class="card">
-    <h2>Updates (Mac)</h2>
-    <p>Like other browsers, the Mac app keeps itself up to date. About once a day it downloads a small update list from oriv.dev, and when there&rsquo;s a new version it downloads it from GitHub and installs it the next time you quit Oriv. Like any web request, these reveal your IP address and app version to GitHub Pages and GitHub. Oriv sends no information about your Mac or your browsing with them. You can turn automatic checks or automatic installs off at any time in Settings &rarr; About. Oriv 0.30.1 and earlier ask before their first check.</p>
-  </div>
-  <div class="card">
-    <h2>Blocking lists</h2>
-    <p>Oriv&rsquo;s ad, tracker and cookie-banner rules are bundled with the app and update only when you update Oriv. The app doesn&rsquo;t download lists in the background.</p>
-  </div>
+      <h2>What stays on your device</h2>
+      <p>
+        Oriv stores your tabs, bookmarks, history, profile settings and website data (such as cookies) locally,
+        separately for each profile. Private tabs and private windows keep their website data in memory and discard
+        it when they close; they don&rsquo;t add to history.
+      </p>
+      <p>
+        Address bar suggestions come from your own open tabs, bookmarks and history on the device. Oriv
+        doesn&rsquo;t use a remote suggestion service.
+      </p>
 
-  <h2>Crash reports</h2>
-  <p>Oriv doesn&rsquo;t include a crash reporter. If you choose to share analytics with app developers in your Apple device settings, Apple may share crash reports with the developer, under Apple&rsquo;s terms. You can turn this off in System Settings or the Settings app at any time.</p>
+      <h2>What leaves your device, and where it goes</h2>
+      <div class="card">
+        <h2>Websites you visit</h2>
+        <p>
+          Like any browser, Oriv connects to the websites you open. Those sites see your IP address and the
+          requests your browser makes, under their own privacy policies. Oriv&rsquo;s content blocking reduces
+          third-party trackers and ads, but it can&rsquo;t hide your IP address.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Your search engine</h2>
+        <p>
+          When you submit a search, Oriv sends it to the search engine you chose in Settings. Nothing is sent while
+          you type.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Site icons</h2>
+        <p>
+          To show a site&rsquo;s icon, Oriv requests it from that same site, without cookies. Oriv doesn&rsquo;t
+          use a third-party icon service.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Optional iCloud sync</h2>
+        <p>
+          If you turn on sync, Oriv stores your tabs, bookmarks, history and profile settings in your private
+          iCloud database, using Apple&rsquo;s CloudKit, so your other devices can read them. Cookies and website
+          data never sync. Passwords sync only through Oriv Passwords, described below. Apple handles this data
+          under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>; the developer
+          can&rsquo;t read it.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Passwords</h2>
+        <p>
+          Oriv can fill passwords from Apple Passwords through AutoFill. Those stay with macOS and iOS; Oriv never
+          sees, stores or sends them.
+        </p>
+        <p>
+          <strong>Oriv Passwords</strong> is Oriv&rsquo;s own password manager. It&rsquo;s in beta and off until
+          you turn it on. Logins, notes, verification codes and passkeys you save in it are encrypted on your
+          device with a key that never leaves your devices unencrypted. With iCloud, the encrypted items sync
+          through your private iCloud database. The key syncs only in an end-to-end encrypted field, and as a copy
+          locked by a recovery key that only you hold. There&rsquo;s no Oriv server, and the developer can&rsquo;t
+          read any of it.
+        </p>
+        <p>
+          <strong>Detect Compromised Passwords</strong> is off until you turn it on. When it&rsquo;s on, Oriv sends
+          the first 5 characters of each password&rsquo;s SHA-1 hash, never the password or the full hash, to
+          <a href="https://haveibeenpwned.com/Privacy">Have I Been Pwned</a> and checks the answer on your device.
+        </p>
+        <p>
+          <strong>AI agents (Mac, beta)</strong> is off until you turn it on. Agents on your Mac can then ask Oriv
+          to sign in on the site in your front tab, and Oriv fills the login only after you approve with Touch ID.
+          Agents never receive a password, code or passkey. Everything stays on your Mac, and Oriv keeps an
+          encrypted activity log there that you can clear in Settings.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Updates (Mac)</h2>
+        <p>
+          Like other browsers, the Mac app keeps itself up to date. About once a day it downloads a small update
+          list from oriv.dev, and when there&rsquo;s a new version it downloads it from GitHub and installs it the
+          next time you quit Oriv. Like any web request, these reveal your IP address and app version to GitHub
+          Pages and GitHub. Oriv sends no information about your Mac or your browsing with them. You can turn
+          automatic checks or automatic installs off at any time in Settings &rarr; About. Oriv 0.30.1 and earlier
+          ask before their first check.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Blocking lists</h2>
+        <p>
+          Oriv&rsquo;s ad, tracker and cookie-banner rules are bundled with the app and update only when you update
+          Oriv. The app doesn&rsquo;t download lists in the background.
+        </p>
+      </div>
 
-  <h2>This website</h2>
-  <p>oriv.dev has no cookies, analytics or third-party scripts. It&rsquo;s hosted on GitHub Pages, so GitHub may log technical information such as your IP address to operate and secure the service; see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub&rsquo;s privacy statement</a>. Links to GitHub take you to github.com under GitHub&rsquo;s own policies.</p>
+      <h2>Crash reports</h2>
+      <p>
+        Oriv doesn&rsquo;t include a crash reporter. If you choose to share analytics with app developers in your
+        Apple device settings, Apple may share crash reports with the developer, under Apple&rsquo;s terms. You can
+        turn this off in System Settings or the Settings app at any time.
+      </p>
 
-  <h2>Children</h2>
-  <p>Oriv doesn&rsquo;t knowingly collect personal information from anyone, including children, because it doesn&rsquo;t collect personal information at all.</p>
+      <h2>This website</h2>
+      <p>
+        oriv.dev has no cookies, analytics or third-party scripts. It&rsquo;s hosted on GitHub Pages, so GitHub may
+        log technical information such as your IP address to operate and secure the service; see
+        <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+          >GitHub&rsquo;s privacy statement</a
+        >. Links to GitHub take you to github.com under GitHub&rsquo;s own policies.
+      </p>
 
-  <h2>Changes and contact</h2>
-  <p>If this policy changes, the new version will appear on this page with a new date, and its history is public in the <a href="https://github.com/orivdev/browser">Oriv repository</a>. Oriv is open source, so you can read exactly what the app does. For questions, open an issue on <a href="https://github.com/orivdev/browser/issues">GitHub</a>.</p>
-</main>
-<footer>
-  <span>Oriv &middot; MIT &middot; Santhosh Balaji S</span>
-  <a href="../">Home</a>
-  <a href="../support/">Support</a>
-  <a href="https://github.com/orivdev/browser">GitHub</a>
-</footer>
-</body>
+      <h2>Children</h2>
+      <p>
+        Oriv doesn&rsquo;t knowingly collect personal information from anyone, including children, because it
+        doesn&rsquo;t collect personal information at all.
+      </p>
+
+      <h2>Changes and contact</h2>
+      <p>
+        If this policy changes, the new version will appear on this page with a new date, and its history is public
+        in the <a href="https://github.com/orivdev/browser">Oriv repository</a>. Oriv is open source, so you can
+        read exactly what the app does. For questions, open an issue on
+        <a href="https://github.com/orivdev/browser/issues">GitHub</a>.
+      </p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"
+              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
+            >
+            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
+          </div>
+          <div>
+            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
+            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
+          </div>
+          <div>
+            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
+            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
+            ><a href="/#download">System requirements</a>
+          </div>
+          <div>
+            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
+            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
+            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
+          </div>
+        </div>
+        <div class="credits">
+          <span>Oriv &middot; MIT &middot; Santhosh Balaji S</span> · Built with SwiftUI &amp; Apple WebKit · No
+          cookies, analytics, or telemetry.
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

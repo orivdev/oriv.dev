@@ -1,4 +1,9 @@
 :root {
+  --oriv-vignette-stage: #f4ece2;
+  --oriv-vignette-chrome: rgba(255, 253, 249, 0.92);
+  --oriv-vignette-glass: rgba(255, 250, 244, 0.78);
+  --oriv-vignette-pill: rgba(56, 22, 42, 0.065);
+  --oriv-vignette-bar: rgba(56, 22, 42, 0.12);
   color-scheme: light;
 
   --oriv-bg-canvas: #fcf8f2;
@@ -196,6 +201,11 @@
 }
 
 :root[data-theme="dark"] {
+  --oriv-vignette-stage: #19131e;
+  --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
+  --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
+  --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
+  --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
   color-scheme: dark;
   --mat-warm: linear-gradient(145deg, #522938, #281523);
   --mat-cool: linear-gradient(145deg, #273445, #211d33);
@@ -302,6 +312,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --oriv-vignette-stage: #19131e;
+    --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
+    --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
+    --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
+    --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
     color-scheme: dark;
     --mat-warm: linear-gradient(145deg, #522938, #281523);
     --mat-cool: linear-gradient(145deg, #273445, #211d33);

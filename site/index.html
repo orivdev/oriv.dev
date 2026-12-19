@@ -21,7 +21,10 @@
     <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta
+      property="og:image:alt"
+      content="Oriv — A browser that minds its own business. A heron watches a sailboat pass the lighthouse."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Oriv — A private browser for Mac and iPhone" />
     <meta
@@ -29,7 +32,7 @@
       content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
     />
     <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
-    <meta name="theme-color" content="#FCF8F2" />
+    <meta name="theme-color" content="#FDFCF8" />
     <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <script>
@@ -37,11 +40,12 @@
         const theme = localStorage.getItem("oriv-theme");
         if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
       } catch {}
-      const dark = document.documentElement.dataset.theme === "dark" ||
+      const dark =
+        document.documentElement.dataset.theme === "dark" ||
         (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#101D2C";
     </script>
-    <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/tokens.css" />
     <link rel="stylesheet" href="/assets/landing.css" />
@@ -49,372 +53,309 @@
   </head>
   <body id="opening" class="home">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap-xl header-inner">
-        <a class="brand" href="#opening">
-          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
-          <span>Oriv</span>
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#browsing">Features</a>
-          <a href="#privacy">Privacy</a>
-          <a href="#passwords">Passwords</a>
-          <a href="/support/">Support</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-        <div class="header-actions">
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-            </svg>
-          </button>
-          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                stroke="none"
-                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
-              />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <button
-            class="icon-btn"
-            id="menu-toggle"
-            aria-controls="mobile-nav"
-            aria-expanded="false"
-            aria-label="Menu"
-          >
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-          </button>
-        </div>
-      </div>
-      <nav id="mobile-nav" aria-label="Mobile" hidden>
+    <header class="wrap site-header">
+      <a class="brand" href="#opening">Oriv</a>
+      <nav class="nav-links" aria-label="Primary">
         <a href="#browsing">Features</a>
-        <a href="#privacy">Privacy</a>
         <a href="#passwords">Passwords</a>
-        <a href="/support/">Support</a>
+        <a href="#privacy">Privacy</a>
         <a href="#faq">FAQ</a>
-
-        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
-        ><a href="/privacy/">Privacy policy</a><a href="/features/#pulse">Oriv Pulse</a
-        ><a href="https://github.com/orivdev/browser">GitHub</a>
+        <a href="https://github.com/orivdev/browser">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="quick-link" href="#browsing">Features</a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+        </svg>
+      </button>
+      <button
+        class="icon-btn"
+        id="menu-toggle"
+        type="button"
+        aria-controls="mobile-nav"
+        aria-expanded="false"
+        aria-label="Menu"
+      >
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+      <nav id="mobile-nav" aria-label="Mobile" hidden>
+        <a href="#browsing">Features</a><a href="#privacy">Privacy</a> <a href="#passwords">Passwords</a
+        ><a href="#iphone">iPhone</a> <a href="#faq">FAQ</a><a href="/features/">All features</a>
+        <a href="/passwords/">Passwords guide</a><a href="/privacy/">Privacy policy</a>
+        <a href="/support/">Support</a><a href="https://github.com/orivdev/browser">GitHub ↗</a>
       </nav>
     </header>
-    <main id="main-content" tabindex="-1">
-      <section class="opening spread" aria-labelledby="headline">
-        <div class="intro">
-          <h1 id="headline">A browser that<br /> minds its own<br />
-            <span>business.<svg viewBox="0 0 330 21" aria-hidden="true">
-              <path fill="currentColor" d="M2 15C81-2 258-4 328 10L308 11L323 14Q160 5 0 21ZM75 20Q179 10 254 15L184 16Z"/>
-            </svg></span>
-          </h1>
-          <p>Oriv is a free, open-source browser for Mac. It blocks ads and trackers, keeps address bar suggestions on your device and sends no telemetry.</p>
-          <div id="download">
-            <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
-              </svg>
-              Download for Mac
-            </button>
-            <a href="#iphone">On iPhone? <span aria-hidden="true">↘</span></a>
-          </div>
-          <p class="requirements">macOS 26+ · Public beta <span class="oriv-version">v0.30.33</span></p>
+    <main id="main-content" class="wrap" tabindex="-1">
+      <section class="opening" aria-labelledby="headline">
+        <figure>
+          <svg
+            class="print"
+            viewBox="0 0 840 264"
+            role="img"
+            aria-label="A heron stands in a bed of reeds as a sailboat passes the lighthouse."
+          >
+            <use href="/assets/estuary.svg#estuary" />
+          </svg>
+          <figcaption>Plate I <span>—</span> The estuary</figcaption>
+        </figure>
+        <h1 id="headline">A browser that minds its own business.</h1>
+        <p class="lead">
+          Oriv is a free, open-source browser for Mac. It blocks ads and trackers, keeps address bar
+          suggestions on your device and sends no telemetry.
+        </p>
+        <div id="download">
+          <button class="btn" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
+            </svg>
+            Download for Mac
+          </button>
+          <a href="#iphone">On iPhone? <span aria-hidden="true">↘</span></a>
         </div>
-        <svg class="print" viewBox="0 0 720 570" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <clipPath id="bay"><path d="M73 134H633V442Q633 460 615 460H91Q73 460 73 442Z"/></clipPath>
-            <pattern id="cuts" width="6" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(29)">
-              <path d="M1 0V8" stroke="#351831" stroke-width="1.2"/>
-            </pattern>
-            <pattern id="ripples" width="137" height="24" patternUnits="userSpaceOnUse">
-              <path d="M5 3l37-1-5 2zM68 6l40-1 10 2zM30 16l58-1-31 2zM103 22l19-1 6 1z" fill="#ffedbb"/>
-            </pattern>
-            <pattern id="specks" width="9" height="9" patternUnits="userSpaceOnUse">
-              <path d="M1 1h1.4m3 4h1" stroke="#713225" stroke-width="1.6" stroke-linecap="round"/>
-            </pattern>
-            <path id="gull" d="M0 0Q13-4 23 4Q28-8 47-11Q31-5 24 11Q16 3 0 0Z"/>
-            <g id="blade">
-              <path d="M0 0Q-25-51 55-92Q57-35 0 0Z"/>
-              <path d="M0 0Q8-38 47-83Q15-37 0 0M12-29L9-51L14-32M24-48L38-55L22-45" fill="#ffe6ae"/>
-            </g>
-            <g id="sprig">
-              <path d="M0 0Q-18-63 3-183" fill="none" stroke="currentColor" stroke-width="4"/>
-              <use href="#blade" transform="translate(-6 -49) rotate(-67) scale(.84)"/>
-              <use href="#blade" transform="translate(-6 -78) rotate(15) scale(.83)"/>
-              <use href="#blade" transform="translate(-5 -107) rotate(-50) scale(.65)"/>
-              <use href="#blade" transform="translate(-1 -137) rotate(6) scale(.68)"/>
-              <use href="#blade" transform="translate(1 -161) rotate(-32) scale(.64)"/>
-            </g>
-            <g id="kingfisher">
-              <!-- Tail, breast and mantle -->
-              <path fill="#172d40" d="M516 303Q599 394 659 489L626 480L634 494Q548 449 472 346Z"/>
-              <path fill="#15878b" d="M535 332L641 481L597 450L505 356Z"/>
-              <path fill="#72c6b1" d="M541 349Q589 410 620 459L610 450Z"/>
-              <path fill="#ea6c30" d="M381 163Q405 182 372 231C328 301 373 377 491 377L551 372L482 189Z"/>
-              <path fill="#ffac46" d="M372 231Q350 266 365 308L366 290Q377 344 437 361Q384 318 403 234Z"/>
-              <path fill="#b04027" d="M435 243Q408 330 490 375L535 364L496 240Z"/>
-              <path fill="#123e4a" d="M346 136C365 82 393 58 445 60Q503 59 541 138L509 124L536 153L507 146L527 169L502 163Q566 225 580 320L532 325L406 196L370 160Z"/>
-              <!-- Cap and the short, broken strokes across it -->
-              <path fill="#12868b" d="M351 127Q379 50 456 65Q501 76 532 133L484 101L501 121Q423 85 376 132Z"/>
-              <path fill="#54b9ad" d="M351 127Q376 61 440 60L416 70L454 68Q388 84 351 127"/>
-              <path fill="#122f42" d="M369 114l-9 6 16-21 9-5zm12-15 13-19 9-1-15 17zm16-9 15-17 6-2-14 17zm18-5 14-14 6-1-11 14zm20-2 12-12 6 3-11 10zm17 3 11-10 7 3-10 9zm17 5 11-7 3 4-9 6zm13 7 9-5 3 3-8 6z"/>
-              <path stroke="#90dec5" stroke-width="4.2" stroke-linecap="round" d="M381 118l6-7m9-5 6-6m10-1 6-5m11 1 6-5m12 6 6-3m9 7 6-2m11 8 4-1"/>
-              <!-- White cheek flash, throat, rust ear and eye -->
-              <path fill="#fff2cf" d="M372 158Q392 188 371 234L353 263Q373 232 394 233Q437 222 457 192L427 155ZM452 152Q480 132 495 143L511 162L500 158L516 176Q470 160 453 181Z"/>
-              <path fill="#e66829" d="M378 143Q419 148 470 133Q466 168 420 177L435 166L393 169Z"/>
-              <path fill="#ffac46" d="M395 146Q433 143 460 139L418 154L425 148L407 156Z"/>
-              <path fill="#087078" d="M372 145Q407 174 475 180L492 206L456 196Q403 184 372 145Z"/>
-              <path fill="#162231" d="M356 131Q394 98 429 118L471 124Q424 136 410 147L371 150Z"/>
-              <circle cx="400" cy="128" r="17" fill="#e9a750"/>
-              <circle cx="401" cy="127" r="15.6" fill="#1d1721"/>
-              <circle cx="396" cy="122" r="4.5" fill="#fff5d5"/>
-              <circle cx="404" cy="133" r="1.8" fill="#f3c281"/>
-              <!-- Bill -->
-              <path fill="#201c2b" d="M187 190Q278 143 355 126L383 143L360 163Z"/>
-              <path fill="#ae4223" d="M200 187L378 144L357 161Z"/>
-              <path fill="#f9a34e" d="M210 184L375 144L353 154Z"/>
-              <path fill="#fff3d2" d="M212 179Q290 144 351 131L362 135Q317 138 212 179Z"/>
-              <!-- Wing -->
-              <path fill="#0a777f" d="M435 216Q466 164 516 194Q559 220 579 310Q595 383 621 414Q530 403 470 338Q409 273 435 216Z"/>
-              <path fill="#1c394c" d="M436 232Q442 306 583 303L578 320L621 414Q491 394 445 304Q422 256 436 232Z"/>
-              <path fill="#49b6b2" d="M447 203Q496 153 543 221Q568 258 577 306Q531 215 498 217L509 229Q481 204 447 221Z"/>
-              <path fill="#0b555f" d="M433 228Q453 201 501 226L493 218Q541 242 561 285Q501 327 452 289Q425 266 433 228Z"/>
-              <path fill="#13818b" d="M430 261Q455 287 509 262L515 282L536 266L550 291L574 286L583 316Q451 338 430 261Z"/>
-              <path fill="#19364a" d="M432 272Q461 314 561 293L586 307Q472 347 432 272Z"/>
-              <path fill="#63cabc" d="M458 306Q489 340 561 361Q480 324 458 306M484 318Q520 351 592 385L505 333ZM514 320Q546 353 603 397L565 357ZM542 318L598 387L551 321ZM564 316L601 379L572 313Z"/>
-              <path d="M450 232l5-1m14-4 5 2m14 6 6 2m14 5 5 4m15 9 4 4m-83-7 6 2m15-9 5 3m14 7 5 2m16 8 6 3m13 8 4 3m15-3 3 4m-90-11 5 3m15-5 6 3m14 9 5 2m14 6 5 1m16 1 5 1" fill="none" stroke="#71cfc4" stroke-width="5.5" stroke-linecap="round"/>
-              <path fill="#ffdf93" d="M389 249l-10 26 2-21zm9 17-7 21v-17zm-26 15 6 17-7-7zm26 12 5 19-7-11zm14 16 9 18-8-7zm-30 0 10 14-9-6zm21 17 14 14-12-6z"/>
-              <path fill="url(#specks)" opacity=".55" d="M392 229Q398 306 477 370Q405 353 394 298Q386 264 392 229Z"/>
-              <path stroke="#a73824" stroke-width="8" fill="none" stroke-linecap="round" d="M440 362l-8 22m57-13-9 19"/>
-            </g>
-          </defs>
-
-          <!-- Printer’s marks in the open margin -->
-          <g fill="var(--edge)">
-            <use href="#gull" transform="translate(188 48) rotate(-9) scale(1.1)"/>
-            <use href="#gull" transform="translate(245 57) rotate(12) scale(.69)"/>
-            <use href="#gull" transform="translate(149 75) scale(.56)"/>
-            <path d="M574 27q1 18 15 19-14 1-15 19-1-18-15-19 14-1 15-19m26 26q0 9 9 10-9 1-9 10 0-9-9-10 9-1 9-10M40 153q1 13 11 14-10 1-11 14-1-13-11-14 10-1 11-14"/>
-          </g>
-          <!-- Browser frame -->
-          <rect x="82" y="102" width="561" height="371" rx="20" fill="var(--edge)"/>
-          <rect x="73" y="91" width="560" height="369" rx="19" fill="var(--frame)" stroke="var(--edge)" stroke-width="4"/>
-          <g stroke="var(--pen)" stroke-width="2.6">
-            <circle cx="98" cy="113" r="6" fill="#e16e42"/>
-            <circle cx="118" cy="113" r="6" fill="#ffbe4c"/>
-            <circle cx="138" cy="113" r="6" fill="#55a395"/>
-            <path fill="none" d="M181 106l-8 7 8 7m18-14 8 7-8 7m388-14h22m-22 7h22m-22 7h22"/>
-            <rect x="236" y="102" width="305" height="22" rx="11" fill="none" stroke-width="2"/>
-            <path d="M251 111h8v6h-8zm1 0v-2a3 3 0 0 1 6 0v2" fill="none" stroke-width="1.7"/>
-          </g>
-          <g clip-path="url(#bay)">
-            <!-- Sky and hills in successive inks -->
-            <path fill="var(--sky)" d="M70 134H633V460H70Z"/>
-            <circle cx="217" cy="260" r="57" fill="var(--sun)"/>
-            <path fill="url(#specks)" opacity=".28" d="M160 254a57 57 0 0 0 114 0Z"/>
-            <path fill="var(--cloud)" d="M67 187l38-3q6-12 15-9 15-18 33 3 15-2 18 6l33 4Zm154 34 64-3q7-9 23-6 14-21 32 0 13-2 18 6l27 2Zm-153 7 72-1-12 3H68Z"/>
-            <path fill="var(--far)" d="M72 234Q117 226 166 250L224 274Q265 291 298 273Q349 245 438 225L640 209V350H72Z"/>
-            <path fill="var(--ridge)" d="M71 242Q114 248 173 283L241 308Q276 314 326 277L381 260L588 246L636 208V349H71Z"/>
-            <path fill="url(#cuts)" opacity=".32" d="M71 243Q114 248 173 283L243 310L72 284Zm179 70 104-46-14 16Z"/>
-            <path fill="var(--pine)" d="M69 255l13 8 5-10 3 13 9 1 6-22 4 26 8 1 3-10 3 12 53 22 47 15-154 5Zm188 58 45-14 20-12 4-22 4 21 8-3 4-11 4 8 16-11 4-15 5 10 42-30 15 81Z"/>
-            <path fill="var(--water)" d="M73 312H633V460H73Z"/>
-            <path fill="url(#ripples)" opacity=".68" d="M73 314H623V450H73Z"/>
-            <path fill="var(--sun)" d="M170 312H273L253 316H183Zm13 8h62l-18 3h-34zm7 8h54l-30 3zm10 10 37-1-25 4zm-17 9 53-1-28 5zm16 10 50 1-29 4zm-14 12h51l-41 4zm-5 13h67l-36 5zm4 20 47 1-22 4Z"/>
-            <!-- A familiar little sail on the bay -->
-            <g transform="translate(155 323)">
-              <path fill="#381c32" d="M-26 5Q0 8 29 4L19 12H-18ZM2 3V-46H4V3ZM3-46L-11-42L3-40Z"/>
-              <path fill="#9b3341" d="M-21 2L0-39V2Z"/>
-              <path fill="#ffefce" d="M6 2V-35L24 0Z"/>
-              <path d="M-38 15H38L0 18ZM-12 22H20L9 24Z" fill="#291d38"/>
-            </g>
-            <path fill="#184b50" d="M72 386Q108 380 155 400L224 440L311 463H71Z"/>
-            <path fill="url(#cuts)" opacity=".58" d="M71 392L264 463H71Z"/>
-          </g>
-          <path d="M73 134H633V442Q633 460 615 460H91Q73 460 73 442Z" fill="none" stroke="var(--pen)" stroke-width="4"/>
-          <g fill="#176662" color="#176662">
-            <use href="#sprig" transform="translate(588 469) rotate(26) scale(.97)"/>
-            <use href="#sprig" transform="translate(137 471) rotate(-19) scale(.82)"/>
-          </g>
-          <!-- Branch and leaves extending out of the window -->
-          <path fill="#40202d" d="M692 461Q581 401 468 382Q395 368 307 378L238 356L286 381L239 392Q407 376 465 398Q573 421 666 481Z"/>
-          <path fill="#9a4b32" d="M675 456Q517 376 309 382Q528 390 675 456Z"/>
-          <path fill="#ffba6d" d="M340 384Q516 392 641 442Q517 396 340 384Z"/>
-          <use href="#kingfisher"/>
-          <path d="M416 392q0-17 14-11 8 4 5 12m-9-10q8-5 17 6m14 10q6-19 20-13 7 3 5 13m-9-14q9-3 18 8" fill="none" stroke="#d94e29" stroke-width="6.2" stroke-linecap="round"/>
-          <g fill="#195657" color="#195657">
-            <use href="#blade" transform="translate(293 383) rotate(-98) scale(.72)"/>
-            <use href="#blade" transform="translate(316 382) rotate(-162) scale(.64)"/>
-            <use href="#sprig" transform="translate(208 500) rotate(-68) scale(.95)"/>
-            <use href="#sprig" transform="translate(476 484) rotate(-64) scale(.81)"/>
-            <use href="#blade" transform="translate(627 436) rotate(116) scale(.68)"/>
-          </g>
-          <g fill="#31867a" color="#31867a">
-            <use href="#sprig" transform="translate(104 466) rotate(44) scale(.76)"/>
-            <use href="#blade" transform="translate(145 477) rotate(41) scale(1.05)"/>
-            <use href="#blade" transform="translate(129 472) rotate(79) scale(.85)"/>
-            <use href="#blade" transform="translate(463 477) rotate(22) scale(.85)"/>
-            <use href="#blade" transform="translate(469 481) rotate(72) scale(1.15)"/>
-          </g>
-          <g fill="#ce542e">
-            <circle cx="139" cy="461" r="8"/><circle cx="119" cy="447" r="8"/><circle cx="118" cy="469" r="10"/>
-            <circle cx="456" cy="476" r="9"/><circle cx="475" cy="464" r="7"/><circle cx="482" cy="483" r="8"/>
-          </g>
-        </svg>
+        <p class="requirements">
+          macOS 26+ <span aria-hidden="true">·</span> Public beta <span class="oriv-version">v0.30.33</span>
+        </p>
       </section>
 
-      <section class="spread news" id="releases" aria-labelledby="news-title">
+      <section class="news" id="releases" aria-labelledby="news-title">
         <h2 id="news-title">What’s new</h2>
         <!-- Prepend one <li> per release. Keep historical labels independent of the current DMG. -->
         <ul>
-          <li><strong>v0.30.33</strong> On Mac, importing from Apple Passwords now opens the vault for review.</li>
+          <li>
+            <strong>v0.30.33</strong> On Mac, importing from Apple Passwords now opens the vault for review.
+          </li>
         </ul>
-        <a href="https://github.com/orivdev/browser/releases">Release notes <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/orivdev/browser/releases"
+          >Release notes <span aria-hidden="true">↗</span></a
+        >
       </section>
 
-      <section class="spread chapter profiles" id="browsing" aria-labelledby="profiles-title">
-        <div class="story" id="features">
-          <h2 id="profiles-title">Where did that bird go?</h2>
-          <p>You’re halfway through a field guide when work calls. Switch profiles on your Mac with a two-finger swipe. Your bird guide stays open in Personal.</p>
-          <p>Each profile has its own tabs, cookies, bookmarks and history. Give each window a different colour so you know where you are.</p>
-          <a href="/features/">Explore all features <span aria-hidden="true">→</span></a>
-        </div>
-        <div id="profiles">
-          <div class="profile-choice" role="group" aria-label="Preview a profile">
-            <button type="button" aria-pressed="true" aria-controls="personal">Personal</button>
-            <button type="button" aria-pressed="false" aria-controls="work">Work</button>
-          </div>
-          <div class="preview" id="personal" role="img" aria-label="Illustration of a green Personal profile with a kingfisher guide, tide times and field notes open.">
-            <div class="sidebar">
-              <b>Personal</b>
-              <span>Bird guide</span><span>Tide times</span><span>Field notes</span>
-            </div>
-            <div class="example-page">
-              <span>birds.example</span>
-              <div class="guide-page">
-                <b>Kingfisher</b>
-                <svg viewBox="166 40 516 470" aria-hidden="true">
-                  <circle cx="414" cy="266" r="205" fill="#ffdb8b"/>
-                  <use href="#kingfisher"/>
-                  <path fill="#392030" d="M270 387Q408 367 578 400Q384 384 270 393Z"/>
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div class="preview" id="work" hidden role="img" aria-label="Illustration of a lilac Work profile with a print schedule, proofs and an inbox open.">
-            <div class="sidebar">
-              <b>Work</b>
-              <span>Schedule</span><span>Proofs</span><span>Inbox</span>
-            </div>
-            <div class="example-page">
-              <span>press.example</span>
-              <div class="schedule">
-                <b>Print schedule</b>
-                <span>Mon <strong>First proofs</strong></span>
-                <span>Tue <strong>Colour check</strong></span>
-                <span>Fri <strong>Send to print</strong></span>
-              </div>
-            </div>
-          </div>
-          <p>Try the two profiles above. On Mac, press <kbd>Control + 1</kbd> or <kbd>Control + 2</kbd>.</p>
-        </div>
-      </section>
-
-      <section id="privacy" aria-labelledby="privacy-title">
-        <div class="spread chapter">
+      <div id="features">
+        <section class="entry profiles" id="browsing" aria-labelledby="profiles-title">
           <div class="story">
-            <h2 id="privacy-title">Just the link, please.</h2>
-            <p>Send a friend the page about the kingfisher. When you copy or share the link, Oriv strips known tracking tags on your device. Signed links and checkout URLs stay intact.</p>
-            <a href="/features/#privacy">How Oriv handles tracking <span aria-hidden="true">→</span></a>
+            <p class="eyebrow">01 <span>Profiles</span></p>
+            <h2 id="profiles-title">Leave a page open.</h2>
+            <p>
+              You’re midway through a field guide when work calls. Swipe with two fingers on your Mac to
+              switch profiles. Swipe back later and the guide is right where you left it.
+            </p>
+            <p>
+              Each profile has its own tabs, cookies, bookmarks and history. You can give each a colour, too.
+            </p>
+            <a href="/features/#profiles">More about profiles <span aria-hidden="true">→</span></a>
           </div>
-          <div class="proof" aria-label="The shared address keeps birds.example/kingfisher and drops the utm_source newsletter tag." role="img">
-            <code>birds.example/kingfisher<wbr /><s>?utm_source=newsletter</s></code>
-            <svg viewBox="0 0 330 52" aria-hidden="true">
-              <path d="M140 9Q89 12 94 28Q98 42 132 42H230m-13-9 14 9-16 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"/>
-            </svg>
-            <code>birds.example/kingfisher</code>
-          </div>
+          <figure id="profiles">
+            <div class="window">
+              <div class="profile-choice" role="group" aria-label="Preview a profile">
+                <button type="button" aria-pressed="true" aria-controls="personal">Personal</button>
+                <button type="button" aria-pressed="false" aria-controls="work">Work</button>
+              </div>
+              <div class="profiles-stack" aria-live="polite">
+                <div class="preview" id="personal" aria-hidden="false">
+                  <ul aria-label="Personal tabs">
+                    <li>Field guide</li>
+                    <li>Tide times</li>
+                    <li>Walking routes</li>
+                  </ul>
+                  <div class="sample">
+                    <span>estuary.example</span>
+                    <b>The moorings</b>
+                    <svg class="print" viewBox="0 0 300 146" aria-hidden="true">
+                      <use href="/assets/estuary.svg#moorings" />
+                    </svg>
+                  </div>
+                </div>
+                <div class="preview" id="work" aria-hidden="true">
+                  <ul aria-label="Work tabs">
+                    <li>Schedule</li>
+                    <li>Page proofs</li>
+                    <li>Inbox</li>
+                  </ul>
+                  <div class="sample">
+                    <span>press.example</span>
+                    <b>Print schedule</b>
+                    <p>Mon <strong>First proofs</strong></p>
+                    <p>Tue <strong>Colour check</strong></p>
+                    <p>Fri <strong>Send to print</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Plate II <span>—</span> <span class="subject">Two moorings</span></figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="entry links" id="privacy" aria-labelledby="privacy-title">
+        <div class="story">
+          <p class="eyebrow">02 <span>Link cleaning</span></p>
+          <h2 id="privacy-title">Share the field guide.</h2>
+          <p>
+            The tag at the end of this address tells the site you came from a newsletter. When you copy or
+            share the link, Oriv removes known tracking tags on your device.
+          </p>
+          <p>Checkout links and links with recognised signatures stay intact.</p>
+          <a href="/features/#privacy">How link cleaning works <span aria-hidden="true">→</span></a>
         </div>
+        <figure class="link-example">
+          <svg class="print" viewBox="0 0 362 145" aria-hidden="true">
+            <use href="/assets/estuary.svg#flight" />
+          </svg>
+          <div class="slip">
+            <strong>In the address bar</strong>
+            <button type="button" class="clean" aria-controls="example-address">Clean this link</button>
+            <code id="example-address" aria-live="polite" aria-atomic="true"
+              >estuary.example/guide<span>?utm_source=newsletter</span></code
+            >
+          </div>
+          <figcaption>Plate III <span>—</span> A tag in flight</figcaption>
+        </figure>
       </section>
 
-      <section class="spread chapter passwords" id="passwords" aria-labelledby="passwords-title">
-        <svg class="key" viewBox="0 0 420 270" aria-hidden="true">
-          <g transform="rotate(-24 210 135)" stroke="#432031" stroke-width="5" stroke-linejoin="round">
-            <path d="M126 132H369V190H346V172H326V191H307V151H126Z" fill="#a75422"/>
-            <path d="M126 123H369V181H346V163H326V182H307V143H126Z" fill="#ffbe51"/>
-            <path d="M166 129H359" stroke="#ffeeb7" stroke-width="4"/>
-            <path d="M189 119H214V150H189ZM286 118H296V149H286Z" fill="#ffe198"/>
-            <path fill="#c16c24" fill-rule="evenodd" d="M189 143a78 78 0 1 1-156 0 78 78 0 1 1 156 0M87 143a24 24 0 1 0 48 0 24 24 0 1 0-48 0"/>
-            <circle cx="111" cy="134" r="78" fill="#ffbf4d"/>
-            <circle cx="111" cy="134" r="64" fill="#792840"/>
-            <image href="/assets/Oriv-Mark.svg" width="132" height="132" x="45" y="68"/>
-            <path d="M52 102Q71 62 123 67" fill="none" stroke="#fff2bf"/>
-            <path d="M168 174l-10 10m15-19-5 8m-27 22 9-5" fill="none" stroke-width="3"/>
-          </g>
-          <path fill="var(--oriv-accent)" d="M80 34q1 21 18 22-17 2-18 22-2-20-18-22 16-2 18-22M45 72q2 12 11 13-9 1-11 13-1-12-11-13 10-1 11-13M336 168q1 18 15 20-14 1-15 19-1-18-16-19 15-2 16-20"/>
-        </svg>
+      <section class="entry passwords" id="passwords" aria-labelledby="passwords-title">
+        <figure>
+          <svg class="print" viewBox="0 0 390 248" aria-hidden="true">
+            <use href="/assets/estuary.svg#keeper" />
+          </svg>
+          <figcaption>Plate IV <span>—</span> The keeper’s key</figcaption>
+        </figure>
         <div class="story">
+          <p class="eyebrow">03 <span>Passwords</span></p>
           <h2 id="passwords-title">Oriv Passwords</h2>
-          <p>Already happy with Apple Passwords? Keep using it. Oriv Passwords is an optional encrypted vault, in beta and off by default.</p>
-          <p>Turn it on to save logins and fill verification codes. You can move logins over from Apple Passwords without leaving an export file on your Mac.</p>
+          <p>
+            Happy with Apple Passwords? Keep using it. Oriv’s own encrypted vault is optional, in beta and off
+            by default.
+          </p>
+          <p>Turn it on to save logins and fill verification codes.</p>
           <a href="/passwords/">Inside Oriv Passwords <span aria-hidden="true">→</span></a>
         </div>
+        <aside>
+          <h3>Moving logins</h3>
+          <p>You can import from Apple Passwords without leaving an export file on your Mac.</p>
+          <a href="/passwords/#import">Import options <span aria-hidden="true">→</span></a>
+        </aside>
       </section>
 
-      <section class="spread chapter questions" id="faq" aria-labelledby="faq-title">
+      <section class="directory" aria-labelledby="guide-title">
+        <div>
+          <h2 id="guide-title">A field guide to Oriv</h2>
+          <a href="/features/">All features <span aria-hidden="true">→</span></a>
+        </div>
+        <dl>
+          <div>
+            <dt>
+              <svg class="print" aria-hidden="true" viewBox="0 0 44 38">
+                <path
+                  d="M3 31h38M5 27h14V10Zm20 0h14L25 4Zm-3 3V4M8 34h27m-19-10v-6l-4 6Zm12-4 5 4m-5-9 7 10"
+                /></svg
+              ><a href="/features/#tabs">Split View</a>
+            </dt>
+            <dd>Drag a tab onto half the page to read two sites side by side.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg class="print" aria-hidden="true" viewBox="0 0 44 38">
+                <path
+                  d="M4 33Q10 26 19 21 38 14 40 3Q19 3 14 13L13 20 17 17 14 24M8 29 34 7M21 15l3-9m3 4 3-5M21 18l8-2m-13 2 3-8"
+                /></svg
+              ><a href="/features/#tabs">Read Page Text</a>
+            </dt>
+            <dd>On Mac, open the text of a page in a temporary sheet and adjust the type size.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg class="print" aria-hidden="true" viewBox="0 0 44 38">
+                <path
+                  d="M21 27A14 14 0 0 1 17 3Q13 16 32 19Q30 25 21 27Zm-3-4q-7-3-5-11M5 30h19m4 0h9m-26 4h21M31 3v10m-5-5h10"
+                /></svg
+              ><a href="/privacy/">Private tabs</a>
+            </dt>
+            <dd>Close a private tab and its website data goes with it. It stays out of history.</dd>
+          </div>
+          <div>
+            <dt>
+              <svg class="print" aria-hidden="true" viewBox="0 0 44 38">
+                <path
+                  d="M5 28q-5-7 4-11 1-9 9-7 9-11 18 1-1 3 3 5 7 9-4 11ZM8 24l3-4m1 4 5-6m-1 6 4-4M3 31h24m4 0h9m-26 4h17"
+                /></svg
+              ><a href="/features/#continuity">iCloud sync</a>
+            </dt>
+            <dd>
+              Opt in to sync bookmarks and regular tabs. Cookies and active sessions stay on each device.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="questions" id="faq" aria-labelledby="faq-title">
         <h2 id="faq-title">A few questions</h2>
         <div>
           <details id="iphone" open>
             <summary>Can I get Oriv on my iPhone?</summary>
-            <p>It’s not on the App Store yet. The plan for iOS 26 and later is TestFlight, then App Store. Follow <a href="https://github.com/orivdev/browser/releases">releases on GitHub</a> for news.</p>
+            <p>
+              Oriv isn’t on the App Store yet. The plan for iOS 26 and later is TestFlight first, then the App
+              Store. Follow <a href="https://github.com/orivdev/browser/releases">releases on GitHub</a> for
+              news.
+            </p>
           </details>
           <details id="private">
             <summary>What does Oriv send back?</summary>
-            <p>Oriv collects no analytics or telemetry. The blocking lists ship with the app. Even the suggestions you see as you type in the address bar come from your device. <a href="/privacy/">Read the privacy policy</a>.</p>
+            <p>
+              Oriv collects no analytics or telemetry. The blocking lists ship with the app. Even the
+              suggestions you see as you type in the address bar come from your device.
+              <a href="/privacy/">Read the privacy policy</a>.
+            </p>
           </details>
           <details id="address">
             <summary>How do I find a tab I left open?</summary>
-            <p>Press <kbd>⌘T</kbd> on Mac and type part of the title. The command bar searches your tabs, bookmarks and history. <a href="/features/#shortcuts">All Mac shortcuts</a>.</p>
+            <p>
+              Press <kbd>⌘T</kbd> on Mac and type part of the title. The command bar searches your tabs,
+              bookmarks and history. <a href="/features/#shortcuts">All Mac shortcuts</a>.
+            </p>
           </details>
           <details>
-            <summary>How do updates work on Mac?</summary>
-            <p>The Mac download works on Apple silicon and Intel. Sparkle checks for updates about once a day and installs them when you quit. You can change this in Settings → About.</p>
+            <summary>How do I install and update Oriv?</summary>
+            <p>
+              On an Apple silicon or Intel Mac running macOS 26 or later, open the disk image and drag Oriv to
+              Applications. Sparkle checks for updates about once a day and installs them when you quit. You
+              can change this in Settings → About.
+            </p>
           </details>
           <details id="open-source">
             <summary>Is it really free?</summary>
-            <p>Yes. No subscription or Oriv account is required. The browser is <a href="https://github.com/orivdev/browser">open source on GitHub</a> under the MIT licence.</p>
+            <p>
+              Yes. No subscription or Oriv account is required. The browser is
+              <a href="https://github.com/orivdev/browser">open source on GitHub</a> under the MIT licence.
+            </p>
           </details>
         </div>
       </section>
-    </main>
-    <footer>
-      <div class="wrap">
-        <div class="footer-grid">
-          <div>
-            <a class="brand" href="/"
-              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
-            >
-            <p>Built with SwiftUI and Apple WebKit.</p>
-          </div>
-          <div>
-            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
-            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/features/#pulse">Oriv Pulse</a>
-          </div>
-          <div>
-            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
-            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
-            ><a href="/#download">System requirements</a>
-          </div>
-          <div>
-            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
-            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
-            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
-          </div>
-        </div>
-        <div class="credits">
-          This site uses no cookies, analytics or telemetry. <a href="#opening">Back to the top ↑</a>
-        </div>
+      <div class="closing">
+        <figure>
+          <svg class="print" viewBox="0 0 400 153" aria-hidden="true">
+            <use href="/assets/estuary.svg#passage" />
+          </svg>
+          <figcaption>Plate V <span>—</span> Out to sea</figcaption>
+        </figure>
+        <button class="btn" type="button" data-download aria-haspopup="dialog">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
+          </svg>
+          Download for Mac
+        </button>
       </div>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="/">Oriv</a>
+      <nav aria-label="Footer">
+        <a href="/features/">Features</a>
+        <a href="/passwords/">Passwords</a>
+        <a href="/features/#pulse">Oriv Pulse</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/support/">Support</a>
+        <a href="https://github.com/orivdev/browser">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a href="#opening">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
     <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
       <form method="dialog">
@@ -427,12 +368,12 @@
       <span class="badge badge-beta"><span class="oriv-version">v0.30.33</span> · Public beta</span>
       <p>macOS 26+ · Apple silicon &amp; Intel</p>
       <p>
-        Open the signed, notarized disk image and drag Oriv to Applications. Sparkle keeps Oriv up to date. Change
-        automatic updates in Settings → About.
+        Open the signed, notarized disk image and drag Oriv to Applications. Sparkle keeps Oriv up to date.
+        Change automatic updates in Settings → About.
       </p>
       <!-- The release script updates this URL in place. -->
       <a
-        class="btn btn-primary dl-ready"
+        class="btn dl-ready"
         href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"
         ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg

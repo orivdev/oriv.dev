@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta http-equiv="x-dns-prefetch-control" content="off" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Oriv — Quiet by design. A private browser for Mac</title>
+    <title>Oriv — A private, open-source browser for Mac and iPhone</title>
     <meta
       name="description"
       content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
@@ -13,7 +13,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Oriv" />
     <meta property="og:url" content="https://oriv.dev/" />
-    <meta property="og:title" content="Oriv — Quiet by design. A private browser for Mac" />
+    <meta property="og:title" content="Oriv — A private, open-source browser for Mac and iPhone" />
     <meta
       property="og:description"
       content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
@@ -23,13 +23,13 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Oriv — Quiet by design." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Oriv — Quiet by design. A private browser for Mac" />
+    <meta name="twitter:title" content="Oriv — A private, open-source browser for Mac and iPhone" />
     <meta
       name="twitter:description"
       content="Free, open-source browser for macOS 26+ with Split View, ad blocking and optional Oriv Passwords. No telemetry. iPhone coming to TestFlight, then the App Store."
     />
     <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
-    <meta name="theme-color" content="#FCF8F2" />
+    <meta name="theme-color" content="#fcfcfd" />
     <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <script>
@@ -39,1584 +39,789 @@
       } catch {}
       const dark = document.documentElement.dataset.theme === "dark" ||
         (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#0c0c0e";
     </script>
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/tokens.css" />
     <link rel="stylesheet" href="/assets/landing.css" />
-    <script src="/assets/landing.js" defer></script>
+    <script type="module" src="/assets/landing.js"></script>
+    <noscript>
+      <style>
+        #theme-toggle, #menu-toggle, .profile-picker, .enlarge, #jump, .share-options, .link-kind, .try-login, [data-download] { display: none; }
+        #dl-modal { display: block; position: static; margin: 1rem auto; }
+        #dl-modal form { display: none; }
+      </style>
+    </noscript>
   </head>
   <body id="opening">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <div class="wrap-xl header-inner">
-        <a class="brand" href="#opening">
-          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
-          <span>Oriv</span>
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#browsing">Features</a>
-          <a href="#privacy">Privacy</a>
-          <a href="#passwords">Passwords</a>
-          <a href="#iphone">iPhone</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-        <div class="header-actions">
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-            </svg>
-          </button>
-          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                stroke="none"
-                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
-              />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
-            >Download
-          </button>
-          <button
-            class="icon-btn"
-            id="menu-toggle"
-            aria-controls="mobile-nav"
-            aria-expanded="false"
-            aria-label="Menu"
-          >
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-          </button>
-        </div>
-      </div>
-      <nav id="mobile-nav" aria-label="Mobile" hidden>
-        <a href="#browsing">Features</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#passwords">Passwords</a>
-        <a href="#iphone">iPhone</a>
-        <a href="#faq">FAQ</a>
-
-        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
-        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
-        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      <a class="brand" href="/">
+        <img src="/assets/Oriv-Mark.svg" width="36" height="36" alt="" />
+        Oriv
+      </a>
+      <nav id="navigation" aria-label="Primary">
+        <a href="/" aria-current="page">Browser</a>
+        <a href="/features/">Features</a>
+        <a href="/passwords/">Passwords</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/support/">Support</a>
       </nav>
+      <div class="tools">
+        <button id="jump" type="button" aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#search" /></svg>
+          <span>Jump to a section</span>
+          <kbd>⌘ K</kbd>
+        </button>
+        <button id="theme-toggle" class="btn square" type="button" aria-label="Change theme">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#monitor" /></svg>
+        </button>
+        <a class="source" href="https://github.com/orivdev/browser">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#code-xml" /></svg>
+          GitHub
+        </a>
+        <button class="btn primary" type="button" data-download aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#download" /></svg>
+          Download
+        </button>
+        <button
+          id="menu-toggle"
+          class="btn square"
+          type="button"
+          aria-label="Menu"
+          aria-controls="navigation"
+          aria-expanded="false"
+        >
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#menu" /></svg>
+        </button>
+      </div>
     </header>
     <main id="main-content" tabindex="-1">
-      <section class="hero" aria-labelledby="headline">
-        <div class="hero-stage">
-          <div class="hero-art" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
-              <defs>
-                <!-- Sky gradient -->
-                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--sky-top)" />
-                  <stop offset="46%" stop-color="var(--sky-mid)" />
-                  <stop offset="72%" stop-color="var(--sky-low)" />
-                  <stop offset="100%" stop-color="var(--water-top)" />
-                </linearGradient>
-
-                <!-- Sun / Moon atmospheric halo -->
-                <radialGradient id="celestialHalo" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="var(--celestial-rim)" stop-opacity="0.72" />
-                  <stop offset="32%" stop-color="var(--halo)" stop-opacity="0.42" />
-                  <stop offset="70%" stop-color="var(--halo)" stop-opacity="0.12" />
-                  <stop offset="100%" stop-color="var(--halo)" stop-opacity="0" />
-                </radialGradient>
-
-                <!-- Celestial disc gradient -->
-                <radialGradient id="celestialDisc" cx="38%" cy="35%" r="65%">
-                  <stop offset="0%" stop-color="var(--celestial-rim)" />
-                  <stop offset="100%" stop-color="var(--celestial)" />
-                </radialGradient>
-
-                <!-- Horizon mist band -->
-                <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--mist)" stop-opacity="0" />
-                  <stop offset="65%" stop-color="var(--mist)" stop-opacity="0.52" />
-                  <stop offset="100%" stop-color="var(--mist)" stop-opacity="0.88" />
-                </linearGradient>
-
-                <!-- Water depth gradient -->
-                <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--water-top)" />
-                  <stop offset="40%" stop-color="var(--water-mid)" />
-                  <stop offset="100%" stop-color="var(--water-deep)" />
-                </linearGradient>
-
-                <!-- Reflected sun/moon column on water -->
-                <radialGradient id="waterGlow" cx="50%" cy="12%" r="65%">
-                  <stop offset="0%" stop-color="var(--water-glint)" stop-opacity="0.58" />
-                  <stop offset="48%" stop-color="var(--halo)" stop-opacity="0.24" />
-                  <stop offset="100%" stop-color="var(--halo)" stop-opacity="0" />
-                </radialGradient>
-
-                <!-- Lighthouse / headland lantern glow -->
-                <radialGradient id="beaconRadial" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="var(--beacon)" stop-opacity="1" />
-                  <stop offset="35%" stop-color="var(--beacon)" stop-opacity="0.42" />
-                  <stop offset="100%" stop-color="var(--beacon)" stop-opacity="0" />
-                </radialGradient>
-
-                <!-- Seamless bottom merge into page canvas -->
-                <linearGradient id="canvasFade" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--canvas-fade)" stop-opacity="0" />
-                  <stop offset="68%" stop-color="var(--canvas-fade)" stop-opacity="0.55" />
-                  <stop offset="100%" stop-color="var(--canvas-fade)" stop-opacity="1" />
-                </linearGradient>
-
-                <!-- Reusable soaring seabird -->
-                <path
-                  id="bird"
-                  d="M-16,-4 C-9,-6 -4,-3 0,1 C4,-5 10,-8 16,-7 C9,-5 4,-1 1,4 L-1,3 C-4,-1 -9,-3 -16,-4 Z"
-                />
-
-                <!-- Reusable coastal cypress / pine silhouette (clean geometric woodblock style) -->
-                <g id="cypress">
-                  <path
-                    d="M0,-68 C5,-56 9,-44 7,-38 C12,-33 15,-22 12,-15 C16,-11 18,-3 14,0 L-14,0 C-18,-3 -16,-11 -12,-15 C-15,-22 -12,-33 -7,-38 C-9,-44 -5,-56 0,-68 Z"
-                  />
-                </g>
-              </defs>
-
-              <!-- 1. Open sky canvas (y = 0..460 kept intentionally airy for display type) -->
-              <rect width="1600" height="900" fill="url(#skyGrad)" />
-
-              <!-- 2. Quiet night stars (visible in dark theme only) -->
-              <g fill="#FFF5E6" opacity="var(--star-op)">
-                <circle cx="148" cy="112" r="1.4" />
-                <circle cx="264" cy="78" r="1.1" />
-                <circle cx="388" cy="154" r="1.3" />
-                <circle cx="512" cy="88" r="0.9" />
-                <circle cx="1116" cy="96" r="1.2" />
-                <circle cx="1264" cy="72" r="1.5" />
-                <circle cx="1392" cy="138" r="1.1" />
-                <circle cx="1478" cy="92" r="1.3" />
-                <circle cx="192" cy="224" r="1.0" />
-                <circle cx="1340" cy="212" r="1.2" />
-                <circle cx="1442" cy="256" r="0.9" />
-                <circle cx="96" cy="268" r="1.1" />
-              </g>
-
-              <!-- 3. Celestial body & concentric atmospheric glow (anchored right-of-center, clear of headline) -->
-              <g transform="translate(1196 426)">
-                <circle r="290" fill="url(#celestialHalo)" />
-                <circle r="108" fill="var(--halo)" opacity="0.22" />
-                <circle r="54" fill="url(#celestialDisc)" />
-              </g>
-
-              <!-- 4. High wispy horizon clouds (pausable gentle drift) -->
-              <g fill="var(--cloud)" opacity="0.62" class="cloud-drift-slow">
-                <path d="M-40,340 C95,332 185,352 292,356 C355,358 410,364 468,366 L-40,366 Z" />
-                <path
-                  d="M1050,362 C1118,354 1172,340 1246,345 C1308,349 1356,336 1435,340 C1505,344 1565,338 1640,342 L1640,372 L1050,372 Z"
-                />
-              </g>
-              <g fill="var(--cloud)" opacity="0.40" class="cloud-drift-fast">
-                <path d="M140,428 C218,419 288,424 374,428 C412,430 448,434 476,436 L140,436 Z" />
-                <path d="M980,452 C1048,444 1106,447 1188,450 C1238,452 1278,456 1310,458 L980,458 Z" />
-              </g>
-
-              <!-- 5. Distant birds gliding across calm sky -->
-              <g fill="var(--bird)" opacity="0.72">
-                <use href="#bird" transform="translate(318 392) rotate(10) scale(0.86)" />
-                <use href="#bird" transform="translate(362 374) rotate(-6) scale(0.60)" />
-                <use href="#bird" transform="translate(392 406) rotate(14) scale(0.45)" />
-                <use href="#bird" transform="translate(1062 478) rotate(-8) scale(0.50)" />
-                <use href="#bird" transform="translate(1098 466) rotate(-14) scale(0.36)" />
-              </g>
-
-              <!-- 6. Receding mountain ranges (smooth architectural Bézier curves) -->
-              <!-- Far range -->
-              <path
-                fill="var(--ridge-far)"
-                d="
-    M0,456
-    C110,432 215,448 345,498
-    C455,540 572,588 710,596
-    C838,604 958,564 1082,534
-    C1216,502 1365,442 1510,404
-    L1600,384 L1600,640 L0,640 Z"
-              />
-
-              <!-- Soft veil between far and mid ridges -->
-              <rect x="0" y="452" width="1600" height="190" fill="url(#mistBand)" opacity="0.58" />
-
-              <!-- Mid range -->
-              <path
-                fill="var(--ridge-mid)"
-                d="
-    M0,488
-    C125,478 242,516 376,558
-    C496,596 618,620 756,622
-    C910,624 1044,586 1188,548
-    C1322,512 1468,474 1600,458
-    L1600,640 L0,640 Z"
-              />
-
-              <!-- Second atmospheric mist veil -->
-              <rect x="0" y="518" width="1600" height="122" fill="url(#mistBand)" opacity="0.72" />
-
-              <!-- Near coastal ridges framing the calm bay -->
-              <path
-                fill="var(--ridge-near)"
-                d="
-    M0,522
-    C118,546 254,584 412,608
-    C520,624 606,632 678,635
-    L0,640 Z
-    M1600,506
-    C1465,536 1326,574 1170,602
-    C1082,618 1004,628 936,635
-    L1600,640 Z"
-              />
-
-              <!-- Quiet distant headland point + tiny architectural lighthouse beacon on far right spit -->
-              <g fill="var(--headland)">
-                <path d="M0,562 C92,588 214,616 364,634 C432,642 486,646 530,648 L0,652 Z" />
-                <path d="M1600,554 C1496,584 1372,614 1236,632 C1176,640 1126,645 1084,648 L1600,652 Z" />
-                <!-- Subtle lighthouse silhouette on the right headland spit -->
-                <path d="M1262,630 L1264.5,604 L1269.5,604 L1272,630 Z" />
-                <rect x="1263.5" y="601" width="7" height="3" rx="0.8" />
-                <path d="M1263,601 L1267,596 L1271,601 Z" />
-              </g>
-              <g opacity="var(--beacon-op)">
-                <g class="beacon-glow">
-                  <circle cx="1267" cy="602.5" r="16" fill="url(#beaconRadial)" />
-                  <circle cx="1267" cy="602.5" r="2.2" fill="var(--beacon)" />
-                </g>
-              </g>
-
-              <!-- 7. Still bay water -->
-              <rect x="0" y="634" width="1600" height="266" fill="url(#waterGrad)" />
-
-              <!-- Reflected headland shadows in calm water -->
-              <path
-                fill="var(--ridge-near)"
-                opacity="0.34"
-                d="
-    M0,636 L530,648 C430,660 280,672 140,686 L0,698 Z
-    M1600,636 L1084,648 C1190,660 1340,674 1480,688 L1600,700 Z"
-              />
-
-              <!-- Reflected celestial light pool on water -->
-              <ellipse cx="1196" cy="706" rx="285" ry="128" fill="url(#waterGlow)" />
-
-              <!-- Clean geometric water ripples & specular light ribbons (hand-composed, balanced) -->
-              <g fill="var(--water-glint)" class="glint-pulse">
-                <!-- Celestial reflection column -->
-                <rect x="1152" y="644" width="88" height="2.2" rx="1.1" opacity="0.72" />
-                <rect x="1136" y="654" width="118" height="2.4" rx="1.2" opacity="0.64" />
-                <rect x="1162" y="665" width="76" height="2.6" rx="1.3" opacity="0.76" />
-                <rect x="1124" y="678" width="142" height="2.8" rx="1.4" opacity="0.58" />
-                <rect x="1156" y="693" width="96" height="3.0" rx="1.5" opacity="0.68" />
-                <rect x="1116" y="710" width="160" height="3.2" rx="1.6" opacity="0.52" />
-                <rect x="1148" y="729" width="112" height="3.4" rx="1.7" opacity="0.46" />
-                <rect x="1102" y="750" width="178" height="3.6" rx="1.8" opacity="0.38" />
-                <rect x="1144" y="774" width="124" height="3.8" rx="1.9" opacity="0.30" />
-                <!-- Ambient calm water lines across the open bay -->
-                <rect x="520" y="656" width="84" height="1.8" rx="0.9" opacity="0.28" />
-                <rect x="688" y="668" width="112" height="2.0" rx="1.0" opacity="0.30" />
-                <rect x="820" y="652" width="66" height="1.8" rx="0.9" opacity="0.26" />
-                <rect x="448" y="694" width="96" height="2.2" rx="1.1" opacity="0.24" />
-                <rect x="612" y="716" width="128" height="2.4" rx="1.2" opacity="0.26" />
-                <rect x="780" y="738" width="94" height="2.6" rx="1.3" opacity="0.24" />
-                <rect x="960" y="724" width="78" height="2.4" rx="1.2" opacity="0.28" />
-                <rect x="364" y="754" width="116" height="2.6" rx="1.3" opacity="0.20" />
-                <rect x="546" y="784" width="144" height="2.8" rx="1.4" opacity="0.18" />
-              </g>
-
-              <!-- 8. Focal Sailboat with integrated Oriv woven mark (positioned at x=960, always visible across crops) -->
-              <g class="boat-bob">
-                <g transform="translate(960 676)">
-                  <!-- Water reflection below hull -->
-                  <g opacity="0.44">
-                    <rect x="-56" y="4" width="112" height="3" rx="1.5" fill="var(--hull)" />
-                    <rect x="-42" y="11" width="84" height="2.5" rx="1.2" fill="var(--sail-jib)" opacity="0.65" />
-                    <rect
-                      x="-4"
-                      y="17"
-                      width="46"
-                      height="2.6"
-                      rx="1.3"
-                      fill="var(--water-glint)"
-                      opacity="0.72"
-                    />
-                    <rect x="-32" y="24" width="32" height="2.4" rx="1.2" fill="var(--sail-jib)" opacity="0.55" />
-                    <rect x="2" y="31" width="36" height="2.6" rx="1.3" fill="var(--water-glint)" opacity="0.55" />
-                    <rect
-                      x="-18"
-                      y="39"
-                      width="42"
-                      height="2.4"
-                      rx="1.2"
-                      fill="var(--water-glint)"
-                      opacity="0.38"
-                    />
-                  </g>
-                  <!-- Subtle wake ribbon -->
-                  <path fill="var(--water-glint)" opacity="0.72" d="M-136,1 L58,-1 L92,1.5 L-22,3.2 Z" />
-                  <!-- Mast & boom -->
-                  <rect x="-3" y="-118" width="2.4" height="108" fill="var(--hull)" />
-                  <rect x="-44" y="-18" width="88" height="2.2" rx="1" fill="var(--hull)" />
-                  <!-- Aft / jib sail (mulberry crimson) -->
-                  <path fill="var(--sail-jib)" d="M-6,-108 C-34,-66 -44,-34 -46,-19 C-29,-23 -16,-21 -6,-19 Z" />
-                  <!-- Pennant flag -->
-                  <path fill="var(--sail-jib)" d="M-3,-118 L-24,-113 L-3,-109 Z" />
-                  <!-- Main sail (warm porcelain cream with sunlit edge shadow) -->
-                  <path fill="var(--sail-main)" d="M1,-112 C38,-72 47,-38 48,-19 C26,-24 12,-22 1,-19 Z" />
-                  <path
-                    fill="var(--sail-shade)"
-                    opacity="0.55"
-                    d="M1,-112 C38,-72 47,-38 48,-19 L41,-20 C35,-55 24,-85 1,-112 Z"
-                  />
-                  <!-- Integrated geometric Oriv woven-ring emblem on mainsail -->
-                  <g
-                    transform="translate(20 -48) scale(.032)"
-                    fill="none"
-                    stroke="var(--sail-jib)"
-                    stroke-width="72"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M-43,178 -76,153 -107,126 -136,96 -163,64 -186,31 -206,-2 -221,-36 -233,-69 -240,-100 -242,-130 -240,-157 -233,-181 -221,-201 -206,-218 -186,-231 -163,-239 -136,-242 -107,-241 -76,-235 -43,-224 M43,-178 76,-153 107,-126 136,-96 163,-64 186,-31 206,2 221,36 233,69 240,100 242,130 240,157 233,181 221,201 206,218 186,231 163,239 136,242 107,241 76,235 43,224 M178,43 153,76 126,107 96,136 64,163 31,186 -2,206 -36,221 -69,233 -100,240 -130,242 -157,240 -181,233 -201,221 -218,206 -231,186 -239,163 -242,136 -241,107 -235,76 -224,43 M-178,-43 -153,-76 -126,-107 -96,-136 -64,-163 -31,-186 2,-206 36,-221 69,-233 100,-240 130,-242 157,-240 181,-233 201,-221 218,-206 231,-186 239,-163 242,-136 241,-107 235,-76 224,-43"
-                    />
-                  </g>
-                  <!-- Hull -->
-                  <path
-                    fill="var(--hull)"
-                    d="M-54,-12 C-12,-7 22,-8 54,-14 L40,0 L-36,0 C-46,-2 -50,-6 -54,-12 Z"
-                  />
-                </g>
-              </g>
-
-              <!-- 9. Framing near coves with restrained architectural cypress silhouettes (kept cleanly at edges) -->
-              <g fill="var(--fore-shore)">
-                <!-- Left cove -->
-                <path d="M0,596 C58,616 116,642 178,668 C242,695 294,714 368,732 C260,750 130,766 0,782 Z" />
-                <use href="#cypress" transform="translate(36 626) scale(2.2)" />
-                <use href="#cypress" transform="translate(88 648) scale(1.65)" />
-                <use href="#cypress" transform="translate(132 670) scale(1.18)" />
-                <use href="#cypress" transform="translate(184 686) scale(0.86)" />
-                <use href="#cypress" transform="translate(232 706) scale(0.62)" />
-                <!-- Right cove -->
-                <path
-                  d="M1600,584 C1536,610 1472,642 1408,672 C1344,702 1288,722 1218,740 C1330,756 1468,770 1600,784 Z"
-                />
-                <use href="#cypress" transform="translate(1564 614) scale(2.35)" />
-                <use href="#cypress" transform="translate(1510 642) scale(1.75)" />
-                <use href="#cypress" transform="translate(1458 666) scale(1.22)" />
-                <use href="#cypress" transform="translate(1408 688) scale(0.88)" />
-                <use href="#cypress" transform="translate(1360 710) scale(0.60)" />
-              </g>
-
-              <!-- 10. Seamless bottom fade into page canvas so the real Mac window bridges naturally over the bay -->
-              <rect x="0" y="742" width="1600" height="158" fill="url(#canvasFade)" />
-            </svg>
-          </div>
-          <div class="hero-grain"></div>
-          <div class="hero-intro">
-            <div class="hero-pill tabular">
-              <span class="dot"></span> Public beta · <span class="oriv-version">v0.30.33</span> · macOS 26+
-            </div>
-            <h1 id="headline">Quiet by <em>design.</em></h1>
-            <p class="lead">
-              Oriv is a free, open-source browser for Mac and iPhone, built with SwiftUI and Apple WebKit. It
-              includes profiles, Split View, ad and cookie-banner blocking, and an optional encrypted password
-              manager. No telemetry.
-            </p>
-            <div class="hero-actions">
-              <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
-                >Download for Mac
+      <div class="intro">
+        <div class="hero-copy">
+          <h1>Keep work tabs out of <em>your weekend.</em></h1>
+          <p class="lead">
+            Oriv is a private, open-source browser for Mac and iPhone.
+            <span>Each profile keeps its own tabs, history and sign-ins.</span>
+          </p>
+          <div class="entry">
+            <div class="actions">
+              <button class="btn primary" type="button" data-download aria-haspopup="dialog">
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#download" />
+                </svg>
+                Download for Mac
               </button>
-              <a class="btn btn-secondary btn-lg" href="#browsing">Explore features</a>
+              <a class="btn" href="#iphone">
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#smartphone" />
+                </svg>
+                Coming to iPhone
+              </a>
             </div>
-            <p class="hero-meta tabular">
-              Free &amp; MIT open source <span>·</span> Apple silicon &amp; Intel <span class="separator">·</span>
-              <span class="rollout">iPhone · TestFlight, then App Store</span>
+            <p class="trust">
+              Free · macOS 26+
+              <span aria-hidden="true">·</span>
+              <a href="#releases">
+                Public beta <span class="oriv-version">v0.30.33</span>
+                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#arrow-right" /></svg>
+              </a>
             </p>
           </div>
-          <button id="motion-toggle" aria-pressed="false">Pause motion</button>
         </div>
-
-        <!-- Docked real Mac browser showcase -->
-        <div class="hero-showcase wrap">
-          <div class="switcher-bar">
-            <div class="segmented" role="group" aria-label="Preview Oriv for Mac views">
-              <button type="button" aria-pressed="true" data-shot="mac-page-personal.webp">
-                <span class="swatch" style="background: var(--oriv-swatch-mulberry)"></span>Personal
-              </button>
-              <button type="button" aria-pressed="false" data-shot="mac-profile-work.webp">
-                <span class="swatch" style="background: var(--oriv-swatch-ocean)"></span>Work
-              </button>
-              <button type="button" aria-pressed="false" data-shot="mac-profile-study.webp">
-                <span class="swatch" style="background: var(--oriv-swatch-fern)"></span>Study
-              </button>
-              <button type="button" aria-pressed="false" data-shot="mac-start.webp">Start page</button>
-              <button type="button" aria-pressed="false" data-shot="mac-address.webp">Address bar</button>
-              <button type="button" aria-pressed="false" data-shot="mac-private.webp">
-                <span class="swatch" style="background: var(--oriv-private-ink)"></span>Private
-              </button>
-            </div>
+        <figure class="preview" id="profiles" data-profile="page-personal">
+          <div class="profile-picker" role="group" aria-label="Switch profile">
+            <span>Try a profile</span>
+            <button
+              type="button"
+              aria-pressed="true"
+              data-shot="page-personal"
+              data-caption="Designing calm interfaces"
+              data-tabs="Night Radio and Weekend routes"
+            >
+              <span>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#headphones" />
+                </svg>
+              </span>
+              Personal
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-shot="profile-work"
+              data-caption="A little room to think"
+              data-tabs="Design review and Team handbook"
+            >
+              <span>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#briefcase-business" />
+                </svg>
+              </span>
+              Work
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-shot="profile-study"
+              data-caption="Materials and meaning"
+              data-tabs="WebKit reference and Research notes"
+            >
+              <span>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#graduation-cap" />
+                </svg>
+              </span>
+              Study
+            </button>
           </div>
-          <div class="mac-frame">
+          <a class="window" href="/assets/shots/mac-page-personal.webp" aria-label="Enlarge Mac screenshot">
             <img
               id="hero-shot"
-              src="/assets/shots/mac-page-personal.webp"
               width="2880"
               height="1696"
-              alt="Oriv for Mac showing the Personal profile with Liquid Glass sidebar and clean article page"
+              fetchpriority="high"
+              src="/assets/shots/mac-page-personal.webp"
+              srcset="/assets/shots/mac-page-personal-1080.webp 1080w, /assets/shots/mac-page-personal.webp 2880w"
+              sizes="(max-width: 960px) 96vw, (max-width: 1325px) 70vw, 928px"
+              alt="Oriv on Mac, Personal profile with Designing calm interfaces open alongside Night Radio and Weekend routes"
             />
-          </div>
-          <p class="showcase-caption">
-            Real screenshots of Oriv for Mac. Each profile keeps its own tabs, cookies, bookmarks, history, and
-            window look.
-          </p>
-        </div>
-      </section>
-
-      <div id="features">
-        <section id="browsing" class="band" aria-labelledby="browsing-title">
-          <div class="wrap">
-            <div class="section-head">
-              <div class="section-head-copy">
-                <div class="eyebrow-row">
-                  <span class="eyebrow">Browsing &amp; tabs</span>
-                  <span class="badge badge-info">Mac</span>
-                </div>
-                <h2 id="browsing-title">Every tab, <em>where you left it.</em></h2>
-                <p class="lead">
-                  A floating Liquid Glass sidebar, side-by-side splits, and fast keyboard switching keep your focus
-                  unbroken.
-                </p>
-              </div>
-              <div class="learn-links">
-                <a class="learn-link" href="/features/#tabs">Explore tabs &amp; browsing <span class="arr" aria-hidden="true">→</span></a>
-                <a class="learn-link" id="shortcuts" href="/features/#shortcuts">All Mac shortcuts <span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </div>
-
-            <div class="stage-shell">
-              <div class="stage-toolbar">
-                <div class="segmented" role="tablist" aria-label="Browsing features">
-                  <button type="button" role="tab" id="tab-rail" aria-selected="true" aria-controls="panel-rail">
-                    Sidebar &amp; rail <kbd>⌥⌘S</kbd>
-                  </button>
-                  <button type="button" role="tab" id="tab-split" aria-selected="false" tabindex="-1" aria-controls="panel-split">
-                    Split View <kbd>⌥⌘\</kbd>
-                  </button>
-                  <button type="button" role="tab" id="address" aria-selected="false" tabindex="-1" aria-controls="panel-cmd">
-                    Command bar <kbd>⌘T</kbd>
-                  </button>
-                  <button type="button" role="tab" id="tab-hud" aria-selected="false" tabindex="-1" aria-controls="panel-hud">
-                    Control-Tab <kbd>⌃Tab</kbd>
-                  </button>
-                </div>
-                <p class="stage-caption" id="stage-caption" aria-live="polite">
-                  Collapse the floating glass sidebar to a slim favicon rail anytime.
-                </p>
-              </div>
-
-              <div class="stage-canvas">
-                <!-- Panel 1: Sidebar & Rail -->
-                <div class="stage-panel" id="panel-rail" role="tabpanel" aria-describedby="stage-caption" tabindex="0" aria-labelledby="tab-rail">
-                  <div class="mini-mac" aria-hidden="true">
-                    <div class="mini-sidebar">
-                      <div class="mini-sidebar-top">
-                        <div class="mini-dots"><i></i><i></i><i></i></div>
-                        <span class="mini-sidebar-label" style="font-size: 0.66rem; color: var(--oriv-ink-tertiary)">⌥⌘S</span>
-                      </div>
-                      <div class="mini-pins">
-                        <span class="mini-pin mini-pin--accent">M</span>
-                        <span class="mini-pin">G</span>
-                        <span class="mini-pin">W</span>
-                        <span class="mini-pin">N</span>
-                      </div>
-                      <div class="mini-tab-list">
-                        <div class="mini-tab mini-tab--active">
-                          <span class="mini-fav" style="--tone: var(--oriv-swatch-mulberry)">F</span>
-                          <span class="mini-tab-title">Designing calm UI</span>
-                        </div>
-                        <div class="mini-tab">
-                          <span class="mini-fav" style="--tone: var(--oriv-swatch-ocean)">N</span>
-                          <span class="mini-tab-title">Night Radio</span>
-                          <span class="mini-tab-mute">
-                            <svg class="ico" viewBox="0 0 24 24" style="width: 0.82rem; height: 0.82rem">
-                              <path d="M11 5 6 9H3v6h3l5 4V5ZM22 9l-6 6M16 9l6 6" />
-                            </svg>
-                          </span>
-                        </div>
-                        <div class="mini-tab">
-                          <span class="mini-fav" style="--tone: var(--oriv-swatch-fern)">W</span>
-                          <span class="mini-tab-title">Weekend routes</span>
-                        </div>
-                      </div>
-                      <div class="mini-sidebar-foot">
-                        <span class="mini-prof-dot mini-prof-dot--active">🌿</span>
-                        <span class="mini-prof-dot">💼</span>
-                        <span class="mini-prof-dot">📚</span>
-                      </div>
-                    </div>
-                    <div class="mini-page">
-                      <div class="mini-topbar">
-                        <span class="mini-url">fieldnotes.example<span class="url-path">/calm-ui</span></span>
-                      </div>
-                      <div class="mini-article">
-                        <span class="mini-article-kicker">Interface journal</span>
-                        <div class="mini-article-h">Make room for what matters.</div>
-                        <div class="mini-lines">
-                          <span class="mini-line"></span>
-                          <span class="mini-line mini-line--mid"></span>
-                          <span class="mini-line mini-line--short"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Panel 2: Split View -->
-                <div class="stage-panel" id="panel-split" role="tabpanel" aria-describedby="stage-caption" tabindex="0" aria-labelledby="tab-split" hidden>
-                  <div class="mini-mac" aria-hidden="true">
-                    <div class="mini-split">
-                      <div class="mini-pane mini-pane--focused">
-                        <div class="mini-topbar">
-                          <div class="mini-dots"><i></i><i></i><i></i></div>
-                          <span class="mini-url">docs.example<span class="url-path">/spec</span></span>
-                        </div>
-                        <div class="mini-article">
-                          <span class="mini-article-kicker">Reference</span>
-                          <div class="mini-article-h">Split View panes</div>
-                          <div class="mini-lines">
-                            <span class="mini-line"></span>
-                            <span class="mini-line mini-line--mid"></span>
-                            <span class="mini-line mini-line--short"></span>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="mini-split-divider"></div>
-                      <div class="mini-pane mini-pane--right">
-                        <div class="mini-topbar">
-                          <span class="mini-url">github.com<span class="url-path">/orivdev</span></span>
-                        </div>
-                        <div class="mini-article">
-                          <span class="mini-article-kicker">Side by side</span>
-                          <div class="mini-code-card">
-                            resize(pane)<br />
-                            swapPanes()<br />
-                            focus(tab)
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Panel 3: Command Bar -->
-                <div class="stage-panel" id="panel-cmd" role="tabpanel" aria-describedby="stage-caption" tabindex="0" aria-labelledby="address" hidden>
-                  <div class="mini-mac" aria-hidden="true">
-                    <div class="mini-page">
-                      <div class="mini-topbar">
-                        <div class="mini-dots"><i></i><i></i><i></i></div>
-                        <span class="mini-url">fieldnotes.example</span>
-                      </div>
-                      <div class="mini-article">
-                        <div class="mini-lines">
-                          <span class="mini-line"></span>
-                          <span class="mini-line mini-line--mid"></span>
-                          <span class="mini-line mini-line--short"></span>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="mini-backdrop">
-                      <div class="mini-cmd">
-                        <div class="mini-cmd-input">
-                          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-                          <span>field<span class="mini-cmd-cursor"></span></span>
-                          <kbd style="margin-left: auto">⌘T</kbd>
-                        </div>
-                        <div class="mini-cmd-rows">
-                          <div class="mini-cmd-row mini-cmd-row--1">
-                            <span>Open fieldnotes.example</span>
-                            <span class="mini-cmd-act">+ New tab</span>
-                          </div>
-                          <div class="mini-cmd-row mini-cmd-row--2">
-                            <span>Designing calm interfaces · Open tab</span>
-                            <span class="mini-cmd-act">→ Switch</span>
-                          </div>
-                          <div class="mini-cmd-row">
-                            <span>gh ⇥ Search GitHub</span>
-                            <span class="mini-cmd-act">Site search</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Panel 4: Control-Tab Recent Switcher -->
-                <div class="stage-panel" id="panel-hud" role="tabpanel" aria-describedby="stage-caption" tabindex="0" aria-labelledby="tab-hud" hidden>
-                  <div class="mini-mac" aria-hidden="true">
-                    <div class="mini-page">
-                      <div class="mini-topbar">
-                        <div class="mini-dots"><i></i><i></i><i></i></div>
-                        <span class="mini-url">fieldnotes.example</span>
-                      </div>
-                    </div>
-                    <div class="mini-backdrop">
-                      <div class="mini-hud">
-                        <div class="mini-hud-head">
-                          <span>Recent tabs</span>
-                          <kbd>⌃Tab</kbd>
-                        </div>
-                        <div class="mini-hud-cards">
-                          <div class="mini-hud-card">
-                            <div class="mini-hud-thumb">
-                              <span class="mini-line"></span>
-                              <span class="mini-line mini-line--short"></span>
-                            </div>
-                            <span class="mini-hud-title">Fieldnotes</span>
-                          </div>
-                          <div class="mini-hud-card mini-hud-card--c2">
-                            <div class="mini-hud-thumb">
-                              <span class="mini-line"></span>
-                              <span class="mini-line mini-line--mid"></span>
-                            </div>
-                            <span class="mini-hud-title">Pull requests</span>
-                          </div>
-                          <div class="mini-hud-card mini-hud-card--c3">
-                            <div class="mini-hud-thumb">
-                              <span class="mini-line"></span>
-                              <span class="mini-line mini-line--short"></span>
-                            </div>
-                            <span class="mini-hud-title">Design tokens</span>
-                          </div>
-                          <div class="mini-hud-card">
-                            <div class="mini-hud-thumb">
-                              <span class="mini-line"></span>
-                              <span class="mini-line mini-line--mid"></span>
-                            </div>
-                            <span class="mini-hud-title">Weekend routes</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Quiet 3-tile supporting strip -->
-              <div class="quiet-strip">
-                <div class="quiet-item">
-                  <span class="icon-chip icon-chip--success" aria-hidden="true">
-                    <svg class="ico" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4" /></svg>
-                  </span>
-                  <div>
-                    <h3>Memory-aware tabs</h3>
-                    <p>Oriv keeps recent pages in memory to preserve scroll, video time, and drafts.</p>
-                  </div>
-                </div>
-                <div class="quiet-item">
-                  <span class="icon-chip icon-chip--info" aria-hidden="true">
-                    <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1" /><path d="M5 9v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4" /></svg>
-                  </span>
-                  <div>
-                    <h3>Auto-archive <span class="badge badge-beta">Off by default</span></h3>
-                    <p>Quietly clears idle tabs on your schedule while sparing active work.</p>
-                  </div>
-                </div>
-                <div class="quiet-item">
-                  <span class="icon-chip" aria-hidden="true">
-                    <svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12M4 18h8" /></svg>
-                  </span>
-                  <div>
-                    <h3>Downloads, Reader &amp; Find</h3>
-                    <p>Resumable downloads, calm page reading, and floating in-page find.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </a>
+          <figcaption>
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#monitor" />
+            </svg>
+            <span aria-live="polite" aria-atomic="true">
+              <b>Personal</b>
+              · Designing calm interfaces
+            </span>
+            <button class="enlarge" type="button" aria-haspopup="dialog">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#expand" />
+              </svg>
+              Enlarge
+            </button>
+          </figcaption>
+        </figure>
       </div>
-
-      <section id="profiles" class="band band-subtle" aria-labelledby="profiles-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row"><span class="eyebrow">Profiles &amp; looks</span></div>
-              <h2 id="profiles-title">Separate spaces, <em>styled to match.</em></h2>
-              <p class="lead">
-                Keep Personal, Work, and Study isolated in place, each with its own cookies, emoji tile, and Mac window
-                look.
-              </p>
-            </div>
-            <div class="learn-links">
-              <a class="learn-link" href="/features/#profiles">Profiles &amp; appearance <span class="arr" aria-hidden="true">→</span></a>
-            </div>
+      <nav aria-label="About Oriv" class="wrap evidence">
+        <a href="#privacy">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#shield-check" /></svg>
+          <span><b>No telemetry</b>What leaves your device?</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-right" /></svg>
+        </a>
+        <a href="#iphone">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#cloud" /></svg>
+          <span><b>Optional iCloud sync</b>What stays local?</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-right" /></svg>
+        </a>
+        <a href="https://github.com/orivdev/browser">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#code-xml" /></svg>
+          <span><b>MIT licence</b>View source on GitHub</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-up-right" /></svg>
+        </a>
+      </nav>
+      <section id="privacy" class="section wrap privacy">
+        <div class="story" data-reveal>
+          <p class="path">
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#shield-check" />
+            </svg>
+            <span>oriv.dev/<b>#privacy</b></span>
+          </p>
+          <h2>What leaves your device?</h2>
+          <p class="lead">Oriv has no analytics, telemetry or built-in crash reporter.</p>
+          <dl class="flows">
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#search" /></svg>
+              While you type
+            </dt>
+            <dd>
+              Suggestions come from your tabs, bookmarks and history on this device. Your search engine only gets
+              your query when you submit it.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#globe" /></svg>
+              When you open a site
+            </dt>
+            <dd>
+              The site sees your IP address. When Oriv requests the site’s icon, it sends that request directly
+              to the site without cookies.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#shield-check" /></svg>
+              When Oriv blocks ads and trackers
+            </dt>
+            <dd>
+              Balanced blocking is on by default, with exceptions for some streaming sites. Filter lists ship
+              with Oriv and update with the app.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#download" /></svg>
+              When Oriv checks for updates
+            </dt>
+            <dd>Automatic updates on Mac contact oriv.dev and GitHub.</dd>
+          </dl>
+          <a class="forward" href="/privacy/">
+            Read the privacy policy
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#arrow-right" />
+            </svg>
+          </a>
+        </div>
+        <figure id="blocking" class="shield" data-reveal>
+          <img
+            loading="lazy"
+            width="720"
+            height="1118"
+            src="/assets/shots/mac-site-privacy.webp"
+            alt="Site Privacy on Mac with Balanced blocking, link cleaning and HTTPS upgrades enabled"
+          />
+          <figcaption>
+            <a href="/features/#privacy">
+              Change blocking for one site
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-up-right" />
+              </svg>
+            </a>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="clean-links" class="section muted">
+        <div class="wrap sharing">
+          <div class="story" data-reveal>
+            <p class="path">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#link-2" />
+              </svg>
+              <span>oriv.dev/<b>#clean-links</b></span>
+            </p>
+            <h2>Share the article without the tracking tag.</h2>
+            <p class="lead">
+              Choose <strong>Copy Link</strong> for the article. Oriv removes the campaign tag on your device and keeps
+              the article ID. <strong>Copy Original Link</strong> keeps both.
+            </p>
+            <p>
+              Oriv leaves recognised sign-in, checkout and password reset links intact. <span class="try-login">Try the sign-in example.</span>
+            </p>
           </div>
-
-          <div class="split-grid">
-            <div class="col-5 studio-controls">
-              <div class="studio-panel">
-                <div class="studio-label">
-                  <span>Profile dock</span>
-                  <span style="text-transform: none; letter-spacing: 0; font-weight: 500">45 symbols or any emoji</span>
-                </div>
-                <div class="profile-dock" role="group" aria-label="Preview a profile">
-                  <button
-                    class="profile-pill"
-                    type="button"
-                    aria-pressed="true"
-                    data-profile="Personal"
-                    data-shot="mac-page-personal.webp"
-                    data-tone-name="Mulberry"
-                    style="--tone: var(--oriv-swatch-mulberry)"
-                  >
-                    <span class="profile-emoji" aria-hidden="true">🌿</span>
-                    <span>Personal</span>
-                  </button>
-                  <button
-                    class="profile-pill"
-                    type="button"
-                    aria-pressed="false"
-                    data-profile="Work"
-                    data-shot="mac-profile-work.webp"
-                    data-tone-name="Ocean"
-                    style="--tone: var(--oriv-swatch-ocean)"
-                  >
-                    <span class="profile-emoji" aria-hidden="true">💼</span>
-                    <span>Work</span>
-                  </button>
-                  <button
-                    class="profile-pill"
-                    type="button"
-                    aria-pressed="false"
-                    data-profile="Study"
-                    data-shot="mac-profile-study.webp"
-                    data-tone-name="Fern"
-                    style="--tone: var(--oriv-swatch-fern)"
-                  >
-                    <span class="profile-emoji" aria-hidden="true">📚</span>
-                    <span>Study</span>
-                  </button>
-                </div>
-                <div class="profile-meta">
-                  <span class="micro-chip">Separate cookies &amp; storage</span>
-                  <span class="micro-chip">Own tabs &amp; bookmarks</span>
-                  <span class="micro-chip">Switch in place</span>
-                </div>
-              </div>
-
-              <div class="studio-panel">
-                <div class="look-bar">
-                  <span class="studio-label">Mac window look</span>
-                  <div class="segmented" role="group" aria-label="Window finish">
-                    <button type="button" data-finish="glass" aria-pressed="true">Glass</button>
-                    <button type="button" data-finish="flat" aria-pressed="false">Flat</button>
-                  </div>
-                </div>
-                <div class="swatch-row" role="group" aria-label="Preview a frame tint">
-                  <button class="swatch-btn" type="button" aria-label="Mulberry" title="Mulberry" style="--tone: var(--oriv-swatch-mulberry)" aria-pressed="true"></button>
-                  <button class="swatch-btn" type="button" aria-label="Ocean" title="Ocean" style="--tone: var(--oriv-swatch-ocean)" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Fern" title="Fern" style="--tone: var(--oriv-swatch-fern)" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Amber" title="Amber" style="--tone: var(--oriv-swatch-amber)" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Slate" title="Slate" style="--tone: var(--oriv-swatch-slate)" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Rose" title="Rose" style="--tone: #df95ac" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Sage" title="Sage" style="--tone: #9fba94" aria-pressed="false"></button>
-                  <button class="swatch-btn" type="button" aria-label="Lavender" title="Lavender" style="--tone: #baa8e4" aria-pressed="false"></button>
-                </div>
-                <div class="look-bar">
-                  <span class="appearance-dots">
-                    <span class="app-dot app-dot--sys" aria-hidden="true"></span>
-                    <span class="app-dot app-dot--light" aria-hidden="true"></span>
-                    <span class="app-dot app-dot--dark" aria-hidden="true"></span>
-                    <span class="app-dot app-dot--black" aria-hidden="true"></span>
-                    <span>System · Light · Dark · Black</span>
-                  </span>
-                </div>
-              </div>
+          <div class="share-demo" data-reveal>
+            <label class="link-kind">
+              Example link
+              <select id="example-link">
+                <option value="article">Article</option>
+                <option value="login">Sign-in</option>
+              </select>
+            </label>
+            <div class="address">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#lock-keyhole" />
+              </svg>
+              <code><span>fieldnotes.example/read?id=42</span><wbr /><mark>&amp;utm_source=mail</mark></code>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#share" />
+              </svg>
             </div>
-
-            <div class="col-7">
-              <div class="look-stage" id="look-stage" data-finish="glass">
-                <div class="mac-frame">
-                  <img
-                    id="look-shot"
-                    src="/assets/shots/mac-page-personal.webp"
-                    width="2880"
-                    height="1696"
-                    alt="Oriv for Mac Personal profile window preview"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="look-caption">
-                  <span class="look-pill" id="look-label" aria-live="polite">Personal · Glass · Mulberry</span>
-                  <span class="look-pill">Adapts to page header</span>
-                </div>
+            <div class="sheet">
+              <fieldset class="share-options">
+                <legend>Preview a copy action</legend>
+                <label>
+                  <input type="radio" name="copy" value="clean" checked />
+                  <svg class="ico" aria-hidden="true" width="16" height="16">
+                    <use href="/assets/icons.svg#link-2" />
+                  </svg>
+                  Copy Link
+                </label>
+                <label>
+                  <input type="radio" name="copy" value="original" />
+                  <svg class="ico" aria-hidden="true" width="16" height="16">
+                    <use href="/assets/icons.svg#clipboard-check" />
+                  </svg>
+                  Copy Original Link
+                </label>
+              </fieldset>
+              <div class="result">
+                <b>What you’d paste</b>
+                <output aria-atomic="true">
+                  <span>https://fieldnotes.example/read?<wbr />id=42</span>
+                  <strong>Campaign tag removed</strong>
+                </output>
               </div>
             </div>
           </div>
         </div>
       </section>
-
-      <section id="privacy" class="band" aria-labelledby="privacy-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row">
-                <span class="eyebrow">Privacy &amp; blocking</span>
-                <span class="badge badge-success">No telemetry</span>
-              </div>
-              <h2 id="privacy-title">Protected by default, <em>site by site.</em></h2>
-              <p class="lead">
-                Oriv blocks ads and trackers and handles cookie banners locally, without analytics or background filter downloads.
-              </p>
-            </div>
-            <div class="learn-links">
-              <a class="learn-link" href="/features/#privacy">Privacy &amp; blocking details <span class="arr" aria-hidden="true">→</span></a>
-            </div>
+      <section id="features" class="section">
+        <div class="wrap" id="browsing">
+          <div class="section-head" data-reveal>
+            <p class="path">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#panels-top-left" />
+              </svg>
+              <span>oriv.dev/<b>#features</b></span>
+            </p>
+            <h2>Finding tabs and opening links on Mac</h2>
           </div>
-
-          <div class="split-grid">
-            <div class="col-5">
-              <div class="stage-mat stage-mat--warm">
+          <div class="tool-grid" data-reveal>
+            <a class="card tool" id="address" href="/features/#shortcuts">
+              <h3>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#search" />
+                </svg>
+                Find an open tab
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#arrow-up-right" />
+                </svg>
+              </h3>
+              <div class="crop">
                 <img
-                  class="shot-popover"
-                  src="/assets/shots/mac-site-privacy.webp"
-                  width="720"
-                  height="1118"
-                  alt="Site Privacy popover showing Balanced blocking mode and per-site toggles"
                   loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </div>
-
-            <div class="col-7 privacy-bento">
-              <!-- Tile 1: Blocking Modes Vignette -->
-              <article class="v-card v-card--wide">
-                <div class="v-well">
-                  <div class="shield-row">
-                    <div class="shield-meter" aria-live="polite" aria-atomic="true">
-                      <span class="shield-ring" id="shield-ring" data-mode="balanced" aria-hidden="true">
-                        <svg class="ico" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 5 3.4 8.5 7 9.8 3.6-1.3 7-4.8 7-9.8V6l-7-3Z" /><path d="m9.5 12.2 1.8 1.8 3.6-3.8" /></svg>
-                      </span>
-                      <div>
-                        <div class="shield-count" id="shield-title">Balanced protection</div>
-                        <div class="shield-sub" id="shield-sub">Filters ads and trackers, including YouTube ads</div>
-                      </div>
-                    </div>
-                    <div class="segmented" role="group" aria-label="Preview blocking mode">
-                      <button type="button" data-mode="off" aria-pressed="false">Off</button>
-                      <button type="button" data-mode="balanced" aria-pressed="true">Balanced</button>
-                      <button type="button" data-mode="strict" aria-pressed="false">Strict</button>
-                    </div>
-                  </div>
-                  <div class="shield-chips" aria-hidden="true">
-                    <span class="micro-chip">Bundled EasyList &amp; EasyPrivacy</span>
-                    <span class="micro-chip">YouTube filter</span>
-                    <span class="micro-chip">Selected streaming sites exempt by default</span>
-                  </div>
-                </div>
-                <div class="v-card-foot">
-                  <h3>Profile defaults, per-site controls</h3>
-                  <p>Choose a blocking mode for each profile and pause protections on individual sites.</p>
-                </div>
-              </article>
-
-              <!-- Tile 2: Cookie Banners -->
-              <article class="v-card">
-                <div class="v-well" aria-hidden="true">
-                  <div class="cookie-page">
-                    <span class="mini-line mini-line--mid"></span>
-                    <span class="mini-line"></span>
-                    <span class="mini-line mini-line--short"></span>
-                    <div class="cookie-toast">
-                      <span>We value your privacy…</span>
-                      <span style="font-weight: 700; color: var(--oriv-accent)">Reject</span>
-                    </div>
-                    <span class="badge badge-success cookie-done">Banner rejected</span>
-                  </div>
-                </div>
-                <div class="v-card-foot">
-                  <h3>Cookie banners handled</h3>
-                  <p>By default, Oriv tries to reject known banners, then hides matching ones it can’t reject.</p>
-                </div>
-              </article>
-
-              <!-- Tile 3: Clean Links & HTTPS -->
-              <article class="v-card">
-                <div class="v-well" aria-hidden="true">
-                  <div class="url-pill">
-                    <svg class="ico" viewBox="0 0 24 24" style="color: var(--oriv-success-ink)"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
-                    <span class="url-clean">example.com/post</span>
-                    <span class="url-junk">?utm_id=9x</span>
-                  </div>
-                  <div class="shield-chips">
-                    <span class="micro-chip">HTTPS upgrade</span>
-                    <span class="micro-chip">GPC on OS 27+</span>
-                  </div>
-                </div>
-                <div class="v-card-foot">
-                  <h3>Clean links &amp; HTTPS</h3>
-                  <p>Oriv strips known tracking tags from eligible links and skips HTTPS upgrades for local addresses.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="private" class="band band-subtle" aria-labelledby="private-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row">
-                <span class="eyebrow">Private browsing</span>
-                <span class="badge badge-private">Amethyst Dusk</span>
-              </div>
-              <h2 id="private-title">Open privately, <em>keep sessions separate.</em></h2>
-              <p class="lead">
-                By default, private tabs start with fresh temporary storage and links from other apps open signed out.
-              </p>
-            </div>
-            <div class="learn-links">
-              <a class="learn-link" href="/features/#privacy">How private browsing works <span class="arr" aria-hidden="true">→</span></a>
-            </div>
-          </div>
-
-          <div class="split-grid">
-            <div class="col-7">
-              <div class="mac-frame mac-frame--private">
-                <img
-                  src="/assets/shots/mac-private.webp"
                   width="2880"
                   height="1696"
-                  alt="Oriv private window with Amethyst Dusk glass sidebar"
-                  loading="lazy"
-                  decoding="async"
+                  src="/assets/shots/mac-address.webp"
+                  alt="Address suggestions grouped by tabs, bookmarks and history"
                 />
               </div>
-            </div>
-
-            <div class="col-5 private-stack">
-              <article class="v-card">
-                <div class="v-well" aria-hidden="true">
-                  <div class="source-flow">
-                    <span class="micro-chip">Mail / Messages link</span>
-                    <span>→</span>
-                    <span class="badge badge-private">Signed out</span>
-                  </div>
-                  <div class="handoff-banner">
-                    <span>Opened privately</span>
-                    <span class="handoff-pill">Move to Work ↗</span>
-                  </div>
-                </div>
-                <div class="v-card-foot">
-                  <h3>Links from other apps</h3>
-                  <p>Move just the URL into a profile anytime — cookies stay behind.</p>
-                </div>
-              </article>
-
-              <article class="v-card">
-                <div class="v-well" aria-hidden="true">
-                  <div class="mem-bubbles">
-                    <div class="mem-bubble">
-                      <strong>Tab 1</strong>
-                      <span>Own store</span>
-                    </div>
-                    <div class="mem-bubble">
-                      <strong>Tab 2</strong>
-                      <span>Own store</span>
-                    </div>
-                    <div class="mem-bubble">
-                      <strong>Tab 3</strong>
-                      <span>Own store</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="v-card-foot">
-                  <h3>Isolated by default</h3>
-                  <p>Temporary cookies and caches clear when the last tab or pop-up using them closes.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="passwords" class="band" aria-labelledby="passwords-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row">
-                <span class="eyebrow">Oriv Passwords</span>
-                <span class="badge badge-beta">Beta</span>
-                <span class="badge badge-beta">Off by default</span>
-                <span class="badge badge-success">Zero Oriv servers</span>
-              </div>
-              <h2 id="passwords-title">Save a login once. <em>Fill it across apps.</em></h2>
-              <p class="lead">
-                An optional, end-to-end encrypted vault synced through your own iCloud, working right alongside Apple
-                Passwords.
+              <p>
+                Press
+                <kbd>⌘T</kbd>
+                to search tabs, bookmarks and history. You can also reopen up to 200 archived tabs on this Mac.
               </p>
-            </div>
-            <div class="learn-links">
-              <a class="learn-link" href="/passwords/">Read the Passwords &amp; security guide <span class="arr" aria-hidden="true">→</span></a>
-            </div>
+            </a>
+            <a class="card tool" id="private" href="/features/#privacy">
+              <h3>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#glasses" />
+                </svg>
+                Open links privately
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#arrow-up-right" />
+                </svg>
+              </h3>
+              <div class="crop">
+                <img
+                  loading="lazy"
+                  width="2880"
+                  height="1696"
+                  src="/assets/shots/mac-private.webp"
+                  alt="Oriv’s purple Private Browsing window"
+                />
+              </div>
+              <p>
+                Links from Mail and Messages open signed out by default. Move a link into a profile when you need to
+                sign in.
+              </p>
+            </a>
           </div>
-
-          <div class="trio-grid">
-            <!-- Tile 1: Touch ID AutoFill -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="mini-login">
-                  <div class="mini-field">
-                    <span>Username</span>
-                    <span style="font-size: 0.65rem; color: var(--oriv-ink-tertiary)">Saved</span>
-                  </div>
-                  <div class="mini-field mini-field--filled">
-                    <span>••••••••••••</span>
-                    <span style="font-size: 0.68rem; font-weight: 600">Filled ✓</span>
-                  </div>
-                </div>
-                <span class="touch-chip">
-                  <svg class="ico" viewBox="0 0 24 24">
-                    <path d="M7.5 11.5a4.5 4.5 0 0 1 9 0v2.5c0 2.2-.7 4.2-2 5.7M10.5 11.5a1.5 1.5 0 0 1 3 0v2.5c0 1.8-.5 3.4-1.5 4.7M4.8 10.5a7.5 7.5 0 0 1 14.4 0v2.5c0 1.4-.2 2.7-.6 3.9M7.5 15.5c0 1.2-.3 2.3-.9 3.3" />
-                  </svg>
-                  Touch ID · Face ID
-                </span>
-              </div>
-              <div class="v-card-foot">
-                <h3>Encrypted vault &amp; AutoFill</h3>
-                <p>Unlock with Touch ID or Face ID to fill logins in Oriv, Safari, and other apps.</p>
-              </div>
-            </article>
-
-            <!-- Tile 2: TOTP Verification Codes -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="otp-wrap">
-                  <div class="otp-digits tabular">
-                    <span class="otp-box">4</span>
-                    <span class="otp-box">8</span>
-                    <span class="otp-box">2</span>
-                    <span class="otp-gap"></span>
-                    <span class="otp-box">9</span>
-                    <span class="otp-box">1</span>
-                    <span class="otp-box">6</span>
-                  </div>
-                  <svg class="totp-ring" viewBox="0 0 36 36">
-                    <circle class="totp-track" cx="18" cy="18" r="14" />
-                    <circle class="totp-arc" cx="18" cy="18" r="14" />
-                  </svg>
-                </div>
-                <div class="shield-chips">
-                  <span class="micro-chip">QR page scan</span>
-                  <span class="micro-chip">Optional leak checks</span>
-                </div>
-              </div>
-              <div class="v-card-foot">
-                <h3>Verification codes &amp; warnings</h3>
-                <p>AutoFill split-digit TOTP codes, spot weak passwords, and recover items for 30 days.</p>
-              </div>
-            </article>
-
-            <!-- Tile 3: Passkeys & Direct Transfer -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="exchange-row">
-                  <span class="exchange-node">Apple Passwords</span>
-                  <span class="exchange-arrow">⇄</span>
-                  <span class="exchange-node">Oriv Vault</span>
-                </div>
-                <div class="shield-chips">
-                  <span class="micro-chip">File-free transfer</span>
-                  <span class="micro-chip">Passkeys · Safari &amp; apps</span>
-                </div>
-              </div>
-              <div class="v-card-foot">
-                <h3>Passkeys &amp; file-free import</h3>
-                <p>Passkeys work in Safari and other apps, but Oriv’s own tabs still need Apple’s permission.</p>
-              </div>
-            </article>
+          <div class="more-actions">
+            <a class="btn" href="/features/">
+              See all features
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
-
-      <section id="ai-agents" class="band spotlight-band" aria-labelledby="agents-title">
-        <div class="wrap">
-          <div class="card-spotlight">
-            <div class="spotlight-grid">
-              <div class="col-5">
-                <div class="eyebrow-row">
-                  <span class="badge spotlight-badge">AI agent sign-in</span>
-                  <span class="badge spotlight-badge">Mac only</span>
-                  <span class="badge spotlight-badge">Beta</span>
-                  <span class="badge spotlight-badge">Off by default</span>
-                </div>
-                <h2 id="agents-title">You approve the site. <em>Oriv fills the login.</em></h2>
-                <p class="lead">
-                  Approve the exact site in your front tab with Touch ID so a local MCP agent can sign in without seeing your password or code.
-                </p>
-                <a class="learn-link spotlight-link" href="/passwords/#agents">
-                  How AI agent sign-in stays safe <span class="arr" aria-hidden="true">→</span>
-                </a>
-                <div class="spotlight-chips">
-                  <span class="spotlight-chip"><span class="ok" aria-hidden="true">✓</span> Exact site only</span>
-                  <span class="spotlight-chip"><span class="ok" aria-hidden="true">✓</span> Never private windows</span>
-                  <span class="spotlight-chip"><span class="ok" aria-hidden="true">✓</span> Revoke anytime</span>
-                </div>
-              </div>
-
-              <div class="col-7">
-                <div class="agent-stage">
-                  <div class="agent-steps" role="tablist" aria-label="AI agent sign-in flow">
-                    <button class="agent-step-btn" type="button" role="tab" data-agent-step="1" id="agent-step-1" aria-controls="agent-panel-1" aria-selected="false" tabindex="-1">
-                      1 · Agent requests
-                    </button>
-                    <button class="agent-step-btn" type="button" role="tab" data-agent-step="2" id="agent-step-2" aria-controls="agent-panel-2" aria-selected="true">
-                      2 · Touch ID approves
-                    </button>
-                    <button class="agent-step-btn" type="button" role="tab" data-agent-step="3" id="agent-step-3" aria-controls="agent-panel-3" aria-selected="false" tabindex="-1">
-                      3 · Oriv fills
-                    </button>
-                  </div>
-
-                  <div class="agent-flow" aria-hidden="true">
-                    <div class="agent-node" id="agent-n1">
-                      <span class="agent-node-tag">Local MCP</span>
-                      <span class="agent-node-title">Local agent</span>
-                      <span class="agent-node-meta">request_sign_in_access</span>
-                    </div>
-
-                    <div class="agent-gate is-active" id="agent-n2">
-                      <span class="touch-icon">
-                        <svg class="ico" viewBox="0 0 24 24">
-                          <path d="M7.5 11.5a4.5 4.5 0 0 1 9 0v2.5c0 2.2-.7 4.2-2 5.7M10.5 11.5a1.5 1.5 0 0 1 3 0v2.5c0 1.8-.5 3.4-1.5 4.7M4.8 10.5a7.5 7.5 0 0 1 14.4 0v2.5c0 1.4-.2 2.7-.6 3.9M7.5 15.5c0 1.2-.3 2.3-.9 3.3" />
-                        </svg>
-                      </span>
-                      <span>Touch ID</span>
-                    </div>
-
-                    <div class="agent-node" id="agent-n3">
-                      <span class="agent-node-tag">Front Tab</span>
-                      <span class="agent-node-title">app.example.com</span>
-                      <span class="agent-node-meta">•••••••• · Filled by Oriv</span>
-                    </div>
-                  </div>
-
-                  <div class="agent-status" id="agent-status" aria-live="polite">
-                    <div role="tabpanel" id="agent-panel-1" aria-labelledby="agent-step-1" tabindex="0" hidden>
-                      A local MCP agent requests access to the site in your front tab.
-                    </div>
-                    <div role="tabpanel" id="agent-panel-2" aria-labelledby="agent-step-2" tabindex="0">
-                      Touch ID confirms the exact origin <strong>https://app.example.com</strong> in your front tab.
-                    </div>
-                    <div role="tabpanel" id="agent-panel-3" aria-labelledby="agent-step-3" tabindex="0" hidden>
-                      Oriv fills the password or code and confirms the fill to the agent.
-                    </div>
-                    <span>No passwords or codes sent to the agent</span>
-                  </div>
-                </div>
-              </div>
+      <section id="passwords" class="section muted">
+        <div class="wrap vault" data-reveal>
+          <div class="story">
+            <p class="path">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#key-round" />
+              </svg>
+              <span>oriv.dev/<b>#passwords</b></span>
+            </p>
+            <div class="line">
+              <h2>Oriv Passwords</h2>
+              <a class="forward" href="/passwords/">
+                Read the Passwords guide
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#arrow-right" />
+                </svg>
+              </a>
             </div>
+            <p class="lead">Keep using Apple Passwords or bring your logins over. AutoFill works either way.</p>
           </div>
+          <nav class="vault-links card" aria-label="Oriv Passwords topics">
+            <a href="/passwords/#vault">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#key-round" />
+              </svg>
+              <b>Oriv Passwords</b>
+              <span>Oriv encrypts your vault on your device.</span>
+              <strong>Beta · Off by default</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#import">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#arrow-right-left" />
+              </svg>
+              <b>Apple Passwords</b>
+              <span>Transfer logins without creating a file.</span>
+              <strong>Direct transfer</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#fingerprint-pattern" />
+              </svg>
+              <b>Unlock</b>
+              <span>Confirm it’s you before opening your vault.</span>
+              <strong>Touch ID or Face ID</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#clipboard-check" />
+              </svg>
+              <b>Clipboard</b>
+              <span>Copied passwords clear automatically.</span>
+              <strong>After 90 seconds</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#history" />
+              </svg>
+              <b>Password History</b>
+              <span>Look up a password you’ve replaced.</span>
+              <strong>Last 20 passwords</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#vault">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#cloud" />
+              </svg>
+              <b>iCloud sync</b>
+              <span>Encrypted items sync through your private database.</span>
+              <strong>Optional</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+          </nav>
         </div>
       </section>
-
-      <div id="sync">
-        <section id="iphone" class="band band-subtle" aria-labelledby="iphone-title">
-          <div class="wrap">
-            <div class="section-head">
-              <div class="section-head-copy">
-                <div class="eyebrow-row">
-                  <span class="eyebrow">iPhone &amp; Continuity</span>
-                  <span class="badge badge-neutral">TestFlight, then App Store</span>
-                </div>
-                <h2 id="iphone-title">Pick up on <em>iPhone.</em></h2>
-                <p class="lead">
-                  The same SwiftUI browser with bottom glass controls and opt-in iCloud Continuity — coming to
-                  TestFlight first, then the App Store.
-                </p>
-              </div>
-              <div class="learn-links">
-                <a class="learn-link" href="/features/#continuity">Continuity &amp; sync boundaries <span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </div>
-
-            <div class="split-grid">
-              <div class="col-6 boundary-grid">
-                <div class="boundary-card">
-                  <div class="boundary-head">
-                    <span>Syncs via your iCloud (opt-in)</span>
-                    <span class="badge badge-info">Continuity</span>
-                  </div>
-                  <div class="chip-cloud">
-                    <span class="micro-chip">Profiles &amp; icons</span>
-                    <span class="micro-chip">Regular tabs</span>
-                    <span class="micro-chip">Bookmarks</span>
-                    <span class="micro-chip">Recent history</span>
-                    <span class="micro-chip">Regular site rules</span>
-                    <span class="micro-chip">Handoff &amp; Open on Device</span>
-                  </div>
-                </div>
-
-                <div class="boundary-card">
-                  <div class="boundary-head">
-                    <span>Stays on each device</span>
-                    <span class="badge badge-private">Local only</span>
-                  </div>
-                  <div class="chip-cloud">
-                    <span class="micro-chip">Cookies &amp; sessions</span>
-                    <span class="micro-chip">Private tabs</span>
-                    <span class="micro-chip">Downloads &amp; forms</span>
-                    <span class="micro-chip">Mac window look</span>
-                    <span class="micro-chip">Developer settings</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-6">
-                <div class="stage-mat stage-mat--cool">
-                  <div class="handoff-stage">
-                    <div class="handoff-arc" aria-hidden="true">
-                      <span>Mac · Work</span>
-                      <span class="handoff-track"><span class="handoff-glint"></span></span>
-                      <span>iPhone</span>
-                    </div>
-                    <div class="iphone-pair">
-                      <div class="frame-iphone">
-                        <img
-                          src="/assets/shots/iphone-tabs.webp"
-                          width="804"
-                          height="1748"
-                          alt="Oriv for iPhone tab grid with Tabs and Private switcher"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </div>
-                      <div class="frame-iphone frame-iphone--offset">
-                        <img
-                          src="/assets/shots/iphone-page.webp"
-                          width="804"
-                          height="1748"
-                          alt="Article view with Oriv’s bottom glass address bar on iPhone"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+      <section class="section wrap phone" id="iphone">
+        <div class="handoff" data-reveal>
+          <img
+            width="2880"
+            height="1696"
+            loading="lazy"
+            src="/assets/shots/mac-profile-study-1080.webp"
+            alt="The Study profile on Mac with Materials and meaning open"
+          />
+          <img
+            width="804"
+            height="1748"
+            loading="lazy"
+            src="/assets/shots/iphone-page.webp"
+            srcset="/assets/shots/iphone-page-480.webp 480w, /assets/shots/iphone-page.webp 804w"
+            sizes="(max-width:560px) 26vw, 144px"
+            alt="The same article on iPhone with the address bar at the bottom"
+          />
+        </div>
+        <div id="sync">
+          <p class="path">
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#smartphone" />
+            </svg>
+            <span>oriv.dev/<b>#iphone</b></span>
+          </p>
+          <h2>From Mac to iPhone, in the same profile.</h2>
+          <p class="lead">Oriv for iOS 26 and later is coming to TestFlight first, then the App Store.</p>
+          <p>
+            Use Handoff to continue reading a regular page on iPhone. It opens in a new tab without replacing
+            the page you were on.
+          </p>
+          <dl class="continuity">
+            <dt>With iCloud sync on</dt>
+            <dd>Regular tabs, bookmarks, recent history and profile settings sync through your private database.</dd>
+            <dt>On this device only</dt>
+            <dd>Cookies, active sessions, private tabs, downloads and forms stay here.</dd>
+          </dl>
+          <a class="forward" href="/features/#continuity">
+            How Continuity works
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#arrow-right" />
+            </svg>
+          </a>
+        </div>
+      </section>
+      <div class="section wrap help">
+        <section id="faq">
+          <h2>Common questions</h2>
+          <details>
+            <summary>
+              Is Oriv free?
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#chevron-down" />
+              </svg>
+            </summary>
+            <p>Yes. Oriv is open source under the MIT licence. You don’t need a subscription or an Oriv account.</p>
+          </details>
+          <details>
+            <summary>
+              How do I switch profiles on Mac?
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#chevron-down" />
+              </svg>
+            </summary>
+            <p>
+              Click a profile in the sidebar or swipe across it with two fingers. Your tabs and unfinished forms are
+              still there when you switch back.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can I put two pages side by side?
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#chevron-down" />
+              </svg>
+            </summary>
+            <p>
+              Yes. Drag a sidebar tab onto either half of the current page to open Split View. Drag the divider to give
+              one page more room.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can I use passkeys in Oriv tabs?
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#chevron-down" />
+              </svg>
+            </summary>
+            <p>
+              Oriv Passwords can fill passkeys in other apps. Oriv’s own tabs still need a browser
+              permission from Apple.
+            </p>
+          </details>
+          <details>
+            <summary>
+              How do I install and update Oriv?
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#chevron-down" />
+              </svg>
+            </summary>
+            <p>
+              Open the Mac disk image and drag Oriv to Applications. With automatic updates on, Oriv checks about once
+              a day and installs updates when you quit. Change this in Settings → About.
+            </p>
+          </details>
+          <a class="forward" href="/support/">
+            Get support
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#arrow-right" />
+            </svg>
+          </a>
+        </section>
+        <!-- Hand-edited release highlights. These versions refer to historical releases. -->
+        <section id="releases">
+          <h2>What’s new</h2>
+          <ul>
+            <li>
+              <b>v0.30.33</b>
+              <span>Review a transfer from Apple Passwords directly on Mac, without creating a file.</span>
+            </li>
+            <li>
+              <b>v0.30.30–32</b>
+              <span>Use passkeys in other apps or opt in to agent sign-in on Mac.</span>
+            </li>
+            <li>
+              <b>v0.30.29</b>
+              <span>Save verification codes and recover deleted items for up to 30 days.</span>
+            </li>
+            <li>
+              <b>v0.30.16–22</b>
+              <span>Find tabs with the command bar and compare pages in Split View.</span>
+            </li>
+          </ul>
+          <a class="forward" href="https://github.com/orivdev/browser/releases">
+            All releases on GitHub
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#arrow-right" />
+            </svg>
+          </a>
         </section>
       </div>
-
-      <section id="craft" class="band" aria-labelledby="craft-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row"><span class="eyebrow">Under the hood</span></div>
-              <h2 id="craft-title">Native speed, <em>honest tools.</em></h2>
-              <p class="lead">
-                Apple’s system WebKit engine, opt-in inspection tools, and a local companion monitor for website
-                processes.
-              </p>
-            </div>
-          </div>
-
-          <div class="trio-grid">
-            <!-- Tile 1: Developer Tools -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="craft-code">
-                  <div><span class="tag">&lt;main</span> id="article"<span class="tag">&gt;</span></div>
-                  <div style="padding-left: 0.9rem"><span class="tag">&lt;h1&gt;</span>Quiet by design.<span class="tag">&lt;/h1&gt;</span></div>
-                  <div><span class="tag">&lt;/main&gt;</span></div>
-                </div>
-                <div class="shield-chips">
-                  <kbd>⌥⌘I</kbd>
-                  <span class="badge badge-beta">Off by default</span>
-                  <span class="badge badge-private">Private excluded</span>
-                </div>
-              </div>
-              <div class="v-card-foot">
-                <h3>Developer tools</h3>
-                <p>Inspect regular tabs on Mac with Web Inspector or connect to iPhone through Safari’s Develop menu.</p>
-              </div>
-              <a class="learn-link" href="/features/#developer">Developer tools <span class="arr" aria-hidden="true">→</span></a>
-            </article>
-
-            <!-- Tile 2: WebKit & Media -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="craft-media">
-                  <span class="media-controls">System WKWebView</span>
-                  <span class="media-controls">AirPlay · Fullscreen</span>
-                </div>
-                <div class="shield-chips">
-                  <span class="micro-chip">Apple security updates</span>
-                </div>
-              </div>
-              <div class="v-card-foot">
-                <h3>WebKit &amp; media</h3>
-                <p>WebKit enables AirPlay and fullscreen, plus Picture in Picture on iPhone only where the site supports it.</p>
-              </div>
-              <a class="learn-link" href="/features/#media">Media compatibility <span class="arr" aria-hidden="true">→</span></a>
-            </article>
-
-            <!-- Tile 3: Oriv Pulse -->
-            <article class="v-card">
-              <div class="v-well" aria-hidden="true">
-                <div class="pulse-rows tabular">
-                  <div class="pulse-row">
-                    <span class="pulse-host">github.com</span>
-                    <span class="pulse-val">42 MB</span>
-                    <span class="pulse-bar"><i style="width: 72%"></i></span>
-                  </div>
-                  <div class="pulse-row">
-                    <span class="pulse-host">docs.example.com</span>
-                    <span class="pulse-val">28 MB</span>
-                    <span class="pulse-bar"><i style="width: 48%"></i></span>
-                  </div>
-                  <div class="pulse-row">
-                    <span class="pulse-host">webkit.org</span>
-                    <span class="pulse-val">19 MB</span>
-                    <span class="pulse-bar"><i style="width: 31%"></i></span>
-                  </div>
-                </div>
-                <span class="pulse-note">Private tabs excluded · Mac only</span>
-              </div>
-              <div class="v-card-foot">
-                <h3>Oriv Pulse</h3>
-                <p>Open-source Mac companion that labels Web Content processes by regular tab hostname.</p>
-              </div>
-              <a class="learn-link" href="/features/#pulse">Explore Oriv Pulse <span class="arr" aria-hidden="true">→</span></a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="releases" class="band band-subtle band-tight" aria-labelledby="releases-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row"><span class="eyebrow">What’s new</span></div>
-              <h2 id="releases-title">Built in <em>public beta.</em></h2>
-            </div>
-            <div class="learn-links">
-              <a class="learn-link" href="https://github.com/orivdev/browser/releases">All releases on GitHub <span class="arr" aria-hidden="true">→</span></a>
-            </div>
-          </div>
-
-          <div class="release-ribbon">
-            <article class="release-tile">
-              <span class="release-ver tabular">v0.30.33</span>
-              <h3>Apple Passwords transfer</h3>
-              <p>Direct file-free review in Oriv’s Mac Passwords window.</p>
-            </article>
-            <article class="release-tile">
-              <span class="release-ver tabular">v0.30.30–32</span>
-              <h3>Passkeys &amp; AI agents</h3>
-              <p>Safari passkeys and Mac-only agent sign-in (beta, off by default).</p>
-            </article>
-            <article class="release-tile">
-              <span class="release-ver tabular">v0.30.29</span>
-              <h3>TOTP &amp; security checks</h3>
-              <p>Verification codes, optional leak checks, and 30-day recovery.</p>
-            </article>
-            <article class="release-tile">
-              <span class="release-ver tabular">v0.30.16–22</span>
-              <h3>Command bar &amp; Split View</h3>
-              <p>Floating ⌘T bar, drag-to-split panes, and Control-Tab recents.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="download" class="band" aria-labelledby="download-title">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="section-head-copy">
-              <div class="eyebrow-row"><span class="eyebrow">Get Oriv</span></div>
-              <h2 id="download-title">Ready on Mac. <em>iPhone up next.</em></h2>
-              <p class="lead">Free and MIT open source for macOS 26+, with the iPhone app heading to TestFlight first.</p>
-            </div>
-          </div>
-
-          <div class="split-grid" style="align-items: stretch">
-            <article class="col-7 dl-card">
-              <div style="display: grid; gap: 0.9rem">
-                <div class="dl-top">
-                  <img loading="lazy" src="/assets/Oriv-Icon-Default.png" width="48" height="48" alt="" />
-                  <div>
-                    <div class="eyebrow-row" style="margin-bottom: 0.25rem">
-                      <span class="badge badge-beta">Public beta · <span class="oriv-version">v0.30.33</span></span>
-                    </div>
-                    <h3>Oriv for Mac</h3>
-                  </div>
-                </div>
-                <p>
-                  Signed, notarized universal DMG for Apple silicon and Intel (macOS 26+), with optional background
-                  Sparkle updates.
-                </p>
-              </div>
-              <div class="dl-actions">
-                <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
-                  </svg>
-                  Download for Mac
-                </button>
-                <a class="learn-link" href="https://github.com/orivdev/browser/releases">Release notes &amp; checksums <span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </article>
-
-            <article class="col-5 dl-card dl-card--secondary">
-              <div style="display: grid; gap: 0.9rem">
-                <div class="dl-top">
-                  <span class="dl-phone-icon" aria-hidden="true">
-                    <svg class="ico" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" /><path d="M11 18h2" /></svg>
-                  </span>
-                  <div>
-                    <div class="eyebrow-row" style="margin-bottom: 0.25rem">
-                      <span class="badge badge-neutral">TestFlight, then App Store</span>
-                    </div>
-                    <h3>Oriv for iPhone</h3>
-                  </div>
-                </div>
-                <p>Coming to TestFlight for iOS 26+ before the App Store launch.</p>
-              </div>
-              <div class="dl-actions">
-                <a class="learn-link" href="https://github.com/orivdev/browser/releases">Follow releases on GitHub <span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="faq" class="band band-subtle" aria-labelledby="faq-title">
-        <div class="wrap">
-          <div class="section-head section-head--center">
-            <div class="section-head-copy">
-              <div class="eyebrow-row"><span class="eyebrow">Questions</span></div>
-              <h2 id="faq-title">Straight answers, <em>no fine print.</em></h2>
-            </div>
-          </div>
-
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary>Is Oriv really free and open source?</summary>
-              <p>
-                Yes — released under the MIT license with no subscriptions, accounts, ads, or sponsored tiles.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>Does Oriv collect any analytics or telemetry?</summary>
-              <p>
-                No. Neither Oriv nor oriv.dev runs analytics, crash reporters, tracking pixels, or remote suggestion
-                servers.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>When is the iPhone app coming out?</summary>
-              <p>
-                Oriv for iPhone (iOS 26+) isn’t on the App Store yet — it launches through a TestFlight beta first,
-                then the App Store.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>How does Oriv Passwords work alongside Apple Passwords?</summary>
-              <p>
-                It’s in beta and off by default. Even when enabled, Apple Passwords AutoFill keeps working, and you can
-                transfer logins directly without creating a file.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>Can I use passkeys in Oriv right now?</summary>
-              <p>
-                Oriv Passwords AutoFill supports passkeys in Safari and other apps. Oriv’s own tabs still need a browser permission from Apple.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>How safe is AI agent sign-in on Mac?</summary>
-              <p>
-                It’s Mac-only, beta, and off by default. You approve the exact front-tab site with Touch ID, and Oriv
-                fills the form itself so the agent never sees your password or code.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>How do updates work on Mac?</summary>
-              <p>
-                With automatic updates enabled, Sparkle checks about once a day, downloads signed updates in the background, and installs them when you quit.
-              </p>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section id="open-source" class="band finale" aria-labelledby="os-title">
-        <div class="wrap">
-          <img class="finale-icon" loading="lazy" src="/assets/Oriv-Icon-Default.png" width="64" height="64" alt="" />
-          <h2 id="os-title">Made in the <em>open.</em></h2>
-          <p class="lead">Built with SwiftUI and Apple WebKit, Oriv is free, MIT-licensed, and has zero telemetry.</p>
-          <div class="finale-pills">
-            <span class="micro-chip">MIT License</span>
-            <span class="micro-chip">SwiftUI &amp; WebKit</span>
-            <span class="micro-chip">Zero telemetry</span>
-          </div>
-          <div class="finale-actions">
-            <button class="btn btn-primary btn-lg" type="button" data-download aria-haspopup="dialog">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" />
-              </svg>
-              Download for Mac
-            </button>
-            <a class="btn btn-secondary btn-lg" href="https://github.com/orivdev/browser">View source on GitHub</a>
-          </div>
+      <section class="closing" id="download">
+        <img src="/assets/Oriv-Mark.svg" width="36" height="36" alt="" />
+        <h2>Try Oriv on your Mac</h2>
+        <p>
+          Public beta
+          <span class="oriv-version">v0.30.33</span>
+          · macOS 26 or later · Apple silicon and Intel
+        </p>
+        <div class="actions" id="open-source">
+          <button class="btn primary" type="button" data-download aria-haspopup="dialog">
+            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#download" /></svg>
+            Download for Mac
+          </button>
+          <a class="btn" href="https://github.com/orivdev/browser">
+            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#code-xml" /></svg>
+            View source
+          </a>
         </div>
       </section>
     </main>
+    <dialog id="command" aria-label="Jump to a section">
+      <div class="command-bar">
+        <svg class="ico" aria-hidden="true" width="18" height="18"><use href="/assets/icons.svg#search" /></svg>
+        <input
+          type="search"
+          aria-label="Find a section"
+          placeholder="Find a section"
+          autocomplete="off"
+          autofocus
+        />
+        <form method="dialog">
+          <button aria-label="Close">
+            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#x" /></svg>
+          </button>
+        </form>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#profiles">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#headphones" />
+          </svg>
+          Browser profiles
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#privacy">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#shield-check" />
+          </svg>
+          Privacy
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#clean-links">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#link-2" /></svg>
+          Clean links
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#features">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#panels-top-left" />
+          </svg>
+          Browser features
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#passwords">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#key-round" />
+          </svg>
+          Oriv Passwords
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#iphone">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#smartphone" />
+          </svg>
+          Oriv on iPhone
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#faq">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#info" /></svg>
+          Common questions
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#releases">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#history" /></svg>
+          What’s new
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#download">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#download" />
+          </svg>
+          Download for Mac
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+      </nav>
+      <p role="status"></p>
+    </dialog>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="line">
+        <h2 id="viewer-title">Oriv on Mac</h2>
+        <form method="dialog">
+          <button class="btn square" aria-label="Close preview" autofocus>
+            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#x" /></svg>
+          </button>
+        </form>
+      </div>
+      <div class="pan" tabindex="0" role="region" aria-label="Mac window">
+        <img width="2880" height="1696" alt="" />
+      </div>
+    </dialog>
     <footer>
-      <div class="wrap">
-        <div class="footer-grid">
-          <div>
-            <a class="brand" href="/"
-              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
-            >
-            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
-          </div>
-          <div>
-            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
-            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
-          </div>
-          <div>
-            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
-            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
-            ><a href="/#download">System requirements</a>
-          </div>
-          <div>
-            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
-            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
-            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
-          </div>
+      <div class="foot-grid">
+        <div class="maker">
+          <a class="brand" href="/">
+            <img src="/assets/Oriv-Mark.svg" width="36" height="36" alt="" />
+            Oriv
+          </a>
+          <p>Oriv’s mark draws on the kolam, a continuous line woven around a grid of dots.</p>
         </div>
-        <div class="credits">
-          MIT License · Built with SwiftUI &amp; Apple WebKit · No cookies, analytics, or telemetry.
+        <div>
+          <h2>Products</h2>
+          <a href="/#download">Oriv for Mac</a>
+          <a href="/#iphone">Oriv for iPhone</a>
+          <a href="/passwords/">Oriv Passwords</a>
+          <a href="/features/#pulse">Oriv Pulse</a>
+        </div>
+        <div>
+          <h2>Resources</h2>
+          <a href="/features/">Feature guide</a>
+          <a href="/support/">Support</a>
+          <a href="/privacy/">Privacy policy</a>
+          <a href="/#faq">Common questions</a>
+        </div>
+        <div>
+          <h2>Open source</h2>
+          <a href="https://github.com/orivdev/browser">Source code</a>
+          <a href="https://github.com/orivdev/browser/releases">Releases</a>
+          <a href="https://github.com/orivdev/browser/issues">Report an issue</a>
+          <a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT licence</a>
         </div>
       </div>
+      <p class="foot-base">
+        <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#shield-check" /></svg>
+        This site uses no cookies, analytics or third-party scripts.
+      </p>
     </footer>
     <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
       <form method="dialog">
-        <button class="icon-btn" aria-label="Close" autofocus>
+        <button class="btn square" aria-label="Close" autofocus>
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
         </button>
       </form>
@@ -1630,7 +835,7 @@
       </p>
       <!-- The release script updates this URL in place. -->
       <a
-        class="btn btn-primary dl-ready"
+        class="btn primary dl-ready"
         href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"
         ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg

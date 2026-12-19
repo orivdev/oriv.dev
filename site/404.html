@@ -20,7 +20,7 @@
     <meta name="twitter:title" content="Page not found — Oriv" />
     <meta name="twitter:description" content="This address could not be found on oriv.dev." />
     <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
-    <meta name="theme-color" content="#FCF8F2" />
+    <meta name="theme-color" content="#fcfcfd" />
     <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <script>
@@ -32,70 +32,57 @@
       } catch {}
       const dark = document.documentElement.dataset.theme === "dark" ||
         (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-      if (dark) document.querySelector('meta[name="theme-color"]').content = "#140F17";
+      if (dark) document.querySelector('meta[name="theme-color"]').content = "#0c0c0e";
     </script>
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/tokens.css" />
     <link rel="stylesheet" href="/assets/landing.css" />
-    <script src="/assets/landing.js" defer></script>
+    <script type="module" src="/assets/landing.js"></script>
+    <noscript>
+      <style>
+        #theme-toggle, #menu-toggle, [data-download] { display: none; }
+        #dl-modal { display: block; position: static; margin: 1rem auto; }
+        #dl-modal form { display: none; }
+      </style>
+    </noscript>
   </head>
   <body id="opening">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <div class="wrap-xl header-inner">
-        <a class="brand" href="/">
-          <img src="/assets/Oriv-Icon-Default.png" width="32" height="32" alt="" />
-          <span>Oriv</span>
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="/#browsing">Features</a>
-          <a href="/#privacy">Privacy</a>
-          <a href="/#passwords">Passwords</a>
-          <a href="/#iphone">iPhone</a>
-          <a href="/#faq">FAQ</a>
-        </nav>
-        <div class="header-actions">
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-            </svg>
-          </button>
-          <a class="btn btn-secondary btn-sm github" href="https://github.com/orivdev/browser">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                stroke="none"
-                d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.8-.25.8-.56v-2.16c-3.24.7-3.92-1.38-3.92-1.38-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.41.97.11-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.76 0-1.28.45-2.31 1.2-3.13-.12-.3-.52-1.48.11-3.08 0 0 .98-.32 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.51 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.82 1.2 1.85 1.2 3.13 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
-              />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <button class="btn btn-primary btn-sm" type="button" data-download aria-haspopup="dialog">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" /></svg
-            >Download
-          </button>
-          <button
-            class="icon-btn"
-            id="menu-toggle"
-            aria-controls="mobile-nav"
-            aria-expanded="false"
-            aria-label="Menu"
-          >
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-          </button>
-        </div>
-      </div>
-      <nav id="mobile-nav" aria-label="Mobile" hidden>
-        <a href="/#browsing">Features</a>
-        <a href="/#privacy">Privacy</a>
-        <a href="/#passwords">Passwords</a>
-        <a href="/#iphone">iPhone</a>
-        <a href="/#faq">FAQ</a>
-
-        <a href="/features/">All features</a><a href="/passwords/">Passwords guide</a
-        ><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pulse/">Oriv Pulse</a
-        ><a href="https://github.com/orivdev/browser">GitHub</a>
+      <a class="brand" href="/">
+        <img src="/assets/Oriv-Mark.svg" width="36" height="36" alt="" />
+        Oriv
+      </a>
+      <nav id="navigation" aria-label="Primary">
+        <a href="/">Browser</a>
+        <a href="/features/">Features</a>
+        <a href="/passwords/">Passwords</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/support/">Support</a>
       </nav>
+      <div class="tools">
+        <button id="theme-toggle" class="btn square" type="button" aria-label="Change theme">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#monitor" /></svg>
+        </button>
+        <a class="source" href="https://github.com/orivdev/browser">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#code-xml" /></svg>
+          GitHub
+        </a>
+        <button class="btn primary" type="button" data-download aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#download" /></svg>
+          Download
+        </button>
+        <button
+          id="menu-toggle"
+          class="btn square"
+          type="button"
+          aria-label="Menu"
+          aria-controls="navigation"
+          aria-expanded="false"
+        >
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#menu" /></svg>
+        </button>
+      </div>
     </header>
     <main id="main-content" class="wrap band prose" tabindex="-1">
       <p class="eyebrow">404</p>
@@ -103,33 +90,41 @@
       <p class="lead">The address may be mistyped, or the page has moved. <a href="/">Go to oriv.dev</a>.</p>
     </main>
     <footer>
-      <div class="wrap">
-        <div class="footer-grid">
-          <div>
-            <a class="brand" href="/"
-              ><img src="/assets/Oriv-Icon-Default.png" width="28" height="28" alt="" />Oriv</a
-            >
-            <p>Free, open-source native browser for Mac and iPhone. MIT License.</p>
-          </div>
-          <div>
-            <strong>Product</strong><a href="/features/">Features</a><a href="/passwords/">Oriv Passwords</a
-            ><a href="/#privacy">Privacy</a><a href="/#iphone">iPhone</a><a href="/pulse/">Oriv Pulse</a>
-          </div>
-          <div>
-            <strong>Resources</strong><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a
-            ><a href="https://github.com/orivdev/browser/releases">GitHub Releases</a
-            ><a href="/#download">System requirements</a>
-          </div>
-          <div>
-            <strong>Open source</strong><a href="https://github.com/orivdev/browser">Source code</a
-            ><a href="https://github.com/orivdev/browser/issues">Report an issue</a
-            ><a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT License</a>
-          </div>
+      <div class="foot-grid">
+        <div class="maker">
+          <a class="brand" href="/">
+            <img src="/assets/Oriv-Mark.svg" width="36" height="36" alt="" />
+            Oriv
+          </a>
+          <p>Oriv’s mark draws on the kolam, a continuous line woven around a grid of dots.</p>
         </div>
-        <div class="credits">
-          MIT License · Built with SwiftUI &amp; Apple WebKit · No cookies, analytics, or telemetry.
+        <div>
+          <h2>Products</h2>
+          <a href="/#download">Oriv for Mac</a>
+          <a href="/#iphone">Oriv for iPhone</a>
+          <a href="/passwords/">Oriv Passwords</a>
+          <a href="/features/#pulse">Oriv Pulse</a>
+        </div>
+        <div>
+          <h2>Resources</h2>
+          <a href="/features/">Feature guide</a>
+          <a href="/support/">Support</a>
+          <a href="/privacy/">Privacy policy</a>
+          <a href="/#faq">Common questions</a>
+        </div>
+        <div>
+          <h2>Open source</h2>
+          <a href="https://github.com/orivdev/browser">Source code</a>
+          <a href="https://github.com/orivdev/browser/releases">Releases</a>
+          <a href="https://github.com/orivdev/browser/issues">Report an issue</a>
+          <a href="https://github.com/orivdev/browser/blob/main/LICENSE">MIT licence</a>
         </div>
       </div>
+      <p class="foot-base">
+        <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#shield-check" /></svg>
+        This site uses no cookies, analytics or third-party scripts.
+      </p>
     </footer>
+
   </body>
 </html>

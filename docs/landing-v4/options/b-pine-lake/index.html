@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <title>Oriv — A private browser for Mac and iPhone</title>
+    <link rel="icon" href="favicon-32.png" />
+    <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="page.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="#top">Oriv</a>
+      <nav aria-label="Primary">
+        <a href="#browsing">Features</a><a href="#passwords">Passwords</a><a href="#faq">FAQ</a>
+      </nav>
+      <a class="github" href="https://github.com/orivdev/browser">GitHub&nbsp;↗</a
+      ><button type="button" id="theme" aria-label="Switch to dark mode" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 14.2a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z" />
+          <path
+            d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"
+          />
+        </svg>
+      </button>
+    </header>
+    <main id="main">
+      <div class="hero">
+        <section class="intro">
+          <h1>A private browser <span>for your Mac.</span></h1>
+          <p>
+            Oriv blocks ads and trackers and keeps address bar suggestions on your device. It’s free, open
+            source and sends no telemetry.
+          </p>
+          <div id="download">
+            <a
+              class="get"
+              href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 1 1 1h14q1 0 1-1v-3" /></svg
+              >Download for Mac</a
+            >
+            <a href="#iphone">On iPhone?</a>
+          </div>
+          <p class="requirements">macOS 26+ <span>·</span> Public beta v0.30.33</p>
+        </section>
+        <figure id="profiles">
+          <div
+            class="window"
+            id="personal"
+            role="img"
+            aria-label="Personal profile showing a canoe on Pine Lake, with a trail map and field guide in other tabs"
+          >
+            <div class="rail">
+              <div class="tools">
+                <i></i><i></i><i></i
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3Zm6 0v14" /></svg>
+              </div>
+              <b
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0" /></svg
+                >Personal</b
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m2 18 7-12 4 7 3-4 6 9Zm6-8 2 2 1-1" /></svg
+                >Pine Lake</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2ZM9 3v15m6-12v15" /></svg
+                >Trail map</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 19C-1 6 14 7 20 3c2 12-4 20-16 16Zm-2 3 12-11" /></svg
+                >Field guide</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7v14" /></svg>New Tab</span
+              >
+              <div class="bottom">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6Zm0 0v14" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9ZM12 6v6l4 2" />
+                </svg>
+              </div>
+            </div>
+            <div class="canvas">
+              <div class="bar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg
+                ><span
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 10h14v10H5Zm3 0V7a4 4 0 0 1 8 0v3" /></svg
+                  >lakes.example<svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 7a7 7 0 1 0 1 8m-1-13v6h-6" /></svg></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 10H4v11h16V10h-4M12 3v12M8 7l4-4 4 4" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h1m5 0h1m5 0h1" /></svg>
+              </div>
+              <img src="lake.svg" width="800" height="600" alt="" />
+            </div>
+          </div>
+          <div
+            class="window"
+            id="work"
+            hidden
+            role="img"
+            aria-label="Work profile showing a print schedule, proofs and inbox"
+          >
+            <div class="rail">
+              <div class="tools">
+                <i></i><i></i><i></i
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3Zm6 0v14" /></svg>
+              </div>
+              <b
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 7h18v13H3Zm6 0V4h6v3M3 12h18m-9-1v3" /></svg
+                >Work</b
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v15H3Zm0 5h18M8 3v4m8-4v4" /></svg
+                >Schedule</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6Zm0 0v14" /></svg
+                >Proofs</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2Zm0 0 10 8L22 5" /></svg
+                >Inbox</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7v14" /></svg>New Tab</span
+              >
+              <div class="bottom">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6Zm0 0v14" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9ZM12 6v6l4 2" />
+                </svg>
+              </div>
+            </div>
+            <div class="canvas">
+              <div class="bar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg
+                ><span
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 10h14v10H5Zm3 0V7a4 4 0 0 1 8 0v3" /></svg
+                  >press.example<svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 7a7 7 0 1 0 1 8m-1-13v6h-6" /></svg></span
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 10H4v11h16V10h-4M12 3v12M8 7l4-4 4 4" /></svg
+                ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h1m5 0h1m5 0h1" /></svg>
+              </div>
+              <div class="schedule">
+                <b>Print schedule</b>
+                <p>Monday <strong>First proofs</strong></p>
+                <p>Tuesday <strong>Colour check</strong></p>
+                <p>Friday <strong>Send to print</strong></p>
+              </div>
+            </div>
+          </div>
+          <figcaption>
+            <div class="switch" role="group" aria-label="Preview a profile" hidden>
+              <span>Try a profile</span>
+              <button type="button" aria-pressed="true" aria-controls="personal">Personal</button>
+              <button type="button" aria-pressed="false" aria-controls="work">Work</button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+      <section id="releases">
+        <h2>What’s new</h2>
+        <p><b>v0.30.33</b> Importing from Apple Passwords on Mac now opens the vault for review.</p>
+        <a href="https://github.com/orivdev/browser/releases">Release notes&nbsp;↗</a>
+      </section>
+      <div class="guide">
+        <section id="browsing">
+          <h2>Keep the lake in Personal.</h2>
+          <p>
+            Time for work? Swipe with two fingers on Mac to switch profiles. Your lake guide stays open in
+            Personal, away from the print schedule in Work.
+          </p>
+          <p>
+            Each profile has its own tabs, bookmarks, history and cookies. You can change the window colour to
+            tell them apart.
+          </p>
+          <a href="../../../../site/features/#profiles">Explore profiles&nbsp;→</a>
+        </section>
+        <section id="privacy">
+          <h2>Share a link to the lake.</h2>
+          <p>
+            When you copy or share a link, Oriv strips known tracking tags on your device. Signed links and
+            checkout URLs stay intact.
+          </p>
+          <div class="address">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 15l6-6M7 11l-2 2a4.25 4.25 0 0 0 6 6l2-2m-2-10 2-2a4.25 4.25 0 0 1 6 6l-2 2" /></svg
+            ><code>lakes.example/pine<wbr /><s>?utm_source=newsletter</s></code>
+          </div>
+          <a href="../../../../site/features/#privacy">More about link cleaning&nbsp;→</a>
+        </section>
+      </div>
+      <section id="passwords">
+        <div>
+          <h2>Oriv Passwords</h2>
+          <p>
+            Already using Apple Passwords? You can stick with it. Oriv’s encrypted vault is optional, in beta
+            and off by default.
+          </p>
+          <a href="../../../../site/passwords/">Inside Oriv Passwords&nbsp;→</a>
+        </div>
+        <div>
+          <h3>What if I switch?</h3>
+          <p>
+            You can import logins from Apple Passwords without leaving an export file on your Mac. Turn on Oriv
+            Passwords to save logins and fill verification codes.
+          </p>
+        </div>
+      </section>
+      <section id="faq">
+        <div>
+          <h2>Questions</h2>
+          <a href="../../../../site/support/">Get support&nbsp;→</a>
+        </div>
+        <div class="answers">
+          <details id="iphone" open>
+            <summary>Can I get Oriv on my iPhone?</summary>
+            <p>
+              The plan for iOS 26 and later is TestFlight first, then the App Store. It isn’t available on the
+              App Store yet.
+              <a href="https://github.com/orivdev/browser/releases">Follow releases on GitHub</a>.
+            </p>
+          </details>
+          <details>
+            <summary>What does Oriv send back?</summary>
+            <p>
+              Oriv collects no analytics or telemetry. The blocking lists ship with the app, and address bar
+              suggestions come from your device.
+              <a href="../../../../site/privacy/">Read the privacy policy</a>.
+            </p>
+          </details>
+          <details>
+            <summary>How do I find a tab I left open?</summary>
+            <p>
+              Press <kbd>⌘T</kbd> on your Mac and type part of the title. The command bar searches your tabs,
+              bookmarks and history. <a href="../../../../site/features/#shortcuts">All Mac shortcuts</a>.
+            </p>
+          </details>
+          <details>
+            <summary>How do I install and update Oriv?</summary>
+            <p>
+              On an Apple silicon or Intel Mac running macOS 26 or later, open the signed, notarized disk image
+              and drag Oriv to Applications. Sparkle checks for updates about once a day and installs them when
+              you quit. Change this in Settings → About.
+            </p>
+          </details>
+          <details>
+            <summary>Is Oriv free?</summary>
+            <p>
+              Yes. You don’t need a subscription or an Oriv account. The browser is
+              <a href="https://github.com/orivdev/browser">open source on GitHub</a> under the MIT licence.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <a class="brand" href="#top">Oriv</a>
+        <nav aria-label="Footer">
+          <a href="../../../../site/features/">Features</a>
+          <a href="../../../../site/passwords/">Passwords</a>
+          <a href="../../../../site/privacy/">Privacy policy</a>
+          <a href="../../../../site/support/">Support</a>
+          <a href="https://github.com/orivdev/browser">GitHub&nbsp;↗</a>
+        </nav>
+      </div>
+      <div>Built with SwiftUI and Apple WebKit.<a href="#top">Back to top&nbsp;↑</a></div>
+    </footer>
+  </body>
+</html>

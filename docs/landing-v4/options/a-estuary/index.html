@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <title>Oriv — A private browser for Mac and iPhone</title>
+    <link rel="icon" href="favicon-32.png" />
+    <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="page.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="#top">Oriv</a>
+      <nav aria-label="Primary">
+        <a href="#profiles">Features</a><a href="#passwords">Passwords</a><a href="#faq">FAQ</a
+        ><a href="https://github.com/orivdev/browser">GitHub&nbsp;↗</a>
+      </nav>
+      <button type="button" id="theme" aria-label="Switch to dark mode" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 14.2a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z" />
+          <path
+            d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"
+          />
+        </svg>
+      </button>
+    </header>
+    <main id="main">
+      <section class="opening">
+        <div
+          class="print"
+          role="img"
+          aria-label="A heron in the reeds watches a small sailboat pass the lighthouse."
+        ></div>
+        <h1>A browser that minds its own business.</h1>
+        <p class="intro">
+          Oriv is a free, open-source browser for Mac. It blocks ads and trackers, keeps address bar suggestions
+          on your device and sends no telemetry.
+        </p>
+        <div id="download">
+          <a
+            class="get"
+            href="https://github.com/orivdev/browser/releases/download/v0.30.33/Oriv-0.30.33-macOS.dmg"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 1 1 1h14q1 0 1-1v-3" /></svg
+            >Download for Mac</a
+          >
+          <a href="#iphone">On iPhone?</a>
+        </div>
+        <p class="requirements">macOS 26+ <span>·</span> Public beta v0.30.33</p>
+      </section>
+      <section class="news" id="releases">
+        <h2>What’s new</h2>
+        <p><b>v0.30.33</b> Importing from Apple Passwords on Mac now opens the vault for review.</p>
+        <a href="https://github.com/orivdev/browser/releases">Release notes&nbsp;↗</a>
+      </section>
+      <section class="entry" id="profiles">
+        <div class="figure" aria-hidden="true"></div>
+        <div>
+          <h2>Leave a page open.</h2>
+          <p>
+            Reading about herons when work calls? A two-finger swipe on Mac takes you to your work profile.
+            Swipe back later and the field guide is right where you left it.
+          </p>
+          <p>Each profile has its own tabs, history, bookmarks and cookies. You can give each a colour, too.</p>
+          <a href="../../../../site/features/#profiles">More about profiles&nbsp;→</a>
+        </div>
+        <aside aria-label="Example tabs by profile">
+          <div class="switch" role="group" aria-label="Preview a profile" hidden>
+            <button type="button" aria-pressed="true" aria-controls="personal">Personal</button>
+            <button type="button" aria-pressed="false" aria-controls="work">Work</button>
+          </div>
+          <div id="personal">
+            <p>Heron field guide</p>
+            <p>Tide times</p>
+            <p>Walking routes</p>
+          </div>
+          <div id="work" hidden>
+            <p>Print schedule</p>
+            <p>Page proofs</p>
+            <p>Inbox</p>
+          </div>
+        </aside>
+      </section>
+      <section class="entry" id="privacy">
+        <div class="figure" aria-hidden="true"></div>
+        <div>
+          <h2>Share the field guide.</h2>
+          <p>
+            When you copy or share its address, Oriv removes known tracking tags right on your device. Signed
+            links and checkout URLs stay intact.
+          </p>
+          <a href="../../../../site/features/#privacy">How link cleaning works&nbsp;→</a>
+        </div>
+        <aside class="example">
+          <h3>In the address bar</h3>
+          <code>birds.example/heron<wbr /><s>?utm_source=newsletter</s></code>
+          <h3>What you share</h3>
+          <code>birds.example/heron</code>
+        </aside>
+      </section>
+      <section class="entry" id="passwords">
+        <div class="figure" aria-hidden="true"></div>
+        <div>
+          <h2>Oriv Passwords</h2>
+          <p>
+            Happy with Apple Passwords? Keep using it. Oriv’s own encrypted vault is optional, in beta and off
+            by default.
+          </p>
+          <p>Turn it on to save logins and fill verification codes.</p>
+          <a href="../../../../site/passwords/">Inside Oriv Passwords&nbsp;→</a>
+        </div>
+        <aside class="note">
+          <h3>On moving logins</h3>
+          <p>You can import from Apple Passwords without leaving an export file on your Mac.</p>
+        </aside>
+      </section>
+      <section id="faq">
+        <h2>A few questions</h2>
+        <div class="answers">
+          <details id="iphone" open>
+            <summary>Can I get Oriv on my iPhone?</summary>
+            <p>
+              The plan for iOS 26 and later is TestFlight first, then the App Store. It isn’t available on the
+              App Store yet.
+              <a href="https://github.com/orivdev/browser/releases">Follow releases on GitHub</a>.
+            </p>
+          </details>
+          <details>
+            <summary>What does Oriv send back?</summary>
+            <p>
+              Oriv collects no analytics or telemetry. The blocking lists ship with the app, and address bar
+              suggestions come from your device.
+              <a href="../../../../site/privacy/">Read the privacy policy</a>.
+            </p>
+          </details>
+          <details>
+            <summary>How do I find a tab I left open?</summary>
+            <p>
+              Press <kbd>⌘T</kbd> on your Mac and type part of the title. The command bar searches your tabs,
+              bookmarks and history. <a href="../../../../site/features/#shortcuts">All Mac shortcuts</a>.
+            </p>
+          </details>
+          <details>
+            <summary>How do I install and update Oriv?</summary>
+            <p>
+              On an Apple silicon or Intel Mac running macOS 26 or later, open the signed, notarized disk image
+              and drag Oriv to Applications. Sparkle checks for updates about once a day and installs them when
+              you quit. Change this in Settings → About.
+            </p>
+          </details>
+          <details>
+            <summary>Is Oriv free?</summary>
+            <p>
+              Yes. You don’t need a subscription or an Oriv account. The browser is
+              <a href="https://github.com/orivdev/browser">open source on GitHub</a> under the MIT licence.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#top">Oriv</a>
+      <nav aria-label="Footer">
+        <a href="../../../../site/features/">Features</a>
+        <a href="../../../../site/passwords/">Passwords</a>
+        <a href="../../../../site/privacy/">Privacy policy</a>
+        <a href="../../../../site/support/">Support</a>
+        <a href="https://github.com/orivdev/browser">GitHub&nbsp;↗</a>
+      </nav>
+      <a href="#top">Back to top&nbsp;↑</a>
+    </footer>
+  </body>
+</html>

@@ -374,7 +374,7 @@ Dark theme shadows deepen into aubergine-black (`rgba(6, 2, 10, ...)`) paired wi
   - Sizes: `--oriv-icon-sm: 1rem` (16 px, buttons/badges), `--oriv-icon-md: 1.25rem` (20 px, card headers), `--oriv-icon-lg: 1.5rem` (24 px, feature callouts).
   - Decorative icons always carry `aria-hidden="true"`; icon-only buttons carry explicit `aria-label`.
 - **Brand icon:** `assets/Oriv-Icon-Default.png` displayed at `32 × 32` in the header, `28 × 28` in the footer, `56 × 56` in the download modal and finale—never stretched or recoloured.
-- **Screenshots (`docs/landing-v2/shots/*.webp`):**
+- **Screenshots (`site/assets/shots/*.webp`):**
   - Always include explicit `width` and `height` attributes to prevent CLS.
   - Hero/first-viewport image uses `fetchpriority="high"` (never `loading="lazy"`).
   - All below-the-fold screenshots use `loading="lazy" decoding="async"`.
@@ -482,7 +482,7 @@ Every component below has a defined HTML anatomy, visual variants, states, and a
   - Actual image: `border-radius: var(--oriv-radius-lg); border: 1px solid var(--oriv-border-default); box-shadow: var(--oriv-shadow-window);`.
   - **Interactive View Switcher (`.segmented`):** Accessible tablist / button group (`role="group"`) above the Mac frame to switch between real screenshots (e.g. `Personal`, `Work`, `Study`, `Start page`, `Address bar`, `Private window`), each button showing its profile colour swatch dot (`10px`) or icon. Active button sits on `--oriv-bg-surface` pill with `--oriv-shadow-xs`.
 - **iPhone Device Frame (`.frame-iphone`):**
-  - Aspect ratio preserved (`804 / 1748` matching `docs/landing-v2/shots/iphone-*.webp`).
+  - Aspect ratio preserved (`804 / 1748` matching `site/assets/shots/iphone-*.webp`).
   - Hardware bezel: `padding: 7px; background: #18161C; border-radius: var(--oriv-radius-device); border: 1px solid rgba(255,255,255,0.16); box-shadow: var(--oriv-shadow-window);`
   - Inner screen image: `border-radius: calc(var(--oriv-radius-device) - 6px); display: block; width: 100%;`
   - **Dual-phone pairing:** Staggered pair (`gap: clamp(1rem, 3vw, 2rem)`, second phone offset `margin-top: 2.25rem` on `≥ 560px`) inside a cool slate/mist gradient stage mat.

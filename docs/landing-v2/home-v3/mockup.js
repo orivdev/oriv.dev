@@ -81,7 +81,7 @@ wireGroup(".profile-pill", "aria-pressed", (btn) => {
   lookState.profile = btn.dataset.profile;
   lookState.tone = btn.dataset.toneName;
   if (lookShot) {
-    lookShot.src = "../shots/" + btn.dataset.shot;
+    lookShot.src = "../../../site/assets/shots/" + btn.dataset.shot;
     lookShot.alt = `Oriv for Mac ${lookState.profile} profile window preview`;
   }
   lookStage?.style.setProperty("--tone", btn.dataset.tone);

@@ -58,6 +58,8 @@ profileButtons.forEach((button) => {
       const panel = document.getElementById(option.getAttribute("aria-controls"));
       panel.setAttribute("aria-hidden", String(option !== button));
     });
+    document.querySelector("#profiles .subject").textContent =
+      button.getAttribute("aria-controls") === "work" ? "At the press" : "Two moorings";
   });
 });
 

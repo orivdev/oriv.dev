@@ -158,7 +158,7 @@ Keep the homepage (`site/index.html`) rich and self-contained—a visitor should
 - **Lead:** `Bundled ad, tracker, and cookie-banner rules compiled natively in WebKit—no background list downloads, no remote suggestion servers, and no analytics.`
 
 **Top Split Showcase (Site Privacy screenshot + Per-layer Controls):**
-- Real screenshot: `docs/landing-v2/shots/mac-site-privacy.webp`
+- Real screenshot: `site/assets/shots/mac-site-privacy.webp`
 - **Five independent layers, tunable per exact hostname:**
   1. **Ad & tracker blocking (`Off / Balanced / Strict`):** Built on bundled EasyList and EasyPrivacy rules. Strict adds broader cosmetics, a first-party analytics supplement, and AdGuard's list of disguised CNAME-cloaked trackers (~139 MiB compiled cache per device, automatically removed if no profile uses Strict).
      - *Source:* `docs/ad-blocking.md`, `docs/privacy.md`, `CHANGELOG.md` (0.22.0).

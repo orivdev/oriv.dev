@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Night Radio · Oriv browser</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="page.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="#top"><img alt="" src="mark.svg" />Oriv</a
+      ><span class="wide">Open-source browser</span>
+      <nav><a href="#muting">Mute a tab</a><a href="#archive">Auto-archive</a></nav>
+    </header>
+    <main id="main">
+      <div class="deck">
+        <div class="player">
+          <div class="turntable" aria-hidden="true">
+            <div class="vinyl">
+              <div class="ridges"></div>
+              <div class="label"><img src="label.svg" alt="" /><b>ORIV</b><span>Night Radio</span></div>
+              <i></i>
+            </div>
+            <img class="arm" src="arm.svg" alt="" />
+          </div>
+          <div class="copy">
+            <div class="live"><i></i> Oriv Browser &nbsp; / &nbsp; Mac beta</div>
+            <h1>Night <br />Radio<span>.</span></h1>
+            <p>
+              One tab is playing music. Oriv keeps it out of the automatic archive, even when you’ve moved on
+              to other tabs.
+            </p>
+            <div class="controls">
+              <button id="play">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path fill="currentColor" d="M6 4v16l13-8Z" /></svg
+                ><span>Play sample</span></button
+              ><button id="mute">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <path d="M3 9h4l5-5v16l-5-5H3Zm13 0a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12" /></svg
+                ><span>Mute tab</span>
+              </button>
+            </div>
+            <div class="sound" aria-hidden="true">
+              <i style="--h: 40%"></i><i style="--h: 76%"></i><i style="--h: 86%"></i><i style="--h: 68%"></i
+              ><i style="--h: 38%"></i><i style="--h: 17%"></i><i style="--h: 19%"></i><i style="--h: 41%"></i
+              ><i style="--h: 68%"></i><i style="--h: 77%"></i><i style="--h: 59%"></i><i style="--h: 19%"></i
+              ><i style="--h: 55%"></i><i style="--h: 79%"></i><i style="--h: 76%"></i><i style="--h: 51%"></i
+              ><i style="--h: 24%"></i><i style="--h: 15%"></i><i style="--h: 30%"></i><i style="--h: 59%"></i
+              ><i style="--h: 81%"></i><i style="--h: 78%"></i><i style="--h: 47%"></i><i style="--h: 28%"></i
+              ><i style="--h: 64%"></i><i style="--h: 75%"></i><i style="--h: 60%"></i><i style="--h: 33%"></i
+              ><i style="--h: 15%"></i><i style="--h: 21%"></i><i style="--h: 46%"></i><i style="--h: 76%"></i
+              ><i style="--h: 88%"></i><i style="--h: 71%"></i><i style="--h: 31%"></i><i style="--h: 42%"></i
+              ><i style="--h: 67%"></i><i style="--h: 65%"></i><i style="--h: 42%"></i><i style="--h: 19%"></i
+              ><i style="--h: 17%"></i><i style="--h: 32%"></i><i style="--h: 64%"></i><i style="--h: 88%"></i
+              ><i style="--h: 87%"></i><i style="--h: 58%"></i><i style="--h: 16%"></i><i style="--h: 52%"></i
+              ><i style="--h: 63%"></i><i style="--h: 49%"></i><i style="--h: 25%"></i><i style="--h: 20%"></i
+              ><i style="--h: 19%"></i><i style="--h: 48%"></i><i style="--h: 81%"></i><i style="--h: 95%"></i
+              ><i style="--h: 80%"></i><i style="--h: 42%"></i><i style="--h: 30%"></i><i style="--h: 55%"></i
+              ><i style="--h: 53%"></i><i style="--h: 31%"></i><i style="--h: 20%"></i><i style="--h: 22%"></i
+              ><i style="--h: 30%"></i><i style="--h: 66%"></i><i style="--h: 93%"></i><i style="--h: 94%"></i
+              ><i style="--h: 67%"></i><i style="--h: 26%"></i><i style="--h: 39%"></i><i style="--h: 50%"></i
+              ><i style="--h: 37%"></i><i style="--h: 17%"></i><i style="--h: 29%"></i><i style="--h: 17%"></i
+              ><i style="--h: 46%"></i><i style="--h: 82%"></i><i style="--h: 99%"></i><i style="--h: 87%"></i
+              ><i style="--h: 51%"></i><i style="--h: 19%"></i><i style="--h: 42%"></i><i style="--h: 39%"></i
+              ><i style="--h: 19%"></i><i style="--h: 31%"></i><i style="--h: 31%"></i><i style="--h: 24%"></i
+              ><i style="--h: 63%"></i><i style="--h: 93%"></i>
+            </div>
+            <div class="caption"><span role="status">Ready to play</span><span>Local audio demo</span></div>
+          </div>
+        </div>
+      </div>
+      <section id="muting">
+        <small>Side A &nbsp; / &nbsp; Mac shortcut</small>
+        <div>
+          <h2>Mute the selected tab.</h2>
+          <p>
+            Use Control, Command and M to mute a tab in Oriv. Press the same keys again to bring the sound
+            back.
+          </p>
+        </div>
+        <div class="keys"><kbd>Ctrl</kbd><kbd>Cmd</kbd><kbd>M</kbd></div>
+      </section>
+      <section id="archive">
+        <small>Side B &nbsp; / &nbsp; Settings</small>
+        <div>
+          <h2>Leave the good tabs open.</h2>
+          <p>
+            Choose when idle tabs move to the archive in Settings → General → Tabs. Pinned, private and
+            playing tabs stay open, as do tabs with unsent text.
+          </p>
+          <p>Reopen up to 200 tabs from Library → Archived Tabs. The archive stays on this Mac.</p>
+        </div>
+        <ul>
+          <li>12 hours</li>
+          <li>1 day</li>
+          <li>1 week</li>
+          <li>30 days</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Garden path · Oriv browser</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="page.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="#top"><img alt="" src="mark.svg" />Oriv</a>
+      <nav><a href="#clean">Clean links</a><a href="#private">Private browsing</a></nav>
+      <span class="wide">Mac public beta &nbsp; · &nbsp; iPhone TestFlight planned</span>
+    </header>
+    <main id="main">
+      <div class="scene">
+        <div class="copy">
+          <h1>Just the page, please.</h1>
+          <p>Oriv is an open-source browser that trims tracking tags from the links you share.</p>
+        </div>
+        <div class="example">
+          <span class="tag">Try a sample link</span>
+          <div class="bar">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <rect x="5" y="10" width="14" height="11" rx="3" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg
+            ><code>garden.example/walk<span>?utm_source=mail</span></code>
+            <button type="button">
+              Clean link
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="reply">
+        <p role="status">Follow the path to the greenhouse.</p>
+        <a href="#clean">How it works ↓</a>
+      </div>
+      <section id="clean">
+        <div class="crop" role="img" aria-label="Bamboo and a flowering garden beside the path"></div>
+        <div>
+          <h2>The part you meant to share.</h2>
+          <p>
+            Copy Link and Share strip recognised campaign tags such as <code>utm_source</code> on your device.
+            Oriv doesn’t have to visit the garden page to clean its address.
+          </p>
+          <p>
+            Ordinary keys like <code>id</code> stay. Oriv leaves recognised signed links and password resets
+            alone. Choose Copy Original Link for the whole address.
+          </p>
+        </div>
+      </section>
+      <section id="private">
+        <div class="crop" role="img" aria-label="A glass greenhouse at the end of the path"></div>
+        <div>
+          <h2>Now open it from Messages.</h2>
+          <p>
+            Links from other apps open signed out by default, in a separate private window on Mac or a private
+            tab group on iPhone.
+          </p>
+          <p>
+            Choose a profile in the “Opened privately” banner to move just the address. Cookies and sessions
+            stay behind.
+          </p>
+          <small>Public beta on Mac. TestFlight for iPhone is planned.</small>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

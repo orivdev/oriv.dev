@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Test drive · Oriv browser</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="page.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="#top"><img alt="" src="mark.svg" />Oriv</a><span>Browser playground</span>
+      <nav><a href="#sites">Site Privacy</a><a href="#profiles">Profiles</a></nav>
+    </header>
+    <main id="main">
+      <div class="intro">
+        <h1>Take Oriv for a spin.</h1>
+        <p>
+          Try the browser with a sample site. Switch profiles,<br class="wide" />
+          block a tracker or clean a link. It all runs locally.
+        </p>
+      </div>
+      <div class="browser" data-profile="personal">
+        <div class="rail">
+          <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="choose">
+            <span>Profile</span>
+            <div role="group" aria-label="Choose profile">
+              <button aria-pressed="true">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21a8 7 0 0 1 16 0Z" /></svg
+                >Personal</button
+              ><button aria-pressed="false">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="7" width="20" height="14" rx="3" />
+                  <path d="M8 7V4h8v3M2 12q10 4 20 0" /></svg
+                >Work
+              </button>
+            </div>
+          </div>
+          <div class="tabs">
+            <span>Tabs</span>
+            <p>Citrus season</p>
+            <p>Market list</p>
+            <p>Night Radio</p>
+          </div>
+          <div class="tools">
+            <span>Try Site Privacy</span>
+            <button id="block">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M12 2 3.8 5v6q0 7 8.2 11 8.2-4 8.2-11V5Z" />
+                <path d="m8.5 11.5 2.5 2.6 4.5-5" /></svg
+              ><b>Block tracker</b>
+            </button>
+            <button id="clean">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M8 9 5 12a5 5 0 1 0 7 7l3-3M16 15l3-3a5 5 0 1 0-7-7L9 8M8 16l8-8" /></svg
+              ><b>Clean link</b>
+            </button>
+          </div>
+        </div>
+        <div class="window">
+          <div class="toolbar">
+            <div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <rect x="5" y="10" width="14" height="11" rx="3" />
+                <path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg
+              ><code><span>peel.example/fruit</span><mark>?utm_source=mail</mark></code>
+            </div>
+          </div>
+          <div class="page">
+            <div class="mast"><strong>Peel</strong><span>Seasonal journal</span></div>
+            <div class="mag">
+              <div>
+                <small>From the grove</small>
+                <h2>Citrus <br />season</h2>
+              </div>
+              <img src="citrus.svg" alt="A screen print of a whole and a sliced orange" />
+            </div>
+          </div>
+          <div class="events">
+            <div class="tracker"><i></i><span>Sample tracker allowed</span></div>
+            <span class="resource">pixel.example</span>
+          </div>
+        </div>
+      </div>
+      <div class="feedback">
+        <p role="status">This sample starts with blocking off. Oriv normally starts in Balanced mode.</p>
+        <button id="reset">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M4 4v6h6M4 10a8 8 0 1 1 2 8" /></svg
+          >Reset demo
+        </button>
+      </div>
+      <section id="sites">
+        <div>
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 2 3.8 5v6q0 7 8.2 11 8.2-4 8.2-11V5Z" />
+            <path d="m8.5 11.5 2.5 2.6 4.5-5" />
+          </svg>
+          <h2>When a site breaks</h2>
+        </div>
+        <div>
+          <p>
+            Use Site Privacy to turn off protections for just that site. You can finish an open form before
+            reloading.
+          </p>
+          <p>
+            Balanced uses supported EasyList and EasyPrivacy rules. Blocking is off on some streaming sites to
+            keep playback working.
+          </p>
+        </div>
+      </section>
+      <section id="profiles">
+        <div>
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21a8 7 0 0 1 16 0Z" />
+          </svg>
+          <h2>Two sign-ins, one window</h2>
+        </div>
+        <div>
+          <p>
+            Open the same site in Personal and Work. Each profile has its own cookies, website data, bookmarks
+            and history.
+          </p>
+          <p>
+            Oriv is open source and in public beta on Mac. The iPhone release is planned for TestFlight first.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

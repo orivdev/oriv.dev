@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Kolam · Oriv browser</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="page.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="#top"><img alt="" src="mark.svg" />Oriv</a>
+      <nav><a href="#profiles">Profiles</a><a href="#vault">Passwords</a></nav>
+    </header>
+    <main id="main">
+      <div class="intro">
+        <div class="story">
+          <h1>Work tabs.<br />Home tabs.<br /><em>One Oriv.</em></h1>
+          <p>
+            Keep your tabs, cookies and history separate in one open-source browser. Switch profiles without
+            losing a half-written form.
+          </p>
+          <a class="action" href="#profiles"
+            >See what stays separate
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></a>
+          <small>Public beta on Mac &nbsp; / &nbsp; iPhone coming to TestFlight</small>
+        </div>
+        <figure data-type="personal">
+          <div class="art"><img alt="" src="personal.svg" /></div>
+          <figcaption>
+            <div role="group" aria-label="Example profile">
+              <button aria-pressed="true">Personal</button><button aria-pressed="false">Work</button
+              ><button aria-pressed="false">Study</button>
+            </div>
+            <p aria-live="polite">Weekend routes &nbsp; / &nbsp; Night Radio</p>
+          </figcaption>
+        </figure>
+      </div>
+      <section id="profiles">
+        <div>
+          <div class="stitch"></div>
+          <h2>What stays<br />in a profile?</h2>
+          <p>On Mac, swipe with two fingers on the trackpad or choose a tile in the sidebar to switch.</p>
+        </div>
+        <dl>
+          <dt>Pages</dt>
+          <dd>Tabs, bookmarks, history and downloads belong to the profile you opened them in.</dd>
+          <dt>Sign-ins</dt>
+          <dd>
+            Each profile keeps its own cookies and site storage. You can sign in to the same site twice.
+          </dd>
+          <dt>Appearance</dt>
+          <dd>Pick a symbol or emoji and a colour. Each Mac can have its own look.</dd>
+        </dl>
+      </section>
+      <section id="vault">
+        <img src="mark.svg" alt="" />
+        <div>
+          <small>Oriv Passwords &nbsp; / &nbsp; Beta</small>
+          <h2>Keep your current logins.</h2>
+          <p>
+            Apple Passwords still works through AutoFill. To use Oriv’s encrypted vault alongside it, turn on
+            “Save and fill passwords with Oriv” on each device. The vault is off by default.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

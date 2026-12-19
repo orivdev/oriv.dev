@@ -1,0 +1,26 @@
+<svg viewBox="0 0 160 570" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+ <linearGradient id="bar"><stop stop-color="#45443e"/><stop offset=".09" stop-color="#c7c5b0"/><stop offset=".3" stop-color="#fffce7"/><stop offset=".43" stop-color="#b6b29f"/><stop offset=".72" stop-color="#757266"/><stop offset="1" stop-color="#2c2b29"/></linearGradient>
+ <linearGradient id="dark"><stop stop-color="#0e1011"/><stop offset=".35" stop-color="#4a4b49"/><stop offset=".55" stop-color="#222325"/><stop offset=".89" stop-color="#111312"/><stop offset="1" stop-color="#050605"/></linearGradient>
+ <radialGradient id="metal" cx=".28" cy=".32" r=".68"><stop stop-color="#fffef2"/><stop offset=".6" stop-color="#bdbbac"/><stop offset=".91" stop-color="#85837b"/><stop offset="1" stop-color="#e4e1ca"/></radialGradient>
+ <pattern id="ridges" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#000" stroke-opacity=".4" d="M0 0H4"/></pattern></defs>
+ <g transform="translate(98 118)">
+ <circle r="55" stroke="#77766c" stroke-width="2" fill="#101110"/>
+ <circle r="47" stroke="#7a7970" stroke-width="5" stroke-dasharray="1.4 3.8"/>
+ <rect x="-9" y="-107" width="18" height="380" rx="5" fill="url(#bar)"/>
+ <rect x="-29" y="-108" width="58" height="57" rx="4" fill="url(#dark)"/>
+ <rect x="-29" y="-108" width="58" height="57" rx="4" fill="url(#ridges)"/>
+ <path d="M-29-65H29" stroke="#a5a393" stroke-width="3"/>
+ <rect x="-33" y="-18" width="66" height="36" rx="6" fill="url(#bar)" stroke="#131511" stroke-width="2"/>
+ <circle r="27" fill="#111311" stroke="#090909" stroke-width="3"/>
+ <circle r="22" fill="url(#metal)"/><circle r="17" fill="none" stroke="#858174"/>
+ <circle r="7" fill="url(#dark)"/><path stroke="#aeaf98" d="M-3 3L3-3"/>
+ <path d="M-10 264h20v13l-6 14-6 10-16-9 8-16Z" fill="url(#bar)"/>
+ <g transform="translate(0 268) rotate(29)">
+ <rect x="-9" width="18" height="113" fill="url(#bar)"/>
+ <rect x="-13" y="89" width="26" height="30" rx="2" fill="url(#dark)"/>
+ <rect x="-13" y="89" width="26" height="30" fill="url(#ridges)"/>
+ <path d="M-17 116H17L21 188H-21Z" fill="url(#dark)" stroke="#000"/>
+ <path d="M18 132H43" stroke-width="8" stroke="#121212"/>
+ <path fill="#ff6434" d="M-19 169H19v20H-19Z"/><circle cy="146" r="6" fill="url(#metal)"/>
+ </g></g></svg>

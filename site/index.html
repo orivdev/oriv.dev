@@ -47,7 +47,7 @@
     <script type="module" src="/assets/landing.js"></script>
     <noscript>
       <style>
-        #theme-toggle, #menu-toggle, .profile-picker, .enlarge, #jump, .share-options, [data-download] { display: none; }
+        #theme-toggle, #menu-toggle, .profile-picker, .enlarge, #jump, .share-options, .link-kind, .try-login, [data-download] { display: none; }
         #dl-modal { display: block; position: static; margin: 1rem auto; }
         #dl-modal form { display: none; }
       </style>
@@ -99,9 +99,10 @@
     <main id="main-content" tabindex="-1">
       <div class="intro">
         <div class="hero-copy">
-          <h1>Keep work tabs out of your weekend.</h1>
+          <h1>Keep work tabs out of <em>your weekend.</em></h1>
           <p class="lead">
-            Oriv is a private browser for Mac and iPhone. <span>Each profile keeps its own tabs, history and sign-ins.</span>
+            Oriv is a private, open-source browser for Mac and iPhone.
+            <span>Each profile keeps its own tabs, history and sign-ins.</span>
           </p>
           <div class="entry">
             <div class="actions">
@@ -115,24 +116,22 @@
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#smartphone" />
                 </svg>
-                iPhone status
+                Coming to iPhone
               </a>
             </div>
             <p class="trust">
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#lock-keyhole-open" />
-              </svg>
-              Free &amp; open source
-              <span>·</span>
-              macOS 26+
-              <span>·</span>
-              <span>Public beta <span class="oriv-version">v0.30.33</span></span>
+              Free · macOS 26+
+              <span aria-hidden="true">·</span>
+              <a href="#releases">
+                Public beta <span class="oriv-version">v0.30.33</span>
+                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#arrow-right" /></svg>
+              </a>
             </p>
           </div>
         </div>
         <figure class="preview" id="profiles" data-profile="page-personal">
           <div class="profile-picker" role="group" aria-label="Switch profile">
-            <span>Switch profile</span>
+            <span>Try a profile</span>
             <button
               type="button"
               aria-pressed="true"
@@ -205,6 +204,23 @@
           </figcaption>
         </figure>
       </div>
+      <nav aria-label="About Oriv" class="wrap evidence">
+        <a href="#privacy">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#shield-check" /></svg>
+          <span><b>No telemetry</b>What leaves your device?</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-right" /></svg>
+        </a>
+        <a href="#iphone">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#cloud" /></svg>
+          <span><b>Optional iCloud sync</b>What stays local?</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-right" /></svg>
+        </a>
+        <a href="https://github.com/orivdev/browser">
+          <svg class="ico" aria-hidden="true" width="20" height="20"><use href="/assets/icons.svg#code-xml" /></svg>
+          <span><b>MIT licence</b>View source on GitHub</span>
+          <svg class="ico" aria-hidden="true" width="14" height="14"><use href="/assets/icons.svg#arrow-up-right" /></svg>
+        </a>
+      </nav>
       <section id="privacy" class="section wrap privacy">
         <div class="story" data-reveal>
           <p class="path">
@@ -217,42 +233,34 @@
           <p class="lead">Oriv has no analytics, telemetry or built-in crash reporter.</p>
           <dl class="flows">
             <dt>
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#search" />
-              </svg>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#search" /></svg>
               While you type
             </dt>
             <dd>
-              Suggestions come from your tabs, bookmarks and history. Your search engine only gets a query when you
-              submit it.
+              Suggestions come from your tabs, bookmarks and history on this device. Your search engine only gets
+              your query when you submit it.
             </dd>
             <dt>
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#globe" />
-              </svg>
-              When you browse
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#globe" /></svg>
+              When you open a site
             </dt>
             <dd>
-              Sites see your IP address. Oriv blocks ads and trackers by default, with exceptions for some
-              streaming sites.
+              The site sees your IP address. When Oriv requests the site’s icon, it sends that request directly
+              to the site without cookies.
             </dd>
             <dt>
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#download" />
-              </svg>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#shield-check" /></svg>
+              When Oriv blocks ads and trackers
+            </dt>
+            <dd>
+              Balanced blocking is on by default, with exceptions for some streaming sites. Filter lists ship
+              with Oriv and update with the app.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#download" /></svg>
               When Oriv checks for updates
             </dt>
             <dd>Automatic updates on Mac contact oriv.dev and GitHub.</dd>
-            <dt>
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#cloud" />
-              </svg>
-              If you turn on sync
-            </dt>
-            <dd>
-              Tabs, bookmarks, history and profile settings sync through your private iCloud database. Cookies and
-              website data stay on the device.
-            </dd>
           </dl>
           <a class="forward" href="/privacy/">
             Read the privacy policy
@@ -271,7 +279,7 @@
           />
           <figcaption>
             <a href="/features/#privacy">
-              Adjust blocking for one site
+              Change blocking for one site
               <svg class="ico" aria-hidden="true" width="16" height="16">
                 <use href="/assets/icons.svg#arrow-up-right" />
               </svg>
@@ -290,22 +298,26 @@
             </p>
             <h2>Share the article without the tracking tag.</h2>
             <p class="lead">
-              Choose
-              <strong>Copy Link</strong>
-              and Oriv drops the campaign tag on your device. The article ID stays, so the link still opens the
-              same page.
+              Choose <strong>Copy Link</strong> for the article. Oriv removes the campaign tag on your device and keeps
+              the article ID. <strong>Copy Original Link</strong> keeps both.
             </p>
             <p>
-              Need the whole address? Use
-              <strong>Copy Original Link</strong>. Oriv already leaves recognised sign-in, checkout and password reset links alone.
+              Oriv leaves recognised sign-in, checkout and password reset links intact. <span class="try-login">Try the sign-in example.</span>
             </p>
           </div>
           <div class="share-demo" data-reveal>
+            <label class="link-kind">
+              Example link
+              <select id="example-link">
+                <option value="article">Article</option>
+                <option value="login">Sign-in</option>
+              </select>
+            </label>
             <div class="address">
               <svg class="ico" aria-hidden="true" width="16" height="16">
                 <use href="/assets/icons.svg#lock-keyhole" />
               </svg>
-              <code>fieldnotes.example/read?<wbr />id=42<mark>&amp;utm_source=mail</mark></code>
+              <code><span>fieldnotes.example/read?id=42</span><wbr /><mark>&amp;utm_source=mail</mark></code>
               <svg class="ico" aria-hidden="true" width="16" height="16">
                 <use href="/assets/icons.svg#share" />
               </svg>
@@ -330,7 +342,10 @@
               </fieldset>
               <div class="result">
                 <b>What you’d paste</b>
-                <output>https://fieldnotes.example/read?<wbr />id=42</output>
+                <output aria-atomic="true">
+                  <span>https://fieldnotes.example/read?<wbr />id=42</span>
+                  <strong>Campaign tag removed</strong>
+                </output>
               </div>
             </div>
           </div>
@@ -499,15 +514,13 @@
         </div>
       </section>
       <section class="section wrap phone" id="iphone">
-        <div class="phones" data-reveal>
+        <div class="handoff" data-reveal>
           <img
-            width="804"
-            height="1748"
+            width="2880"
+            height="1696"
             loading="lazy"
-            src="/assets/shots/iphone-tabs.webp"
-            srcset="/assets/shots/iphone-tabs-480.webp 480w, /assets/shots/iphone-tabs.webp 804w"
-            sizes="(max-width:560px) 36vw, 176px"
-            alt="Oriv for iPhone showing a grid of Personal tabs"
+            src="/assets/shots/mac-profile-study-1080.webp"
+            alt="The Study profile on Mac with Materials and meaning open"
           />
           <img
             width="804"
@@ -515,8 +528,8 @@
             loading="lazy"
             src="/assets/shots/iphone-page.webp"
             srcset="/assets/shots/iphone-page-480.webp 480w, /assets/shots/iphone-page.webp 804w"
-            sizes="(max-width:560px) 36vw, 176px"
-            alt="Materials and meaning open on iPhone with the address bar at the bottom"
+            sizes="(max-width:560px) 26vw, 144px"
+            alt="The same article on iPhone with the address bar at the bottom"
           />
         </div>
         <div id="sync">
@@ -526,12 +539,18 @@
             </svg>
             <span>oriv.dev/<b>#iphone</b></span>
           </p>
-          <h2>Pick up the same page on iPhone.</h2>
+          <h2>From Mac to iPhone, in the same profile.</h2>
           <p class="lead">Oriv for iOS 26 and later is coming to TestFlight first, then the App Store.</p>
           <p>
-            With Handoff, you can pick up a page from your Mac in the same profile on iPhone. It opens in a new
-            tab, leaving the page you were on in place.
+            Use Handoff to continue reading a regular page on iPhone. It opens in a new tab without replacing
+            the page you were on.
           </p>
+          <dl class="continuity">
+            <dt>With iCloud sync on</dt>
+            <dd>Regular tabs, bookmarks, recent history and profile settings sync through your private database.</dd>
+            <dt>On this device only</dt>
+            <dd>Cookies, active sessions, private tabs, downloads and forms stay here.</dd>
+          </dl>
           <a class="forward" href="/features/#continuity">
             How Continuity works
             <svg class="ico" aria-hidden="true" width="16" height="16">
@@ -584,7 +603,7 @@
               </svg>
             </summary>
             <p>
-              Oriv Passwords can fill passkeys in Safari and other apps. Oriv’s own tabs still need a browser
+              Oriv Passwords can fill passkeys in other apps. Oriv’s own tabs still need a browser
               permission from Apple.
             </p>
           </details>
@@ -617,7 +636,7 @@
             </li>
             <li>
               <b>v0.30.30–32</b>
-              <span>Use passkeys in Safari or opt in to agent sign-in on Mac.</span>
+              <span>Use passkeys in other apps or opt in to agent sign-in on Mac.</span>
             </li>
             <li>
               <b>v0.30.29</b>

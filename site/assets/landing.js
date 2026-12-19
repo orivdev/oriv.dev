@@ -177,14 +177,25 @@ function sectionFinder() {
 }
 
 function copyPreview() {
-  const options = document.querySelector(".share-options");
-  const output = document.querySelector(".result output");
-  const clean = output.textContent;
-  const tag = document.querySelector(".address mark").textContent;
+  const demo = document.querySelector(".share-demo");
+  const example = demo.querySelector("select");
+  const address = demo.querySelector(".address");
+  const path = address.querySelector("code span");
+  const article = path.textContent;
+  const tag = address.querySelector("mark").textContent;
+  const output = demo.querySelector("output");
+
   function update() {
-    output.textContent = clean + (options.querySelector(":checked").value === "original" ? tag : "");
+    const signIn = example.value === "login";
+    const clean = !signIn && demo.querySelector("input:checked").value === "clean";
+    path.textContent = signIn ? "fieldnotes.example/login?code=demo" : article;
+    address.classList.toggle("removed", clean);
+    output.querySelector("span").textContent = "https://" + path.textContent + (clean ? "" : tag);
+    output.querySelector("strong").textContent = signIn
+      ? "Sign-in link kept intact"
+      : clean ? "Campaign tag removed" : "Original address kept";
   }
-  options.addEventListener("change", update);
+  demo.addEventListener("change", update);
   update();
 }
 

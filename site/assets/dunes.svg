@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" preserveAspectRatio="none">
+  <!-- Extend the curving horizon in the Fieldnotes article across the opening. -->
+  <defs>
+    <linearGradient id="mist" x2=".25" y2="1">
+      <stop stop-color="#899fac"/>
+      <stop offset=".55" stop-color="#d9c3ad"/>
+      <stop offset="1" stop-color="#97a5b1"/>
+    </linearGradient>
+    <linearGradient id="sky" x2=".9" y2=".25">
+      <stop stop-color="#a8c6d1"/>
+      <stop offset=".53" stop-color="#cfcfd1"/>
+      <stop offset="1" stop-color="#e8c7aa"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="1" y2=".1">
+      <stop stop-color="#365269"/>
+      <stop offset=".36" stop-color="#7b9eab"/>
+      <stop offset=".74" stop-color="#687488"/>
+      <stop offset="1" stop-color="#404a63"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2=".3" y2=".9">
+      <stop stop-color="#fbdfb8"/>
+      <stop offset=".32" stop-color="#adbbb5"/>
+      <stop offset="1" stop-color="#51657c"/>
+    </linearGradient>
+    <linearGradient id="shade" x2=".95" y2=".5">
+      <stop stop-color="#354f65"/>
+      <stop offset=".52" stop-color="#958e9a"/>
+      <stop offset="1" stop-color="#533043"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v800H0z"/>
+  <path fill="url(#mist)" d="M0 82C440 -115 693 195 1130 139Q1360 109 1600 16V800H0Z"/>
+  <path fill="url(#ridge)" d="M0 484Q320 262 790 459C1221 638 1362 264 1600 255V800H0Z"/>
+  <path fill="url(#haze)" d="M0 517C328 302 599 671 970 556C1288 457 1350 290 1600 314V800H0Z"/>
+  <path fill="url(#ridge)" d="M1600 314C1346 299 1113 530 1332 611Q1471 665 1600 659Z"/>
+  <path fill="url(#shade)" d="M0 467C279 554 572 517 812 648C1040 751 1439 457 1600 513V800H0Z"/>
+  <path fill="url(#mist)" d="M0 467C288 540 181 663 67 722L0 769Z"/>
+</svg>

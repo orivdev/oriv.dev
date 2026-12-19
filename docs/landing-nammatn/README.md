@@ -1,36 +1,31 @@
 # Oriv home page review
 
-[Design system and adaptation notes](system.md) · [Home page source](../../site/index.html)
+[What changed for Oriv](customisation.md) · [Original NammaTN design study](system.md) · [Home page source](../../site/index.html)
 
-[![Oriv on a Mac with the Personal profile active](final/home-1440-light-opening.webp)](final/home-1440-light-full.webp)
+[![Switch between three real Oriv profiles on Mac](final-v2/home-1440-light-opening.webp)](final-v2/home-1440-light-full.webp)
 
 ## Compare with NammaTN
 
-Each pair shows the live English welcome page on the left and the local Oriv build on the right at the same CSS scale. The NammaTN captures are review material only.
+[Opening](final-v2/compare-opening.webp) · [Worked example and Clean links](final-v2/compare-journey.webp) · [Directory and Passwords](final-v2/compare-directory.webp)
 
-- [Opening](final/compare-opening.webp) pairs the interactive map with a Mac window that changes profile.
-- [Worked example](final/compare-journey.webp) follows one report and one shared link.
-- [Directory](final/compare-directory.webp) pairs the featured panel and grouped module links with Oriv Passwords.
+Each pair uses the original English NammaTN reference capture on the left and the new local Oriv build on the right. Both sides use the same CSS scale. The reference images are review material only.
 
-## Screenshots
+## Current screenshots
 
 | View | 1440 light | 1440 dark | 390 light | 390 dark |
 | --- | --- | --- | --- | --- |
-| Opening | [View](final/home-1440-light-opening.webp) | [View](final/home-1440-dark-opening.webp) | [View](final/home-390-light-opening.webp) | [View](final/home-390-dark-opening.webp) |
-| Full page | [View](final/home-1440-light-full.webp) | [View](final/home-1440-dark-full.webp) | [View](final/home-390-light-full.webp) | [View](final/home-390-dark-full.webp) |
+| Opening | [View](final-v2/home-1440-light-opening.webp) | [View](final-v2/home-1440-dark-opening.webp) | [View](final-v2/home-390-light-opening.webp) | [View](final-v2/home-390-dark-opening.webp) |
+| Full page | [View](final-v2/home-1440-light-full.webp) | [View](final-v2/home-1440-dark-full.webp) | [View](final-v2/home-390-light-full.webp) | [View](final-v2/home-390-dark-full.webp) |
 
-[Features](final/features-1440-light.webp) · [Passwords](final/passwords-1440-light.webp) · [Privacy](final/privacy-1440-light.webp) · [Support](final/support-1440-light.webp) · [404](final/404-1440-light.webp)
-
-The desktop opening is 1440 × 900 and the phone opening is 390 × 844. Full pages join successive browser viewports, retaining one copy of the sticky header and guide contents. All product images are existing Oriv WebPs or smaller derivatives. The opening background echoes the curves in the article shown in the Mac capture. The closing panel and footer are the only references to the mark’s kolam roots.
+The opening viewports are 1440 × 900 and 390 × 844. Full pages join successive viewports with a single sticky header. The [first review](final/) preserves the earlier split opening and guide captures.
 
 ## Local checks
 
-Serve the site with `python3 -m http.server 8173 --directory site --bind 127.0.0.1` from the repository root. Open [the home page](http://127.0.0.1:8173/). Try Work, Study and Enlarge. Tab through the preview, press Escape and try Download. The dialog contains the single Mac release URL. The release highlights stay hand-edited.
+Serve the site from the repository root with `python3 -m http.server 8173 --directory site --bind 127.0.0.1`. Open [the home page](http://127.0.0.1:8173/), switch profiles, enlarge the window and try Jump to a section. Search for “clean links” and compare the two copy previews.
 
-- Chromium, six pages, both colour schemes, widths 320, 360, 390, 768, 1280, 1440 and 1600. Axe-core 4.14.1 reported zero violations in 84 checks. Also checked the mobile menu, expanded questions and both dialogs. Axe leaves some background contrast for manual review. Foreground colours checked against sampled opening and closing backgrounds at 320, 390 and 1440 in both themes had at least 4.99∶1 contrast.
-- Swept every integer width from 320 to 1650 in light and dark on each page. No document overflow. Narrow three-column tables preserve their headings and show the column labels beside each value.
-- Tested keyboard focus, the skip link, profile arrow keys, dialogs in both tab directions, Escape and return focus, questions, the iPhone destination and theme persistence. Exercised reduced motion by emulating the media query in a local test frame for CSS and JavaScript. No reveal, count-up or transitions remained.
-- No runtime errors, failed assets or external page requests were observed. Navigation and resource timing on a cold 1440 × 900 load with 2× pixel density totalled 548,388 bytes including the self-hosted font and screenshots. Measured layout shift was zero. The check used an uncompressed local server.
-- Checked 280 local link and resource references. The five secondary pages retain their article text. Both appcasts, CNAME, robots.txt and sitemap.xml match the base byte for byte. Replacing just the release URL in memory updated all three current version labels and preserved the historical release number.
+- Chromium and Axe-core 4.14.1 reported zero violations across six pages in both colour schemes at 320, 360, 390, 768, 1280, 1440 and 1600px. No document overflow in an additional sweep of every integer width from 320 to 1650px in both themes.
+- Checked text contrast separately against rendered backgrounds at 320, 390 and 1440px in both themes. The lowest sampled ratio was 4.55∶1. Checked visible focus, keyboard navigation, menu, dialogs, profile changes, link preview, FAQs, theme persistence and the iPhone destination. Emulated reduced motion for CSS and JavaScript in an isolated local frame.
+- A cold 1440 × 900 load at 2× pixel density transferred 545,316 bytes on an uncompressed local server. Measured layout shift was zero. No external page requests, failed assets or runtime errors were observed.
+- Verified 297 local links and references. Compared the five secondary pages’ article text and both appcasts, CNAME, robots.txt and sitemap.xml with the base branch. Changing only the release URL in memory updated all three current version labels. The hand-edited release notes stayed unchanged.
 
-Physical devices, Safari, screen readers, external destinations, installation and the live updater remain outside this verification. No deployment was performed.
+Physical devices, Safari, screen readers, external destinations, installation and live updates remain untested. No deployment was performed.

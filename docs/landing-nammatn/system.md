@@ -1,5 +1,7 @@
 # From NammaTN to Oriv
 
+> This study records the first, split-layout version. See [Oriv customisation](customisation.md) for the current window, navigation, sections and motion, and [the review](README.md) for the latest captures.
+
 I read the Angular source at `db0b1877` and compared the live [welcome page](https://nammatn.in/welcome) at 1440 × 900 and 390 × 844. The reference is the English landing page, including its defaults before interaction. Product details come from the [home page](https://github.com/orivdev/oriv.dev/blob/f83dff2/site/index.html), [feature guide](../../site/features/index.html), [password guide](../../site/passwords/index.html), [support](../../site/support/index.html) and [privacy policy](../../site/privacy/index.html) at `f83dff2`.
 
 ## What defines the system

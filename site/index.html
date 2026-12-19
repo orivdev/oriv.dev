@@ -47,7 +47,7 @@
     <script type="module" src="/assets/landing.js"></script>
     <noscript>
       <style>
-        #theme-toggle, #menu-toggle, .segments, .enlarge, [data-download] { display: none; }
+        #theme-toggle, #menu-toggle, .profile-picker, .enlarge, #jump, .share-options, [data-download] { display: none; }
         #dl-modal { display: block; position: static; margin: 1rem auto; }
         #dl-modal form { display: none; }
       </style>
@@ -68,6 +68,11 @@
         <a href="/support/">Support</a>
       </nav>
       <div class="tools">
+        <button id="jump" type="button" aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#search" /></svg>
+          <span>Jump to a section</span>
+          <kbd>⌘ K</kbd>
+        </button>
         <button id="theme-toggle" class="btn square" type="button" aria-label="Change theme">
           <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#monitor" /></svg>
         </button>
@@ -93,275 +98,254 @@
     </header>
     <main id="main-content" tabindex="-1">
       <div class="intro">
-        <div class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow">
-              <span class="dot"></span>
-              Private browser for Mac and iPhone
-            </p>
-            <h1>
-              Keep work tabs
-              <br />
-              <span>out of your weekend.</span>
-            </h1>
-            <p class="lead">
-              Switch from Work to Personal in one click. Oriv keeps tabs and sign-ins separate, and blocks ads and trackers by default.
-            </p>
-            <div class="starter">
-              <p>
+        <div class="hero-copy">
+          <h1>Keep work tabs out of your weekend.</h1>
+          <p class="lead">
+            Oriv is a private browser for Mac and iPhone. <span>Each profile keeps its own tabs, history and sign-ins.</span>
+          </p>
+          <div class="entry">
+            <div class="actions">
+              <button class="btn primary" type="button" data-download aria-haspopup="dialog">
                 <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#compass" />
+                  <use href="/assets/icons.svg#download" />
                 </svg>
-                What would you like to explore?
-              </p>
-              <div class="chips">
-                <a class="chip" href="#clean-links">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#link-2" />
-                  </svg>
-                  Clean links
-                </a>
-                <a class="chip" href="#privacy">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#shield-check" />
-                  </svg>
-                  Privacy
-                </a>
-                <a class="chip" href="#passwords">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#key-round" />
-                  </svg>
-                  Passwords
-                </a>
-                <a class="chip" href="/features/">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#panels-top-left" />
-                  </svg>
-                  All features
-                </a>
-              </div>
-            </div>
-            <div class="entry">
-              <div class="actions">
-                <button class="btn primary" type="button" data-download aria-haspopup="dialog">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#download" />
-                  </svg>
-                  Download for Mac
-                </button>
-                <a class="btn" href="#iphone">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#smartphone" />
-                  </svg>
-                  iPhone status
-                </a>
-              </div>
-              <p class="trust">
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#lock-keyhole-open" />
-                </svg>
-                Free &amp; open source
-                <span>·</span>
-                macOS 26+
-                <span>·</span>
-                <span>Public beta <span class="oriv-version">v0.30.33</span></span>
-              </p>
-            </div>
-          </div>
-          <figure class="preview" id="profiles">
-            <div class="segments" role="group" aria-label="Preview a Mac profile">
-              <button
-                type="button"
-                aria-pressed="true"
-                data-shot="page-personal"
-                data-caption="Designing calm interfaces"
-              >
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#user-round" />
-                </svg>
-                Personal
+                Download for Mac
               </button>
-              <button
-                type="button"
-                aria-pressed="false"
-                data-shot="profile-work"
-                data-caption="A little room to think"
-              >
+              <a class="btn" href="#iphone">
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#smartphone" />
+                </svg>
+                iPhone status
+              </a>
+            </div>
+            <p class="trust">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#lock-keyhole-open" />
+              </svg>
+              Free &amp; open source
+              <span>·</span>
+              macOS 26+
+              <span>·</span>
+              <span>Public beta <span class="oriv-version">v0.30.33</span></span>
+            </p>
+          </div>
+        </div>
+        <figure class="preview" id="profiles" data-profile="page-personal">
+          <div class="profile-picker" role="group" aria-label="Switch profile">
+            <span>Switch profile</span>
+            <button
+              type="button"
+              aria-pressed="true"
+              data-shot="page-personal"
+              data-caption="Designing calm interfaces"
+              data-tabs="Night Radio and Weekend routes"
+            >
+              <span>
+                <svg class="ico" aria-hidden="true" width="16" height="16">
+                  <use href="/assets/icons.svg#headphones" />
+                </svg>
+              </span>
+              Personal
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-shot="profile-work"
+              data-caption="A little room to think"
+              data-tabs="Design review and Team handbook"
+            >
+              <span>
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#briefcase-business" />
                 </svg>
-                Work
-              </button>
-              <button
-                type="button"
-                aria-pressed="false"
-                data-shot="profile-study"
-                data-caption="Materials and meaning"
-              >
+              </span>
+              Work
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-shot="profile-study"
+              data-caption="Materials and meaning"
+              data-tabs="WebKit reference and Research notes"
+            >
+              <span>
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#graduation-cap" />
                 </svg>
-                Study
-              </button>
-            </div>
-            <a class="window" href="/assets/shots/mac-page-personal.webp" aria-label="Enlarge Mac screenshot">
-              <img
-                id="hero-shot"
-                width="2880"
-                height="1696"
-                fetchpriority="high"
-                src="/assets/shots/mac-page-personal.webp"
-                srcset="/assets/shots/mac-page-personal-1080.webp 1080w, /assets/shots/mac-page-personal.webp 2880w"
-                sizes="(max-width: 920px) 95vw, (max-width: 1279px) 52vw, 670px"
-                alt="Oriv on Mac, Personal profile with Designing calm interfaces open and tabs in the sidebar"
-              />
-            </a>
-            <figcaption>
-              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#monitor" /></svg>
-              <span aria-live="polite" aria-atomic="true">
-                <b>Personal</b>
-                · Designing calm interfaces
               </span>
-              <button class="enlarge" type="button" aria-haspopup="dialog">
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#expand" />
-                </svg>
-                Enlarge
-              </button>
-            </figcaption>
-          </figure>
-        </div>
-        <div class="wrap">
-          <div class="facts" data-reveal>
-            <a class="card stat teal" href="/privacy/">
-              <strong>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#chart-no-axes-column" />
-                </svg>
-                No telemetry
-              </strong>
-              <span>No analytics or tracking pixels</span>
-            </a>
-            <a class="card stat blue" href="/features/#tabs">
-              <strong>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#archive" />
-                </svg>
-                <span class="count">200</span>
-                tabs
-              </strong>
-              <span>Mac archive limit</span>
-            </a>
-            <a class="card stat amber" href="/passwords/#vault">
-              <strong>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#clipboard-clock" />
-                </svg>
-                <span class="count">90</span>
-                seconds
-              </strong>
-              <span>Until a copied password clears</span>
-            </a>
-            <a class="card stat berry" href="/passwords/#vault">
-              <strong>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#history" />
-                </svg>
-                <span class="count">20</span>
-                entries
-              </strong>
-              <span>In Password History</span>
-            </a>
+              Study
+            </button>
           </div>
-        </div>
-      </div>
-      <section id="clean-links" class="section muted">
-        <div class="wrap">
-          <div class="section-head" data-reveal>
-            <p class="eyebrow">
-              <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#link-2" /></svg>
-              Clean links
-            </p>
-            <h2>What happens when you copy a link?</h2>
-            <p>Oriv removes known tracking tags on your device. The part that identifies the article stays.</p>
-          </div>
-          <div class="card journey" data-reveal>
-            <div class="line">
-              <h3>
-                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#route" /></svg>
-                Sharing an article
-              </h3>
-              <span class="badge">Example</span>
-            </div>
-            <div class="addresses">
-              <div>
-                <span>
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#globe" />
-                  </svg>
-                  Original address
-                </span>
-                <code>https://fieldnotes.example/read?<wbr />id=42<mark>&amp;utm_source=mail</mark></code>
-              </div>
+          <a class="window" href="/assets/shots/mac-page-personal.webp" aria-label="Enlarge Mac screenshot">
+            <img
+              id="hero-shot"
+              width="2880"
+              height="1696"
+              fetchpriority="high"
+              src="/assets/shots/mac-page-personal.webp"
+              srcset="/assets/shots/mac-page-personal-1080.webp 1080w, /assets/shots/mac-page-personal.webp 2880w"
+              sizes="(max-width: 960px) 96vw, (max-width: 1325px) 70vw, 928px"
+              alt="Oriv on Mac, Personal profile with Designing calm interfaces open alongside Night Radio and Weekend routes"
+            />
+          </a>
+          <figcaption>
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#monitor" />
+            </svg>
+            <span aria-live="polite" aria-atomic="true">
+              <b>Personal</b>
+              · Designing calm interfaces
+            </span>
+            <button class="enlarge" type="button" aria-haspopup="dialog">
               <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#arrow-right" />
+                <use href="/assets/icons.svg#expand" />
               </svg>
-              <div>
-                <span>
+              Enlarge
+            </button>
+          </figcaption>
+        </figure>
+      </div>
+      <section id="privacy" class="section wrap privacy">
+        <div class="story" data-reveal>
+          <p class="path">
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#shield-check" />
+            </svg>
+            <span>oriv.dev/<b>#privacy</b></span>
+          </p>
+          <h2>What leaves your device?</h2>
+          <p class="lead">Oriv has no analytics, telemetry or built-in crash reporter.</p>
+          <dl class="flows">
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#search" />
+              </svg>
+              While you type
+            </dt>
+            <dd>
+              Suggestions come from your tabs, bookmarks and history. Your search engine only gets a query when you
+              submit it.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#globe" />
+              </svg>
+              When you browse
+            </dt>
+            <dd>
+              Sites see your IP address. Oriv blocks ads and trackers by default, with exceptions for some
+              streaming sites.
+            </dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#download" />
+              </svg>
+              When Oriv checks for updates
+            </dt>
+            <dd>Automatic updates on Mac contact oriv.dev and GitHub.</dd>
+            <dt>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#cloud" />
+              </svg>
+              If you turn on sync
+            </dt>
+            <dd>
+              Tabs, bookmarks, history and profile settings sync through your private iCloud database. Cookies and
+              website data stay on the device.
+            </dd>
+          </dl>
+          <a class="forward" href="/privacy/">
+            Read the privacy policy
+            <svg class="ico" aria-hidden="true" width="16" height="16">
+              <use href="/assets/icons.svg#arrow-right" />
+            </svg>
+          </a>
+        </div>
+        <figure id="blocking" class="shield" data-reveal>
+          <img
+            loading="lazy"
+            width="720"
+            height="1118"
+            src="/assets/shots/mac-site-privacy.webp"
+            alt="Site Privacy on Mac with Balanced blocking, link cleaning and HTTPS upgrades enabled"
+          />
+          <figcaption>
+            <a href="/features/#privacy">
+              Adjust blocking for one site
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-up-right" />
+              </svg>
+            </a>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="clean-links" class="section muted">
+        <div class="wrap sharing">
+          <div class="story" data-reveal>
+            <p class="path">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#link-2" />
+              </svg>
+              <span>oriv.dev/<b>#clean-links</b></span>
+            </p>
+            <h2>Share the article without the tracking tag.</h2>
+            <p class="lead">
+              Choose
+              <strong>Copy Link</strong>
+              and Oriv drops the campaign tag on your device. The article ID stays, so the link still opens the
+              same page.
+            </p>
+            <p>
+              Need the whole address? Use
+              <strong>Copy Original Link</strong>. Oriv already leaves recognised sign-in, checkout and password reset links alone.
+            </p>
+          </div>
+          <div class="share-demo" data-reveal>
+            <div class="address">
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#lock-keyhole" />
+              </svg>
+              <code>fieldnotes.example/read?<wbr />id=42<mark>&amp;utm_source=mail</mark></code>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#share" />
+              </svg>
+            </div>
+            <div class="sheet">
+              <fieldset class="share-options">
+                <legend>Preview a copy action</legend>
+                <label>
+                  <input type="radio" name="copy" value="clean" checked />
+                  <svg class="ico" aria-hidden="true" width="16" height="16">
+                    <use href="/assets/icons.svg#link-2" />
+                  </svg>
+                  Copy Link
+                </label>
+                <label>
+                  <input type="radio" name="copy" value="original" />
                   <svg class="ico" aria-hidden="true" width="16" height="16">
                     <use href="/assets/icons.svg#clipboard-check" />
                   </svg>
-                  Copied link
-                </span>
-                <code>https://fieldnotes.example/read?<wbr />id=42</code>
+                  Copy Original Link
+                </label>
+              </fieldset>
+              <div class="result">
+                <b>What you’d paste</b>
+                <output>https://fieldnotes.example/read?<wbr />id=42</output>
               </div>
             </div>
-            <ol class="steps">
-              <li class="blue">
-                <b>Choose Copy Link</b>
-                <p>The address includes an article ID and a campaign tag.</p>
-              </li>
-              <li class="amber">
-                <b>Oriv spots the tag</b>
-                <p>
-                  It recognises
-                  <code>utm_source</code>
-                  locally, without contacting the site.
-                </p>
-              </li>
-              <li class="teal">
-                <b>The article ID stays</b>
-                <p>
-                  Oriv drops the tag and keeps
-                  <code>id=42</code>
-                  in the address.
-                </p>
-              </li>
-              <li class="green">
-                <b>Paste the link</b>
-                <p>The person you send it to can open the same article.</p>
-              </li>
-            </ol>
           </div>
-          <p class="notice">
-            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#info" /></svg>
-            <span>
-              Need every character? Choose
-              <strong>Copy Original Link</strong>. Oriv already leaves recognised sign-in, checkout and password reset links alone.
-            </span>
-          </p>
         </div>
       </section>
       <section id="features" class="section">
         <div class="wrap" id="browsing">
           <div class="section-head" data-reveal>
-            <p class="eyebrow">
+            <p class="path">
               <svg class="ico" aria-hidden="true" width="16" height="16">
                 <use href="/assets/icons.svg#panels-top-left" />
               </svg>
-              Oriv on Mac
+              <span>oriv.dev/<b>#features</b></span>
             </p>
-            <h2>A closer look at the browser</h2>
+            <h2>Finding tabs and opening links on Mac</h2>
           </div>
           <div class="tool-grid" data-reveal>
             <a class="card tool" id="address" href="/features/#shortcuts">
@@ -386,7 +370,7 @@
               <p>
                 Press
                 <kbd>⌘T</kbd>
-                to search tabs, bookmarks and history. Suggestions come from this device.
+                to search tabs, bookmarks and history. You can also reopen up to 200 archived tabs on this Mac.
               </p>
             </a>
             <a class="card tool" id="private" href="/features/#privacy">
@@ -394,7 +378,7 @@
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#glasses" />
                 </svg>
-                Open a private window
+                Open links privately
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#arrow-up-right" />
                 </svg>
@@ -413,27 +397,6 @@
                 sign in.
               </p>
             </a>
-            <a class="card tool" id="blocking" href="/features/#privacy">
-              <h3>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#shield-check" />
-                </svg>
-                Change one site’s settings
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#arrow-up-right" />
-                </svg>
-              </h3>
-              <div class="crop">
-                <img
-                  loading="lazy"
-                  width="720"
-                  height="1118"
-                  src="/assets/shots/mac-site-privacy.webp"
-                  alt="Site Privacy controls with Balanced blocking selected"
-                />
-              </div>
-              <p>If a page breaks, adjust blocking for that site. Keep your usual settings everywhere else.</p>
-            </a>
           </div>
           <div class="more-actions">
             <a class="btn" href="/features/">
@@ -446,101 +409,93 @@
         </div>
       </section>
       <section id="passwords" class="section muted">
-        <div class="wrap">
-          <div class="section-head" data-reveal>
-            <p class="eyebrow">
+        <div class="wrap vault" data-reveal>
+          <div class="story">
+            <p class="path">
               <svg class="ico" aria-hidden="true" width="16" height="16">
                 <use href="/assets/icons.svg#key-round" />
               </svg>
-              Oriv Passwords
+              <span>oriv.dev/<b>#passwords</b></span>
             </p>
-            <h2>Keep using Apple Passwords or bring your logins over</h2>
-            <p>Apple Passwords AutoFill keeps working either way. Oriv Passwords is in beta and off by default.</p>
-          </div>
-          <div class="directory" data-reveal>
-            <a class="card highlight" href="/passwords/">
-              <span class="well">
-                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#vault" /></svg>
-              </span>
-              <h3>Your vault on your devices</h3>
-              <p>
-                Oriv encrypts logins, notes, verification codes and passkeys on your device. With iCloud, encrypted
-                items sync through your private database. There’s no Oriv server.
-              </p>
-              <span class="forward">
+            <div class="line">
+              <h2>Oriv Passwords</h2>
+              <a class="forward" href="/passwords/">
                 Read the Passwords guide
                 <svg class="ico" aria-hidden="true" width="16" height="16">
                   <use href="/assets/icons.svg#arrow-right" />
                 </svg>
-              </span>
-            </a>
-            <nav class="card modules" aria-label="Oriv Passwords topics">
-              <a class="row blue" href="/passwords/#import">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#arrow-right-left" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Move logins</b>
-                  <small>Transfer without a file</small>
-                </span>
               </a>
-              <a class="row berry" href="/passwords/#vault">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#fingerprint-pattern" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Unlock the vault</b>
-                  <small>Touch ID or Face ID</small>
-                </span>
-              </a>
-              <a class="row teal" href="/passwords/#autofill">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#key-round" />
-                  </svg>
-                </span>
-                <span>
-                  <b>AutoFill</b>
-                  <small>Logins and passkeys</small>
-                </span>
-              </a>
-              <a class="row amber" href="/passwords/#everyday">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#timer" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Verification codes</b>
-                  <small>Fill a sign-in code</small>
-                </span>
-              </a>
-              <a class="row green" href="/passwords/#vault">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16">
-                    <use href="/assets/icons.svg#trash-2" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Recently Deleted</b>
-                  <small>Recover within 30 days</small>
-                </span>
-              </a>
-              <a class="row purple" href="/passwords/#agents">
-                <span class="well">
-                  <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#bot" /></svg>
-                </span>
-                <span>
-                  <b>AI agents on Mac</b>
-                  <small>Approve each site</small>
-                </span>
-              </a>
-            </nav>
+            </div>
+            <p class="lead">Keep using Apple Passwords or bring your logins over. AutoFill works either way.</p>
           </div>
+          <nav class="vault-links card" aria-label="Oriv Passwords topics">
+            <a href="/passwords/#vault">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#key-round" />
+              </svg>
+              <b>Oriv Passwords</b>
+              <span>Oriv encrypts your vault on your device.</span>
+              <strong>Beta · Off by default</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#import">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#arrow-right-left" />
+              </svg>
+              <b>Apple Passwords</b>
+              <span>Transfer logins without creating a file.</span>
+              <strong>Direct transfer</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#fingerprint-pattern" />
+              </svg>
+              <b>Unlock</b>
+              <span>Confirm it’s you before opening your vault.</span>
+              <strong>Touch ID or Face ID</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#clipboard-check" />
+              </svg>
+              <b>Clipboard</b>
+              <span>Copied passwords clear automatically.</span>
+              <strong>After 90 seconds</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#everyday">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#history" />
+              </svg>
+              <b>Password History</b>
+              <span>Look up a password you’ve replaced.</span>
+              <strong>Last 20 passwords</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+            <a href="/passwords/#vault">
+              <svg class="ico" aria-hidden="true" width="18" height="18">
+                <use href="/assets/icons.svg#cloud" />
+              </svg>
+              <b>iCloud sync</b>
+              <span>Encrypted items sync through your private database.</span>
+              <strong>Optional</strong>
+              <svg class="ico" aria-hidden="true" width="16" height="16">
+                <use href="/assets/icons.svg#arrow-right" />
+              </svg>
+            </a>
+          </nav>
         </div>
       </section>
       <section class="section wrap phone" id="iphone">
@@ -565,17 +520,17 @@
           />
         </div>
         <div id="sync">
-          <p class="eyebrow">
+          <p class="path">
             <svg class="ico" aria-hidden="true" width="16" height="16">
               <use href="/assets/icons.svg#smartphone" />
             </svg>
-            Oriv on iPhone
+            <span>oriv.dev/<b>#iphone</b></span>
           </p>
-          <h2>TestFlight first, then the App Store</h2>
-          <p class="lead">Oriv for iOS 26 and later isn’t available on the App Store yet.</p>
+          <h2>Pick up the same page on iPhone.</h2>
+          <p class="lead">Oriv for iOS 26 and later is coming to TestFlight first, then the App Store.</p>
           <p>
-            With Handoff, you can pick up a page from your Mac in the same profile on iPhone. It opens in a new tab,
-            leaving the page you were on in place.
+            With Handoff, you can pick up a page from your Mac in the same profile on iPhone. It opens in a new
+            tab, leaving the page you were on in place.
           </p>
           <a class="forward" href="/features/#continuity">
             How Continuity works
@@ -583,62 +538,6 @@
               <use href="/assets/icons.svg#arrow-right" />
             </svg>
           </a>
-        </div>
-      </section>
-      <section id="privacy" class="section muted">
-        <div class="wrap">
-          <div class="section-head" data-reveal>
-            <p class="eyebrow">
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#shield-check" />
-              </svg>
-              Privacy
-            </p>
-            <h2>What leaves your device?</h2>
-            <p>Oriv has no analytics, telemetry or built-in crash reporter.</p>
-          </div>
-          <div class="data-grid" data-reveal>
-            <div class="card">
-              <h3>
-                <svg class="ico" aria-hidden="true" width="16" height="16">
-                  <use href="/assets/icons.svg#hard-drive" />
-                </svg>
-                Stays on your device
-              </h3>
-              <p>
-                Address suggestions come from local tabs, bookmarks and history. Nothing goes to a search engine while
-                you type. Cookies and website data never sync.
-              </p>
-            </div>
-            <div class="card">
-              <h3>
-                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#send" /></svg>
-                When you browse
-              </h3>
-              <p>
-                Your chosen search engine receives the search you submit. Sites you open see your IP address. On Mac,
-                automatic updates contact oriv.dev and GitHub.
-              </p>
-            </div>
-            <div class="card">
-              <h3>
-                <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#cloud" /></svg>
-                When you turn on sync
-              </h3>
-              <p>
-                Tabs, bookmarks, history and profile settings sync through your private iCloud database. Passwords have
-                their own separate opt-in.
-              </p>
-            </div>
-          </div>
-          <div class="more-actions">
-            <a class="forward" href="/privacy/">
-              Read the full privacy policy
-              <svg class="ico" aria-hidden="true" width="16" height="16">
-                <use href="/assets/icons.svg#arrow-right" />
-              </svg>
-            </a>
-          </div>
         </div>
       </section>
       <div class="section wrap help">
@@ -757,6 +656,101 @@
         </div>
       </section>
     </main>
+    <dialog id="command" aria-label="Jump to a section">
+      <div class="command-bar">
+        <svg class="ico" aria-hidden="true" width="18" height="18"><use href="/assets/icons.svg#search" /></svg>
+        <input
+          type="search"
+          aria-label="Find a section"
+          placeholder="Find a section"
+          autocomplete="off"
+          autofocus
+        />
+        <form method="dialog">
+          <button aria-label="Close">
+            <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#x" /></svg>
+          </button>
+        </form>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#profiles">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#headphones" />
+          </svg>
+          Browser profiles
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#privacy">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#shield-check" />
+          </svg>
+          Privacy
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#clean-links">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#link-2" /></svg>
+          Clean links
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#features">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#panels-top-left" />
+          </svg>
+          Browser features
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#passwords">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#key-round" />
+          </svg>
+          Oriv Passwords
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#iphone">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#smartphone" />
+          </svg>
+          Oriv on iPhone
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#faq">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#info" /></svg>
+          Common questions
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#releases">
+          <svg class="ico" aria-hidden="true" width="16" height="16"><use href="/assets/icons.svg#history" /></svg>
+          What’s new
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+        <a href="#download">
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#download" />
+          </svg>
+          Download for Mac
+          <svg class="ico" aria-hidden="true" width="16" height="16">
+            <use href="/assets/icons.svg#arrow-right" />
+          </svg>
+        </a>
+      </nav>
+      <p role="status"></p>
+    </dialog>
     <dialog id="viewer" aria-labelledby="viewer-title">
       <div class="line">
         <h2 id="viewer-title">Oriv on Mac</h2>

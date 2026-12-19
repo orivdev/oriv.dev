@@ -84,7 +84,7 @@ document.querySelectorAll("[data-download]").forEach((button) => {
 });
 
 function profilePreview() {
-  const controls = document.querySelector(".segments");
+  const controls = document.querySelector(".profile-picker");
   const shot = document.querySelector("#hero-shot");
   const link = shot.parentElement;
   const caption = document.querySelector("figcaption span");
@@ -95,19 +95,20 @@ function profilePreview() {
     button.addEventListener("click", () => {
       buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
       const name = button.textContent.trim();
-      const { shot: file, caption: title } = button.dataset;
+      const { shot: file, caption: title, tabs } = button.dataset;
+      controls.closest("figure").dataset.profile = file;
       const path = "/assets/shots/mac-" + file;
       shot.srcset = path + "-1080.webp 1080w, " + path + ".webp 2880w";
       link.href = shot.src = path + ".webp";
-      shot.alt = `Oriv on Mac, ${name} profile with ${title} open and tabs in the sidebar`;
+      shot.alt = `Oriv on Mac, ${name} profile with ${title} open alongside ${tabs}`;
       const label = document.createElement("b");
       label.textContent = name;
       caption.replaceChildren(label, " · " + title);
     });
     button.addEventListener("keydown", (event) => {
-      if (!["ArrowRight", "ArrowLeft"].includes(event.key)) return;
+      if (!["ArrowRight", "ArrowLeft", "ArrowUp", "ArrowDown"].includes(event.key)) return;
       event.preventDefault();
-      const step = event.key === "ArrowRight" ? 1 : -1;
+      const step = event.key === "ArrowRight" || event.key === "ArrowDown" ? 1 : -1;
       const target = buttons[(index + step + buttons.length) % buttons.length];
       target.focus();
       target.click();
@@ -128,14 +129,77 @@ function profilePreview() {
     showPreview();
   });
 }
-if (document.querySelector("#hero-shot")) profilePreview();
+function sectionFinder() {
+  const trigger = document.querySelector("#jump");
+  const command = document.querySelector("#command");
+  const input = command.querySelector("input");
+  const links = [...command.querySelectorAll("a")];
+  const status = command.querySelector('[role="status"]');
+  const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+  if (!mac) trigger.querySelector("kbd").textContent = "Ctrl K";
 
-// Keep keyboard navigation within either modal, including the one loaded by the guides.
+  function filter() {
+    const query = input.value.toLowerCase().trim();
+    for (const link of links) {
+      link.hidden = ![link.textContent, link.hash].some((value) => value.toLowerCase().includes(query));
+    }
+    status.textContent = links.every((link) => link.hidden) ? "No matching section. Try “privacy”." : "";
+  }
+  function open() {
+    input.value = "";
+    filter();
+    command.showModal();
+  }
+  trigger.addEventListener("click", open);
+  document.addEventListener("keydown", (event) => {
+    if (event.key.toLowerCase() !== "k" || !(mac ? event.metaKey : event.ctrlKey)) return;
+    if (event.altKey || event.shiftKey || document.querySelector("dialog[open]")) return;
+    event.preventDefault();
+    open();
+  });
+  input.addEventListener("input", filter);
+  command.addEventListener("keydown", (event) => {
+    if (event.isComposing) return;
+    const matches = links.filter((link) => !link.hidden);
+    if (event.key === "Enter" && event.target === input) {
+      event.preventDefault();
+      matches[0]?.click();
+    }
+    if (!["ArrowUp", "ArrowDown"].includes(event.key)) return;
+    event.preventDefault();
+    const items = [input, ...matches];
+    const step = event.key === "ArrowDown" ? 1 : -1;
+    items[(items.indexOf(event.target) + step + items.length) % items.length].focus();
+  });
+  for (const link of links) {
+    link.addEventListener("click", () => command.close());
+  }
+}
+
+function copyPreview() {
+  const options = document.querySelector(".share-options");
+  const output = document.querySelector(".result output");
+  const clean = output.textContent;
+  const tag = document.querySelector(".address mark").textContent;
+  function update() {
+    output.textContent = clean + (options.querySelector(":checked").value === "original" ? tag : "");
+  }
+  options.addEventListener("change", update);
+  update();
+}
+
+if (document.querySelector("#hero-shot")) {
+  profilePreview();
+  sectionFinder();
+  copyPreview();
+}
+
+// Keep keyboard navigation within the current dialog, including the one loaded by the guides.
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Tab") return;
   const modal = document.querySelector("dialog[open]");
   if (!modal) return;
-  const stops = modal.querySelectorAll("button, a[href], [tabindex='0']");
+  const stops = modal.querySelectorAll("button, a[href]:not([hidden]), input, [tabindex='0']");
   const first = stops[0],
     last = stops[stops.length - 1];
   if ((event.shiftKey && event.target === first) || (!event.shiftKey && event.target === last)) {
@@ -157,35 +221,18 @@ document.addEventListener("click", (event) => {
   }
 });
 
-// Animate once on entry. The authored value reserves its width throughout.
+// Reveal each section once. Leave content visible if scripting or motion is off.
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-function onceVisible(selector, threshold, enter) {
+if (!reduced.matches && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
-        if (entry.intersectionRatio < threshold) continue;
+        if (entry.intersectionRatio < 0.15) continue;
         observer.unobserve(entry.target);
-        if (!reduced.matches) enter(entry.target);
+        if (!reduced.matches) entry.target.classList.add("arrive");
       }
     },
-    { threshold },
+    { threshold: 0.15 },
   );
-  document.querySelectorAll(selector).forEach((node) => observer.observe(node));
-}
-if (!reduced.matches && "IntersectionObserver" in window) {
-  onceVisible("[data-reveal]", 0.15, (node) => node.classList.add("arrive"));
-  onceVisible(".count", 0.2, (node) => {
-    const start = performance.now();
-    const final = Number(node.textContent);
-    function tick(now) {
-      const t = Math.max(0, (now - start) / 900);
-      if (t >= 1 || reduced.matches) {
-        delete node.dataset.frame;
-        return;
-      }
-      node.dataset.frame = Math.round(final * (1 - (1 - t) ** 3));
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  });
+  document.querySelectorAll("[data-reveal]").forEach((node) => observer.observe(node));
 }

@@ -12,9 +12,9 @@ function updateThemeControl() {
         ? "M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
         : "M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z",
     );
-  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root)
-    .getPropertyValue("--oriv-bg-canvas")
-    .trim();
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(
+    document.body,
+  ).backgroundColor;
 }
 themeToggle.addEventListener("click", () => {
   root.dataset.theme = getComputedStyle(root).colorScheme === "dark" ? "light" : "dark";
@@ -48,112 +48,43 @@ document.addEventListener("click", (event) => {
 document.addEventListener("focusin", (event) => {
   if (!menu.contains(event.target) && !menuToggle.contains(event.target)) setMenu(false);
 });
-matchMedia("(min-width: 64rem)").addEventListener("change", () => setMenu(false));
+matchMedia("(min-width: 54rem)").addEventListener("change", () => setMenu(false));
 
-const motion = document.querySelector("#motion-toggle");
-motion?.addEventListener("click", () => {
-  const pause = root.dataset.motion !== "paused";
-  root.dataset.motion = pause ? "paused" : "playing";
-  motion.setAttribute("aria-pressed", String(pause));
-  motion.textContent = pause ? "Play motion" : "Pause motion";
-});
-
-function switcher(selector, select) {
-  const buttons = [...document.querySelectorAll(selector)];
-  buttons.forEach((button, index) => {
-    button.addEventListener("click", () => {
-      buttons.forEach((item) => {
-        const active = item === button;
-        if (item.getAttribute("role") === "tab") {
-          item.setAttribute("aria-selected", String(active));
-          item.tabIndex = active ? 0 : -1;
-          document.getElementById(item.getAttribute("aria-controls")).hidden = !active;
-        } else {
-          item.setAttribute("aria-pressed", String(active));
-        }
-      });
-      select(button);
+const profileButtons = document.querySelectorAll(".profile-choice button");
+profileButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    profileButtons.forEach((option) => {
+      option.setAttribute("aria-pressed", String(option === button));
+      const panel = document.getElementById(option.getAttribute("aria-controls"));
+      panel.setAttribute("aria-hidden", String(option !== button));
     });
-    button.addEventListener("keydown", (event) => {
-      const vertical = button.hasAttribute("data-agent-step");
-      const next = {
-        ArrowLeft: index - 1,
-        ArrowRight: index + 1,
-        ArrowUp: vertical ? index - 1 : undefined,
-        ArrowDown: vertical ? index + 1 : undefined,
-        Home: 0,
-        End: buttons.length - 1,
-      }[event.key];
-      if (next === undefined) return;
-      event.preventDefault();
-      const target = buttons[(next + buttons.length) % buttons.length];
-      target.focus();
-      target.click();
-    });
-  });
-}
-switcher(".hero-showcase [data-shot]", (button) => {
-  const shot = document.querySelector("#hero-shot");
-  shot.src = "/assets/shots/" + button.dataset.shot;
-  shot.alt = "Oriv for Mac · " + button.textContent.trim() + " view";
-});
-
-const browsingCaptions = {
-  "panel-rail": "Collapse the floating glass sidebar to a slim favicon rail anytime.",
-  "panel-split": "Drag a sidebar tab onto a page edge to compare two pages side by side.",
-  "panel-cmd": "Press ⌘T to jump to open tabs, commands, or site search without opening a blank tab.",
-  "panel-hud": "Tap Control-Tab for your previous tab, or hold to browse recent tabs visually.",
-};
-switcher('#browsing [role="tab"]', (button) => {
-  document.querySelector("#stage-caption").textContent = browsingCaptions[button.getAttribute("aria-controls")];
-});
-// The previous home page linked directly to the command bar section.
-function showAddressPreview() {
-  if (location.hash === "#address") document.querySelector("#browsing #address")?.click();
-}
-window.addEventListener("hashchange", showAddressPreview);
-showAddressPreview();
-
-switcher("[data-agent-step]", (button) => {
-  document.querySelectorAll(".agent-flow > *").forEach((node, index) => {
-    node.classList.toggle("is-active", index + 1 === Number(button.dataset.agentStep));
+    document.querySelector("#profiles .subject").textContent =
+      button.getAttribute("aria-controls") === "work" ? "At the press" : "Two moorings";
   });
 });
 
-const lookStage = document.querySelector("#look-stage");
-const lookShot = document.querySelector("#look-shot");
-const lookLabel = document.querySelector("#look-label");
-function updateLook() {
-  const profile = document.querySelector('.profile-pill[aria-pressed="true"]');
-  const finish = document.querySelector('button[data-finish][aria-pressed="true"]');
-  const tint = document.querySelector('.swatch-btn[aria-pressed="true"]');
-  lookStage.style.setProperty("--tone", tint.style.getPropertyValue("--tone"));
-  lookStage.dataset.finish = finish.dataset.finish;
-  lookLabel.textContent = [profile.dataset.profile, finish.textContent, tint.title].join(" · ");
-}
-switcher(".profile-pill", (button) => {
-  lookShot.src = "/assets/shots/" + button.dataset.shot;
-  lookShot.alt = "Oriv for Mac " + button.dataset.profile + " profile window preview";
-  document.querySelectorAll(".swatch-btn").forEach((tint) => {
-    tint.setAttribute("aria-pressed", String(tint.title === button.dataset.toneName));
-  });
-  updateLook();
+// A local illustration only. No clipboard access or navigation.
+const clean = document.querySelector(".clean");
+clean?.addEventListener("click", () => {
+  const address = document.getElementById(clean.getAttribute("aria-controls"));
+  const tag = address.querySelector("span");
+  tag.hidden = !tag.hidden;
+  clean.parentElement.querySelector("strong").textContent = tag.hidden
+    ? "What you share"
+    : "In the address bar";
+  clean.textContent = tag.hidden ? "Show original" : "Clean this link";
 });
-switcher("button[data-finish]", updateLook);
-switcher(".swatch-btn", updateLook);
 
-const modeCopy = {
-  off: ["Blocking paused", "Ad and tracker blocking off · HTTPS and link cleaning are independent"],
-  balanced: ["Balanced protection", "Filters ads and trackers, including YouTube ads"],
-  strict: ["Strict protection", "Adds rules for first-party analytics and disguised trackers"],
-};
-switcher("button[data-mode]", (button) => {
-  const mode = button.dataset.mode;
-  document.querySelector("#shield-ring").dataset.mode = mode;
-  const [title, detail] = modeCopy[mode];
-  document.querySelector("#shield-title").textContent = title;
-  document.querySelector("#shield-sub").textContent = detail;
+// A deep link should reveal the answer even if the visitor collapsed it.
+function revealAnswer(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+}
+window.addEventListener("hashchange", () => revealAnswer(location.hash));
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener("click", () => revealAnswer(link.hash));
 });
+revealAnswer(location.hash);
 
 // The release script edits only the home page. Reuse its dialog on demand.
 let dialog = document.querySelector("#dl-modal");

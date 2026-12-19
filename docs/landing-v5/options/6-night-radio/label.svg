@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 300">
+ <defs><path id="rim" d="M24 152a126 126 0 1 1 252 0a126 126 0 1 1-252 0Z"/>
+ <clipPath id="circle"><circle cx="150" cy="150" r="109"/></clipPath></defs>
+ <circle cx="150" cy="150" r="150" fill="#fa6138"/>
+ <g fill="none" stroke="#35170e"><circle cx="150" cy="150" r="143"/><circle cx="150" cy="150" r="116"/></g>
+ <g clip-path="url(#circle)" stroke="#481809" stroke-width="3.4" fill="none"><path d="M-4 124 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 133 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 142 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 151 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 160 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 169 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 178 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 187 q45 -24 83 0t81 0t81 0t81 0"/><path d="M-4 196 q45 -24 83 0t81 0t81 0t81 0"/></g>
+ <circle cx="150" cy="150" r="27" fill="#fa6138"/><circle cx="150" cy="150" r="18" fill="#331a12"/><circle cx="150" cy="150" r="13" fill="#fa6138"/></svg>

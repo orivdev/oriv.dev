@@ -1,423 +1,52 @@
+@font-face {
+  font-family: Newsreader;
+  src: url("fonts/newsreader-latin.woff2") format("woff2");
+  font-display: optional;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/hanken-grotesk.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: optional;
+}
+
 :root {
-  --oriv-vignette-stage: #f4ece2;
-  --oriv-vignette-chrome: rgba(255, 253, 249, 0.92);
-  --oriv-vignette-glass: rgba(255, 250, 244, 0.78);
-  --oriv-vignette-pill: rgba(56, 22, 42, 0.065);
-  --oriv-vignette-bar: rgba(56, 22, 42, 0.12);
   color-scheme: light;
-
-  --oriv-bg-canvas: #fcf8f2;
-  --oriv-bg-subtle: #f5ede3;
-  --oriv-bg-surface: #fffdf9;
-  --oriv-bg-sunken: #ede2d5;
-  --oriv-bg-glass: rgba(252, 248, 242, 0.8);
-  --oriv-bg-glass-strong: rgba(255, 253, 249, 0.92);
-  --oriv-bg-backdrop: rgba(24, 12, 22, 0.56);
-
-  --oriv-ink-primary: #261520;
-  --oriv-ink-secondary: #594550;
-  --oriv-ink-tertiary: #65505c;
-  --oriv-ink-inverse: #fff9f2;
-
-  --oriv-accent: #7a2842;
-  --oriv-accent-hover: #5e1d32;
-  --oriv-accent-soft: #f6e4e9;
-  --oriv-accent-ink: #6b2139;
-  --oriv-accent-warm: #c96d4b;
-  --oriv-accent-warm-ink: #8e4123;
-
-  --oriv-private-bg: #f2e7fa;
-  --oriv-private-ink: #622885;
-  --oriv-private-border: rgba(98, 40, 133, 0.24);
-
-  --oriv-beta-bg: #fdf1dc;
-  --oriv-beta-ink: #7a4700;
-  --oriv-beta-border: rgba(122, 71, 0, 0.24);
-
-  --oriv-success-bg: #e3f3e8;
-  --oriv-success-ink: #1d6439;
-  --oriv-success-border: rgba(29, 100, 57, 0.24);
-
-  --oriv-info-bg: #e4f0fa;
-  --oriv-info-ink: #1c568c;
-  --oriv-info-border: rgba(28, 86, 140, 0.24);
-
-  --oriv-danger-bg: #fbe7e6;
-  --oriv-danger-ink: #a8241c;
-  --oriv-danger-border: rgba(168, 36, 28, 0.24);
-
-  --oriv-swatch-mulberry: #9e4b8e;
-  --oriv-swatch-ocean: #3f7ec2;
-  --oriv-swatch-fern: #3e8764;
-  --oriv-swatch-amber: #c18232;
-  --oriv-swatch-slate: #5d7491;
-
-  --oriv-spotlight-bg: #371929;
-  --oriv-spotlight-bg-end: #21101c;
-  --oriv-spotlight-ink: #fff6ec;
-  --oriv-spotlight-body: #ebd3d9;
-  --oriv-spotlight-accent: #ffd0b8;
-  --oriv-spotlight-border: rgba(255, 240, 224, 0.16);
-
-  --oriv-border-subtle: rgba(56, 22, 42, 0.09);
-  --oriv-border-default: rgba(56, 22, 42, 0.16);
-  --oriv-border-strong: rgba(56, 22, 42, 0.3);
-  --oriv-border-glass-top: rgba(255, 255, 255, 0.78);
-
-  --oriv-focus-ring: #1755a6;
-  --oriv-focus-offset-bg: var(--oriv-bg-canvas);
-
-  --oriv-hero-sky-top: #fdf8f0;
-  --oriv-hero-sky-mid: #fbebd8;
-  --oriv-hero-sky-horizon: #f6c5a2;
-  --oriv-hero-sun: #ffb578;
-  --oriv-hero-sun-halo: rgba(255, 211, 152, 0.62);
+  --serif: Newsreader, Georgia, serif;
+  --sans: "Hanken Grotesk", system-ui, sans-serif;
+  --paper: light-dark(#fdfcf8, #101d2c);
+  --ink: light-dark(#162c43, #f4f1e8);
+  --text: light-dark(#364b60, #cad6e3);
+  --muted: light-dark(#526579, #abbdd0);
+  --blue: light-dark(#1d4c79, #abd2fb);
+  --etch: light-dark(#234f78, #afcce7);
+  --wash: light-dark(#edf3f6, #1b3044);
+  --rule: light-dark(#cad3d7, #394d60);
+  --edge: light-dark(#6b8298, #8eabc5);
+  --focus: light-dark(#1263b4, #ffdb8d);
+  --work: light-dark(#775032, #f7c997);
+  --work-wash: light-dark(#f7eee2, #392d26);
+  --light: light-dark(#fdfcf8, #ffebbc);
+  --day: 0.63;
+  --night: 0;
+  --beam: 0;
+  --gap: clamp(3rem, 6vw, 5.5rem);
+  --gutter: clamp(1.25rem, 6vw, 5rem);
 }
-
-:root {
-  --oriv-font-display: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --oriv-font-sans:
-    -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", sans-serif;
-  --oriv-font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-
-  --oriv-text-xs: 0.75rem;
-  --oriv-text-sm: 0.875rem;
-  --oriv-text-base: 1rem;
-  --oriv-text-md: 1.125rem;
-  --oriv-text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
-  --oriv-text-h3: clamp(1.25rem, 1.6vw, 1.5rem);
-  --oriv-text-h2: clamp(2.125rem, 4.1vw, 3.375rem);
-  --oriv-text-hero: clamp(3.125rem, 6.6vw, 5.5rem);
-
-  --oriv-leading-none: 1;
-  --oriv-leading-display: 1.04;
-  --oriv-leading-snug: 1.22;
-  --oriv-leading-normal: 1.58;
-  --oriv-leading-relaxed: 1.68;
-
-  --oriv-tracking-hero: -0.042em;
-  --oriv-tracking-display: -0.032em;
-  --oriv-tracking-heading: -0.02em;
-  --oriv-tracking-normal: 0em;
-  --oriv-tracking-eyebrow: 0.11em;
-
-  --oriv-weight-regular: 400;
-  --oriv-weight-medium: 500;
-  --oriv-weight-semibold: 600;
-  --oriv-weight-bold: 700;
-
-  --oriv-measure-tight: 36ch;
-  --oriv-measure-lead: 54ch;
-  --oriv-measure-prose: 66ch;
+:root[data-theme="light"] {
+  color-scheme: light;
 }
-
-:root {
-  --oriv-space-1: 0.25rem;
-  --oriv-space-2: 0.5rem;
-  --oriv-space-3: 0.75rem;
-  --oriv-space-4: 1rem;
-  --oriv-space-5: 1.25rem;
-  --oriv-space-6: 1.5rem;
-  --oriv-space-8: 2rem;
-  --oriv-space-10: 2.5rem;
-  --oriv-space-12: 3rem;
-  --oriv-space-16: 4rem;
-  --oriv-space-20: 5rem;
-  --oriv-space-24: 6rem;
-
-  --oriv-gutter: clamp(1rem, 4vw, 3.5rem);
-  --oriv-section-y: clamp(4.25rem, 7.5vw, 7rem);
-  --oriv-grid-gap: clamp(1rem, 2vw, 1.5rem);
-  --oriv-container-sm: 48rem;
-  --oriv-container-md: 64rem;
-  --oriv-container-lg: 74rem;
-  --oriv-container-xl: 84rem;
-  --oriv-header-h: 4.25rem;
-}
-
-:root {
-  --oriv-radius-xs: 0.375rem;
-  --oriv-radius-sm: 0.5rem;
-  --oriv-radius-md: 0.75rem;
-  --oriv-radius-lg: 1rem;
-  --oriv-radius-xl: 1.5rem;
-  --oriv-radius-device: 2.25rem;
-  --oriv-radius-pill: 9999px;
-
-  --oriv-shadow-xs: 0 1px 2px rgba(42, 18, 32, 0.06);
-  --oriv-shadow-sm: 0 1px 3px rgba(42, 18, 32, 0.07), 0 6px 16px -4px rgba(42, 18, 32, 0.08);
-  --oriv-shadow-md: 0 4px 12px rgba(42, 18, 32, 0.08), 0 16px 36px -8px rgba(42, 18, 32, 0.14);
-  --oriv-shadow-window:
-    0 1px 2px rgba(42, 18, 32, 0.1), 0 14px 32px -6px rgba(42, 18, 32, 0.18),
-    0 36px 72px -18px rgba(42, 18, 32, 0.24);
-  --oriv-shadow-inset-glass: inset 0 1px 0 var(--oriv-border-glass-top);
-
-  --oriv-blur-nav: 18px;
-  --oriv-blur-panel: 24px;
-  --oriv-grain-opacity: 0.045;
-}
-
-:root {
-  --oriv-dur-fast: 140ms;
-  --oriv-dur-base: 220ms;
-  --oriv-dur-slow: 420ms;
-  --oriv-dur-ambient: 18s;
-
-  --oriv-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --oriv-ease-std: cubic-bezier(0.25, 0.1, 0.25, 1);
-}
-:root {
-  --oriv-icon-sm: 1rem;
-  --oriv-icon-md: 1.25rem;
-  --oriv-icon-lg: 1.5rem;
-  --mat-warm: linear-gradient(145deg, #f2d2be, #b56272);
-  --mat-cool: linear-gradient(145deg, #b5c8d4, #6f6a8e);
-  --sky-top: #fcf8f2;
-  --sky-mid: #fbead6;
-  --sky-low: #f4c3a0;
-  --celestial: #ffb87a;
-  --celestial-rim: #ffe6be;
-  --halo: #ffcf99;
-  --cloud: #fff7eb;
-  --star-op: 0;
-  --ridge-far: #e5a594;
-  --ridge-mid: #bc757b;
-  --ridge-near: #82465b;
-  --headland: #4e283d;
-  --fore-shore: #2d1626;
-  --mist: #fbe2ca;
-  --water-top: #efa691;
-  --water-mid: #b76677;
-  --water-deep: #5e2f47;
-  --water-glint: #fff0d4;
-  --sail-main: #fff7ea;
-  --sail-shade: #f2c5ae;
-  --sail-jib: #8f2e46;
-  --hull: #2c1524;
-  --beacon: #fff1c7;
-  --beacon-op: 0.35;
-  --bird: #7b4154;
-  --canvas-fade: #fcf8f2;
-}
-
 :root[data-theme="dark"] {
-  --oriv-vignette-stage: #19131e;
-  --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
-  --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
-  --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
-  --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
   color-scheme: dark;
-  --mat-warm: linear-gradient(145deg, #522938, #281523);
-  --mat-cool: linear-gradient(145deg, #273445, #211d33);
-  /* Applied inside @media (prefers-color-scheme: dark) :root:not([data-theme="light"])
-     and mirrored on :root[data-theme="dark"] */
-  --oriv-bg-canvas: #140f17;
-  --oriv-bg-subtle: #1c1520;
-  --oriv-bg-surface: #241b29;
-  --oriv-bg-sunken: #0e0a10;
-  --oriv-bg-glass: rgba(20, 15, 23, 0.8);
-  --oriv-bg-glass-strong: rgba(32, 23, 37, 0.94);
-  --oriv-bg-backdrop: rgba(8, 4, 11, 0.74);
-
-  --oriv-ink-primary: #f9f1e8;
-  --oriv-ink-secondary: #d3c2cc;
-  --oriv-ink-tertiary: #b5a2ae;
-  --oriv-ink-inverse: #290d18;
-
-  --oriv-accent: #f0a3b5;
-  --oriv-accent-hover: #f7bcc9;
-  --oriv-accent-soft: #3b202c;
-  --oriv-accent-ink: #f7bcc9;
-  --oriv-accent-warm: #e69f7b;
-  --oriv-accent-warm-ink: #eba884;
-
-  --oriv-private-bg: #2e203d;
-  --oriv-private-ink: #deb8fc;
-  --oriv-private-border: rgba(222, 184, 252, 0.28);
-
-  --oriv-beta-bg: #332514;
-  --oriv-beta-ink: #f5c67a;
-  --oriv-beta-border: rgba(245, 198, 122, 0.28);
-
-  --oriv-success-bg: #183022;
-  --oriv-success-ink: #8adba3;
-  --oriv-success-border: rgba(138, 219, 163, 0.28);
-
-  --oriv-info-bg: #18293d;
-  --oriv-info-ink: #94c9fa;
-  --oriv-info-border: rgba(148, 201, 250, 0.28);
-
-  --oriv-danger-bg: #3a1b1c;
-  --oriv-danger-ink: #ffa59b;
-  --oriv-danger-border: rgba(255, 165, 155, 0.28);
-
-  --oriv-swatch-mulberry: #c87cc0;
-  --oriv-swatch-ocean: #6ca9ec;
-  --oriv-swatch-fern: #6bc097;
-  --oriv-swatch-amber: #e0a85b;
-  --oriv-swatch-slate: #8ca6c7;
-
-  --oriv-spotlight-bg: #2c1524;
-  --oriv-spotlight-bg-end: #1a0d18;
-  --oriv-spotlight-ink: #fff6ec;
-  --oriv-spotlight-body: #ebd3d9;
-  --oriv-spotlight-accent: #ffd0b8;
-  --oriv-spotlight-border: rgba(255, 224, 234, 0.18);
-
-  --oriv-border-subtle: rgba(255, 232, 240, 0.09);
-  --oriv-border-default: rgba(255, 232, 240, 0.16);
-  --oriv-border-strong: rgba(255, 232, 240, 0.3);
-  --oriv-border-glass-top: rgba(255, 240, 246, 0.16);
-
-  --oriv-focus-ring: #7ccbff;
-  --oriv-focus-offset-bg: var(--oriv-bg-canvas);
-
-  --oriv-hero-sky-top: #140e1a;
-  --oriv-hero-sky-mid: #25162b;
-  --oriv-hero-sky-horizon: #6d3856;
-  --oriv-hero-sun: #fce6c2;
-  --oriv-hero-sun-halo: rgba(218, 146, 156, 0.38);
-  --oriv-shadow-xs: 0 1px 2px rgba(6, 2, 10, 0.35);
-  --oriv-shadow-sm: 0 4px 14px rgba(6, 2, 10, 0.42);
-  --oriv-shadow-md: 0 14px 36px rgba(6, 2, 10, 0.58);
-  --oriv-shadow-window: 0 24px 64px -10px rgba(4, 1, 8, 0.78), 0 0 0 1px rgba(255, 232, 240, 0.14);
-  --oriv-grain-opacity: 0.035;
-  --sky-top: #140f17;
-  --sky-mid: #24162b;
-  --sky-low: #693554;
-  --celestial: #fbe9c8;
-  --celestial-rim: #fff6e5;
-  --halo: #c7798e;
-  --cloud: #59344e;
-  --star-op: 0.82;
-  --ridge-far: #5b324e;
-  --ridge-mid: #44243e;
-  --ridge-near: #311a30;
-  --headland: #221224;
-  --fore-shore: #140b17;
-  --mist: #613452;
-  --water-top: #613350;
-  --water-mid: #381d34;
-  --water-deep: #1b0f1e;
-  --water-glint: #fce4c4;
-  --sail-main: #f2dec8;
-  --sail-shade: #be9498;
-  --sail-jib: #b84962;
-  --hull: #130a16;
-  --beacon: #ffe1a8;
-  --beacon-op: 0.92;
-  --bird: #9e687e;
-  --canvas-fade: #140f17;
+  --day: 0;
+  --night: 1;
+  --beam: 0.42;
 }
-
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --oriv-vignette-stage: #19131e;
-    --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
-    --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
-    --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
-    --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
+  :root:not([data-theme]) {
     color-scheme: dark;
-    --mat-warm: linear-gradient(145deg, #522938, #281523);
-    --mat-cool: linear-gradient(145deg, #273445, #211d33);
-    /* Applied inside @media (prefers-color-scheme: dark) :root:not([data-theme="light"])
-       and mirrored on :root[data-theme="dark"] */
-    --oriv-bg-canvas: #140f17;
-    --oriv-bg-subtle: #1c1520;
-    --oriv-bg-surface: #241b29;
-    --oriv-bg-sunken: #0e0a10;
-    --oriv-bg-glass: rgba(20, 15, 23, 0.8);
-    --oriv-bg-glass-strong: rgba(32, 23, 37, 0.94);
-    --oriv-bg-backdrop: rgba(8, 4, 11, 0.74);
-
-    --oriv-ink-primary: #f9f1e8;
-    --oriv-ink-secondary: #d3c2cc;
-    --oriv-ink-tertiary: #b5a2ae;
-    --oriv-ink-inverse: #290d18;
-
-    --oriv-accent: #f0a3b5;
-    --oriv-accent-hover: #f7bcc9;
-    --oriv-accent-soft: #3b202c;
-    --oriv-accent-ink: #f7bcc9;
-    --oriv-accent-warm: #e69f7b;
-    --oriv-accent-warm-ink: #eba884;
-
-    --oriv-private-bg: #2e203d;
-    --oriv-private-ink: #deb8fc;
-    --oriv-private-border: rgba(222, 184, 252, 0.28);
-
-    --oriv-beta-bg: #332514;
-    --oriv-beta-ink: #f5c67a;
-    --oriv-beta-border: rgba(245, 198, 122, 0.28);
-
-    --oriv-success-bg: #183022;
-    --oriv-success-ink: #8adba3;
-    --oriv-success-border: rgba(138, 219, 163, 0.28);
-
-    --oriv-info-bg: #18293d;
-    --oriv-info-ink: #94c9fa;
-    --oriv-info-border: rgba(148, 201, 250, 0.28);
-
-    --oriv-danger-bg: #3a1b1c;
-    --oriv-danger-ink: #ffa59b;
-    --oriv-danger-border: rgba(255, 165, 155, 0.28);
-
-    --oriv-swatch-mulberry: #c87cc0;
-    --oriv-swatch-ocean: #6ca9ec;
-    --oriv-swatch-fern: #6bc097;
-    --oriv-swatch-amber: #e0a85b;
-    --oriv-swatch-slate: #8ca6c7;
-
-    --oriv-spotlight-bg: #2c1524;
-    --oriv-spotlight-bg-end: #1a0d18;
-    --oriv-spotlight-ink: #fff6ec;
-    --oriv-spotlight-body: #ebd3d9;
-    --oriv-spotlight-accent: #ffd0b8;
-    --oriv-spotlight-border: rgba(255, 224, 234, 0.18);
-
-    --oriv-border-subtle: rgba(255, 232, 240, 0.09);
-    --oriv-border-default: rgba(255, 232, 240, 0.16);
-    --oriv-border-strong: rgba(255, 232, 240, 0.3);
-    --oriv-border-glass-top: rgba(255, 240, 246, 0.16);
-
-    --oriv-focus-ring: #7ccbff;
-    --oriv-focus-offset-bg: var(--oriv-bg-canvas);
-
-    --oriv-hero-sky-top: #140e1a;
-    --oriv-hero-sky-mid: #25162b;
-    --oriv-hero-sky-horizon: #6d3856;
-    --oriv-hero-sun: #fce6c2;
-    --oriv-hero-sun-halo: rgba(218, 146, 156, 0.38);
-    --oriv-shadow-xs: 0 1px 2px rgba(6, 2, 10, 0.35);
-    --oriv-shadow-sm: 0 4px 14px rgba(6, 2, 10, 0.42);
-    --oriv-shadow-md: 0 14px 36px rgba(6, 2, 10, 0.58);
-    --oriv-shadow-window: 0 24px 64px -10px rgba(4, 1, 8, 0.78), 0 0 0 1px rgba(255, 232, 240, 0.14);
-    --oriv-grain-opacity: 0.035;
-    --sky-top: #140f17;
-    --sky-mid: #24162b;
-    --sky-low: #693554;
-    --celestial: #fbe9c8;
-    --celestial-rim: #fff6e5;
-    --halo: #c7798e;
-    --cloud: #59344e;
-    --star-op: 0.82;
-    --ridge-far: #5b324e;
-    --ridge-mid: #44243e;
-    --ridge-near: #311a30;
-    --headland: #221224;
-    --fore-shore: #140b17;
-    --mist: #613452;
-    --water-top: #613350;
-    --water-mid: #381d34;
-    --water-deep: #1b0f1e;
-    --water-glint: #fce4c4;
-    --sail-main: #f2dec8;
-    --sail-shade: #be9498;
-    --sail-jib: #b84962;
-    --hull: #130a16;
-    --beacon: #ffe1a8;
-    --beacon-op: 0.92;
-    --bird: #9e687e;
-    --canvas-fade: #140f17;
+    --day: 0;
+    --night: 1;
+    --beam: 0.42;
   }
 }

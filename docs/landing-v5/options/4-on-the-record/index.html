@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>On the record · Oriv browser</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="page.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="#top"><img alt="" src="mark.svg" />Oriv</a><span>Open-source web browser</span>
+      <nav><a href="#type">Search ↓</a><a href="#sync">Sync ↓</a></nav>
+    </header>
+    <main id="main">
+      <div class="poster">
+        <h1><span>No telemetry.</span> <span>No Oriv account.</span> <span>Local suggestions.</span></h1>
+        <div class="notes">
+          <div><strong>Oriv Browser for Mac</strong><br />Public beta</div>
+          <div><strong>Oriv for iPhone</strong><br />TestFlight planned</div>
+          <p>Oriv’s developer receives nothing about what you browse, search or save.</p>
+        </div>
+      </div>
+      <section id="type">
+        <div class="topic">
+          <span>01 / Search</span>
+          <h2>Who sees<br />you type?</h2>
+        </div>
+        <div class="answer">
+          <div>
+            <h3>Before Return</h3>
+            <p>
+              Oriv looks through your tabs, bookmarks and history on your device. Nothing goes to a remote
+              suggestion service.
+            </p>
+          </div>
+          <div>
+            <h3>After Return</h3>
+            <p>
+              Submit your search and it goes to the search engine you chose. Sites you open can see your IP
+              address.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="sync">
+        <div class="topic">
+          <span>02 / Sync</span>
+          <h2>What goes<br />to iCloud?</h2>
+          <div role="group" aria-label="Try the browser sync setting">
+            <button aria-pressed="true">Sync off</button><button aria-pressed="false">Sync on</button>
+          </div>
+        </div>
+        <div class="answer">
+          <div aria-live="polite">
+            <h3>On this device</h3>
+            <p>
+              Your regular tabs, bookmarks, history and profile settings stay here. Cookies and website data
+              stay on this device even if you turn on sync.
+            </p>
+          </div>
+          <div>
+            <h3>Oriv Passwords</h3>
+            <p>
+              The vault has its own switch. It’s in beta and off by default. Saved items are encrypted on your
+              device before they sync through iCloud.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

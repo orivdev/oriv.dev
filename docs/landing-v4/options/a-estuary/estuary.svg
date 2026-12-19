@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 198" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V4" stroke-width="1.7"/>
+    </pattern>
+    <g id="rush">
+      <path d="M0 0Q3-50-15-86M0 0Q-4-33-28-52M1 0Q2-54 13-65M-1-3Q-11-37-25-44M3-2Q8-27 23-38"/>
+      <path fill="#000" d="M1 0Q5-30 25-50Q9-29 1 0M0 0Q-12-22-23-25Q-8-19 0 0M-15-83q-10-21-5-21q3 0 7 20Z"/>
+    </g>
+    <path id="gull" d="M0 0Q9-2 14 6Q17-4 28-6Q18-2 14 8Q8 2 0 0Z" fill="#000" stroke-width=".6"/>
+  </defs>
+  <!-- The far bank -->
+  <g opacity=".62" stroke-width="1.05">
+    <path d="M189 115l16-3 7 1 14-3 8 1 16-4 12 1 12-4 13 2 7-1 26 6 24-1m-119 6h44m8-2h35m-54-2h17m6-2h15M144 119h108m39-2h56m54-5 16-9 10-2 7 2 6-4 11 1 11-2 15 4"/>
+    <path d="M296 65q6-3 15-2q4-6 13-4q12-7 26-1m-62 10h35m8-1h8M199 81h23m-14-4q6-3 11-2q5-6 14-2q6-1 13 2" />
+  </g>
+  <use href="#gull" transform="translate(250 41) rotate(-8) scale(.92)"/>
+  <use href="#gull" transform="translate(286 28) rotate(16) scale(.55)"/>
+  <use href="#gull" transform="translate(228 50) rotate(12) scale(.48)"/>
+  <!-- Lighthouse and rocks -->
+  <g>
+    <path d="M359 93l4-41h15l4 40m-21-39-2-5h23l-2 5ZM364 48V38h13v10m-16-9 10-8 9 8Zm10-8v-5m-3 14v7m6-7v7"/>
+    <path d="M373 53h5l4 39h-9ZM360 49h21l-2 3h-17Zm3-11 8-7 8 7Z" fill="url(#hatch)"/>
+    <path d="M368 61v3m1 6v3m-2 17v-7h3v6" stroke-width="2"/>
+    <path d="M382 91V78l10-8 12 9v16m-21-17h20m-10-8 18 3 10 9-18-3m15 4v13m-17-24v-5h4v6m-18 12v2m6-1v3m15-6v9m5-8v9"/>
+    <path d="M306 122l9-8 10-2 9-10 8-2 9-7 10-1 8-4 9 2 15-1 20 7 15 1 10 8 12 4 5 5 16 2 8 7Z" fill="url(#hatch)"/>
+    <path d="M303 123l23-7 9-8 13-1 10-10 18-4 23 6 7 8 12-6 9 5 8-1m-98 15 14-8 12-1 20-13m-20 23 17-14 16-2m-8 15 19-9 14 1 9 6 20-2 7 4M327 113l-3 8m21-5-2 6m53-10-3 11m-11-9-7 6"/>
+    <path fill="#000" d="M289 125l12-4 16 3 19-4 21 3 16-5 21 4 6-4 20 4 13-1 19 1 8-2 24 4Z"/>
+  </g>
+  <!-- Sail and reflection -->
+  <path d="M256 134l1-42 1 42m-5-36q-4 15-25 34l25-3Zm7 6 16 26-16-1Z"/>
+  <path fill="url(#hatch)" d="M253 100q-4 15-25 32l25-3Z"/>
+  <path fill="#000" d="M223 134l59-1-10 6h-40Zm34-41-10 3 10 1Z"/>
+  <g stroke-width="1.05">
+    <path d="M173 126h68m-51 5h20m-7 6h16m-27 9h45m-25-4h64m-34 3h45m-52 3h34m-19 4h12m-19 5h10m1 7h21m-50 2h10m-41-5h23m-63 13h104m4-2h34m-78 9h55m13-3h22m-144 9h51m-85 2h31"/>
+    <path d="M285 132h22m15-3h97m9 0h30m-175 7h56m16-3h24m-38 5h18m8 0h53m-33-4h70m-163 9h99m14-1h29m-69 6h30m-9 5h17m-85-6h26m-49 4h39m6 4h29m-87 3h27m40 3h32m-75 4h45m-28 6h32"/>
+  </g>
+  <!-- Heron -->
+  <path d="M119 145l12-30m-7 31 11-29m5 1 4 34m1-34 3 34m-14 0h27m-49-6h17"/>
+  <path d="M74 131q18-42 56-61l12-7q-5-11 3-24 10-18 24-17l11 4 40 6-41 2q-7 7-17 4-13 11 0 28 24 28 5 46-6 8-29 9l-28 2Z"/>
+  <path d="M180 27l40 5-41-1m-38 32q13 9 13 20 3 10 10 14m-1-22Q135 42 163 35m-21 7q-1 7 3 13m11 13q6 6 10 17m1-3 6 12m-14-2 8 12m-16-8 6 12m1-5 1 8m8-12 1 9"/>
+  <path fill="#000" d="M178 27q-9-5-25 4-11 0-24 13 6-11 23-16 2-6 14-6 8 0 12 5Zm-23 4q-17 5-24 17 5-11 16-17Z"/>
+  <circle cx="171" cy="29.8" r="1.65" fill="#000"/>
+  <path d="M73 131q13-28 35-44 33-23 41 1 6 21-43 34Z" fill="url(#hatch)"/>
+  <path d="M74 131q24-9 45-26t23-19m-60 41q30-13 49-35m-14-1q13-12 22-10m-45 26 25-17m-35 30 38-25m-20 29q37-15 45-32m-22 24q14-5 18-12m-41 10 15-10m-19-8 14-11"/>
+  <path d="M87 126l-13 9 36-12 16-10Z" fill="#000"/>
+  <path d="M72 154h55m-26 4h70m-57 6h66m-34-15h41m-63 21h28m-18 6h38m-90 3h35m-7-38h43m-27-6h10m20 2h10"/>
+  <use href="#rush" transform="translate(64 164) scale(.92)"/>
+  <use href="#rush" transform="translate(44 166) scale(.65) rotate(-11)"/>
+  <use href="#rush" transform="translate(79 172) scale(-.45 .45)"/>
+  <path fill="url(#hatch)" d="M13 165q29-10 53-4l12 6q14-2 37 7l-81-4Z"/>
+  <path d="M13 162q17-7 31 2m-30-19q19 4 26 17m7 0q-6-13-20-20m22 21q-2-13-14-22m27 24q19-27 40-30m-22 32q7-10 20-12M41 175h50m-69-7h77M5 165h63m31 18h34" stroke-width="2"/>
+</svg>

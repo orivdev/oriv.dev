@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" stroke="#000" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<defs><pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0 0V5" stroke-width="1.5"/></pattern></defs>
+<g transform="rotate(-24 60 55)">
+<path d="M49 50Q41 52 31 37C19 18 0 37 15 50Q24 58 35 53l14 3 56 28q-2-10-12-14L52 49Z" fill="url(#lines)"/>
+<path d="M43 63 27 67C11 62 1 84 19 87q13 3 19-13l20-14 47-26q-10-2-19 2L44 57Z" fill="url(#lines)"/>
+<path d="M53 57l49 24M59 52l42-17M40 50l-8-8q-9-15-15-5-5 12 12 13Zm-1 15L26 69q-15 2-10 11 8 10 18-7Z" />
+<circle cx="53" cy="55" r="3"/></g>
+</svg>

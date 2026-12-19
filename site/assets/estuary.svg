@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <!-- The same three cuts are used for rock, wood, sails and feathers. -->
+    <pattern id="hatch" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M1 0v3.6" stroke="white" stroke-width="1.25"/>
+    </pattern>
+    <mask id="hatch-cut" maskUnits="userSpaceOnUse" x="-220" y="-110" width="1100" height="410"><rect x="-220" y="-110" width="1100" height="410" stroke="none" fill="url(#hatch)"/></mask>
+    <pattern id="grain" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <path d="M1 0v3" stroke="white" stroke-width="1.2"/>
+    </pattern>
+    <mask id="grain-cut" maskUnits="userSpaceOnUse" x="-220" y="-110" width="1100" height="410"><rect x="-220" y="-110" width="1100" height="410" stroke="none" fill="url(#grain)"/></mask>
+    <pattern id="fine" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path d="M0 2h3" stroke="white" stroke-width=".9"/>
+    </pattern>
+    <mask id="fine-cut" maskUnits="userSpaceOnUse" x="-220" y="-110" width="1100" height="410"><rect x="-220" y="-110" width="1100" height="410" stroke="none" fill="url(#fine)"/></mask>
+    <linearGradient id="beam">
+      <stop stop-color="#fce6b2" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fce6b2"/>
+    </linearGradient>
+    <path id="gull" d="M0 0Q14-1 19 8Q25-4 41-5Q26-1 21 10L16 11Q14 4 0 0Z" fill="currentColor" stroke-width=".8"/>
+    <g id="rush">
+      <path d="M0 0Q2-65-23-114M1 0Q5-48 26-81M-1-4Q-8-50-30-66"/>
+      <path fill="currentColor" stroke-width=".8" d="M-22-106q-14-25-10-26t13 25ZM21-74q9-19 12-18t-10 20ZM2-2Q-3-44 6-85Q2-15 2-2M-1 0Q-14-46-39-57Q-17-43-1 0M3 0Q11-48 39-59Q14-41 3 0M-2 0Q-36-37-52-31Q-38-40-2-4Z"/>
+      <path d="M-3-1Q-9-49-20-64M4 0Q25-39 46-36M-1-5Q-11-18-25-21M2-9Q5-60-5-76" stroke-width="1.15"/>
+    </g>
+    <g id="sedges" fill="currentColor" stroke-width=".8">
+      <path d="M0 0q-9-26-22-32Q-5-20 0-5q-1-18-15-39Q-1-32 2-3q7-32 23-37Q10-30 4-4q18-20 31-18Q15-18 6 1ZM2-4q-3-33 9-54Q4-41 2-4Z"/>
+      <path d="M-23-8q10-2 20 9M-8-44q9 18 10 31m3 10q14-26 33-24" fill="none" stroke-width="1.4"/>
+    </g>
+    <g id="skiff">
+      <path fill="var(--paper)" d="M-53 1L53-1Q44 8 35 11H-39Z"/>
+      <path d="M-49 4Q4 8 50 1L35 11H-39Z" fill="currentColor"/>
+      <path d="M-42 5Q-11 10 32 5" stroke="var(--paper)" stroke-width="1.15"/>
+      <path d="M-47 1 9-83 46-2M9 0V-88" stroke-width="1.25"/>
+      <path d="M4-74Q-8-47-43-8L3-11ZM14-64Q31-27 40-12L13-9Z" fill="var(--paper)"/>
+      <path d="M4-74Q-9-38-27-12L3-11ZM14-64Q24-32 40-12L13-9Z" fill="currentColor" mask="url(#hatch-cut)" stroke-width="1"/>
+      <path d="M4-74Q0-28-5-15m7-44-12 21m-23 21 24-3M14-63l4 49m-11 6-52 2m59-1 29-3" stroke-width="1"/>
+      <path d="M8-86q-9-2-21 5q11-2 21 1ZM-19-5H-3L1 0H-22Zm40 4v-4h7l5 4Z" fill="currentColor"/>
+      <path d="M-68 11h23m4 2h89m-106 3h55m5 1h33m6-4h29m-77 7h25m-63 0h19m-7 4h38m-14 4H0m-13 6h22M7 25l16 1" stroke-width="1.3"/>
+    </g>
+    <g id="headland">
+      <!-- Keeper's cottage and lantern room -->
+      <path d="M-10 0l-210-28 2 48Z" fill="url(#beam)" stroke="none" opacity="var(--beam)"/>
+      <path d="M-13-1l-205-26M-13 3l-176 15M16-1l107-23M15 4l72 10" stroke-width="1" opacity=".45"/>
+      <path d="M-12 15h24l8 84h-41Z" fill="var(--paper)" stroke-width="2"/>
+      <path d="M2 15h10l8 83H-3Q10 72 2 15Z" fill="currentColor" mask="url(#hatch-cut)" stroke="none"/>
+      <path d="M-12 15h24l2 20q-8 4-28 0Zm-4 44q14 5 32 0l2 17q-19 5-36 0Z" fill="currentColor" mask="url(#grain-cut)"/>
+      <path d="M11 22l6 69m-9-74 2 18m-24 28q16 4 30-1M-12 31q7 3 13 2" stroke-width="1"/>
+      <path d="M-7 52v-8a2 2 0 0 1 4 0v8Zm0 41V83q3-6 6 0v9ZM-17 9h34l-4 6h-26ZM-13-7l13-10 14 10Z" fill="currentColor"/>
+      <path d="M0-18v-7m-9 34V-6H9V9M-17 8V3h34v5m-31-4v4m27-4v4M-4-6V3m8-9V3"/>
+      <circle cx="0" cy="-1.5" r="3.5" stroke="none" fill="var(--light)"/>
+      <path d="M-6-9l5-5m-12 25h11" stroke="var(--paper)" stroke-width="1"/>
+      <path d="M19 94V72l15-13 18 15v20M34 59l34 4 14 14-30-3m26 2v22m-23-37v-9h6v10" fill="var(--paper)"/>
+      <path d="M34 59l34 4 14 14-30-3Z" fill="currentColor" mask="url(#grain-cut)"/>
+      <path d="M52 74v19l26 5V77Z" fill="currentColor" mask="url(#fine-cut)"/>
+      <path d="M18 73l16-14 18 15m-31-1h26m-29-3 16-14 35 4 15 16M28 80v4m13-4v4m18-3v12m10-11v12" stroke-width="2.5"/>
+      <path d="M23 72l10-9m-8 13h18m-10 4v3M85 95v-8m7 9v-6m7 9v-7m-18-3 20 6M-27 94v-9m-9 11v-8m-9 10v-8m-10 11v-9m-4 4 36-8" stroke-width="1.1"/>
+      <!-- Fractured granite, grass and a dark strip above the water -->
+      <path fill="var(--paper)" d="M-155 126l25-5 9-7 9 1 14-9 9 1 11-6 17-1 6-4 8 2 10-5 5 1 8-5 11 3 9-4 13 2 2 2 10-1 9-3 16 5 20 2 6 3 8-1 11 4 5-1 19 9 6-1 9 7 14 1 4 5 20 2 13 6Z"/>
+      <path fill="currentColor" mask="url(#hatch-cut)" d="M-149 126l25-6 7-3 9-1 18-8 15-4 21-5 13 3 15-7 15 2 7-5 16 4 4-3 20-1 16 5 26 2 9 6 20 7 13 9 20-3 5 6 26 4Z" stroke-width="1"/>
+      <path fill="currentColor" mask="url(#grain-cut)" d="M-118 125l15-5 17-7 11 1 12-6 20-4-8 9 17-6 7-7 14 3 14-7 19 7 13-5 13 3 9 6 17-2 10 8 21 3 7 5 28 5Z" stroke-width="1"/>
+      <path d="M-136 126l27-4 11-6 8 3 21-8 15-1 12-8 11 1 12-6 19 3 14-6 16 4 11 10 12-2 10 9 18-1 10 3 11-3 24 8m-230 0 18 1 18-6 11 1 11-5 22 2 20-10 12 5 19-11 12 4 11 12 11-2 15 10m-78-10 14-1 6-5m-20 13 20-3 20-10 15 3 8 11m-123-4 9-6m64-15-3 8m-54 12 5-6m71-7-8 13m65-1 20 8m17-5 5 6" stroke-width="2"/>
+      <path fill="currentColor" d="M-158 128l28-3 12 1 27-5 18 1 4-3 18 2 16-6 2 5 9 1 14-5 5 3 17-6 13 2 5 5 14-3 15 6 6-3 14 4 12-3 13 4 17-2 26 2 12 4Z"/>
+      <path stroke="var(--paper)" stroke-width="1.3" d="M-99 125l15-2m16-1 13 1m24-4 7 4 7-1m15 0 13-6 9 1m23 4 12 4m8 0h20m9-1 12 2"/>
+      <path d="M-169 130h60m18 3h167m12-3h86m-89 5h36m-32 4h70m-283-3h73m-8 5h35m-30 4h91m-77-7h96m-44 4h36m-22 8h-79m70-3h37m-41 7h17m-46-1h15m-25 4h26m-30 4h12" stroke-width="1.3"/>
+    </g>
+
+    <g id="heron">
+      <!-- Two narrow legs, heels above the tide line -->
+      <path d="M181 149l-9 26-5 3 2 5-10 34 4 1 11-34 3-4-1-3 12-25Zm19-1 3 33-2 5 3 4 2 37h4l-1-38 2-4-2-4-1-33Z" fill="var(--paper)"/>
+      <path d="M186 152l-12 28-12 38m44-65 1 33 2 41m-50-21 5 1m40 6h5m-40-34h6m29 6h6" stroke-width="1.6"/>
+      <!-- Back, folded neck and blade-like bill -->
+      <path fill="var(--paper)" stroke-width="2.25" d="M105 179Q126 135 153 116Q177 99 215 92C205 76 194 66 197 50Q199 31 226 21Q242 6 264 21L336 30 266 34Q256 35 250 38L227 41Q209 46 216 58C220 69 255 84 261 110Q266 126 252 142L255 149 248 145 245 153 242 149Q222 161 210 161L208 170 199 162 187 166 179 163Q142 161 105 179Z"/>
+      <path d="M264 21L336 30 269 29 257 26Z" fill="currentColor" mask="url(#fine-cut)"/>
+      <path d="M258 26Q264 23 274 26L334 30 268 29Zm-8 6 20-3 42 2-42 1Z" fill="currentColor" stroke-width=".8"/>
+      <path d="M184 37Q194 22 222 19Q233 15 251 20Q223 19 214 36Q208 37 197 40Q211 29 217 27Q196 31 182 50Q191 32 207 26Q197 26 184 37Z" fill="currentColor"/>
+      <path d="M170 45Q183 24 211 21M179 55Q185 39 192 34M216 36Q232 27 241 29m-18 7 19-5m-12 5 18-3m-13-16q10-4 24 3m-12 7q6 3 12-2" stroke-width="1.25"/>
+      <circle cx="250" cy="24" r="4.2" fill="var(--paper)"/>
+      <circle cx="250.8" cy="23.5" r="2.1" fill="currentColor" stroke="none"/>
+      <path d="M223 41Q198 53 222 72C237 84 260 99 250 129L246 143 242 131Q242 95 210 68Q196 49 223 41Z" fill="currentColor" mask="url(#hatch-cut)" stroke-width=".8"/>
+      <path d="M202 43Q194 65 224 89Q240 102 236 127m-31-86q-11 16 19 42m-19-16q28 27 26 42m-33-52q3 15 25 36m-9-21 10 14m18 0q19 15 15 39m-7-30 5 11m-32-35 10 10m-12-4 9 9m5 12 5 9m-6-5 6 16m-5-7 2 9m-8-9 6 17m-6-8 5 17m4-10 1 13m6-19-2 19m-7-3 2 10m-9-22 3 22m-4-7-2 10" stroke-width="1.22"/>
+      <path d="M228 89q8 8 10 16l-5-5Zm10 6q7 7 8 16l-4-9Zm2 16 5 11-2 9Zm-19 34q-20 9-44 8l-17 8 23-1 4 5 4-4 10-3 5 6 2-7q10-1 13-12Z" fill="currentColor"/>
+      <!-- Primaries under the overlapping mantle -->
+      <path d="M102 179Q131 130 172 110Q225 81 226 122Q227 157 145 167L119 175 100 184 107 175Z" fill="currentColor" mask="url(#hatch-cut)" stroke-width="2"/>
+      <path d="M104 179Q151 148 184 137L152 158 199 140Q184 156 144 167L115 177 102 183Z" fill="currentColor"/>
+      <path d="M109 177Q142 160 167 149m-47 22q34-12 55-21m-48 20q32-8 52-18m-34 12 17-4m9-3 19-8" stroke="var(--paper)" stroke-width="1.1"/>
+      <path d="M117 156Q158 113 213 99Q221 99 226 110Q220 122 182 132L169 134Q181 127 180 125L148 143 153 137Z" fill="var(--paper)"/>
+      <path d="M115 160Q150 112 204 101Q181 104 172 110Q195 96 215 94Q230 95 228 128L219 116Q211 130 191 137L203 124 177 135 186 125 169 130 151 143 156 136Z" fill="currentColor" mask="url(#grain-cut)"/>
+      <path d="M111 169q46-34 67-41m-56 30q30-24 63-37m-40 11q32-25 62-28m-24 7q25-10 32-9m-48 20 34-13m-11 9 16-7m-51 15 24-11m-52 34 35-24m-26 28q42-20 60-23m-42 16q49-13 60-26m-29 29 21-12m-7 11q14-6 19-16m-5 16q7-7 9-15m-30-21 17-6m-7 12 13-7m-18 14 12-6" stroke-width="1.45"/>
+      <path d="M213 94q19 0 21 31l7 23-12-18 1 13q-7-23-18-36l-13-3 14-3-17 1Z" fill="var(--paper)"/>
+      <path d="M202 98Q225 92 230 121M213 98q13 6 15 21m-13-14q9 8 14 24m-12-12q8 9 7 21m-9-14 5 9m2 4 3 10m-4-44 7 10m3 8 5 17" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <symbol id="estuary" viewBox="0 0 840 264">
+    <!-- Day breaks in the clouds. At night the moon comes up behind the birds. -->
+    <g opacity="var(--day)" stroke-width="1.05">
+      <path d="M325 77q18-4 31-3 12-9 35-6 14-12 49-8m-82 10 17-2m19-4q15-6 31-6M282 83h63m-1-5h54m13-3h15m-103 11h48M623 30h-33m111 32q22-6 32-6 10-8 25-6m-34 13h54m-13 5h28"/>
+    </g>
+    <g opacity="var(--night)" fill="var(--light)" stroke="none">
+      <path d="M379 20a25 25 0 1 0 35 33 26 26 0 0 1-35-33Z"/>
+      <circle cx="312" cy="7" r="1.5"/><circle cx="346" cy="56" r="1.4"/><circle cx="421" cy="24" r="1.2"/>
+      <circle cx="555" cy="37" r="1.8"/><circle cx="562" cy="20" r="1.3"/><circle cx="586" cy="73" r="1.4"/>
+      <circle cx="715" cy="27" r="1.6"/><circle cx="763" cy="56" r="1.8"/><circle cx="143" cy="51" r="1.8"/>
+      <path d="M434 49l2-6 1 6 5 1-5 1-2 6-1-6-5-1Zm304-12 1-6 1 6 5 1-5 1-1 6-1-6-5-1Z"/>
+    </g>
+    <use href="#gull" transform="translate(451 37) rotate(-6)"/>
+    <use href="#gull" transform="translate(495 23) rotate(15) scale(.66)"/>
+    <use href="#gull" transform="translate(526 49) rotate(5) scale(.43)"/>
+    <use href="#gull" transform="translate(353 98) rotate(-12) scale(.48)"/>
+    <use href="#gull" transform="translate(336 90) rotate(11) scale(.28)"/>
+    <!-- Silt flats in the distance -->
+    <g opacity=".58" stroke-width="1.15">
+      <path d="M94 137l26-8 12 2 19-5 16 3 40-2 39 5 46-10 16 1 23-5 13 2 16-2 23 5 23 1 12-3 12 1 23-6 10 2 34-10 16 2 15-4 15 2 10 5 20-2 16 5 23-4 18 6 27-7 24 4 13 6 20-4 24 8 13-2 17 3 12-3 25 4 16 5"/>
+      <path d="M245 146l35-13 16 1 26-7 24 2 9 4 18-1 12 4 25-3 23-5 39 1 19-5 16 1 30-12 17 4 44 13 38-2 40 3 27-6 26 6 21 6 24 1 16 8Z" fill="currentColor" mask="url(#fine-cut)"/>
+      <path d="M249 154l28-10 26-2 18-5 20 5 11-1 36 9 83-2 21-5 13 1 16-6 26-1 17-5 38 8 10 13Z" fill="currentColor" mask="url(#hatch-cut)"/>
+      <path d="M99 156h443m-261-5h134m-19-8h56m-159-8h20m19-3h12m147 5h21m-46-6h24m27-9 15-5m-259 42h79m18 1h110m-159 4h52m-260 4h73m70-4h39m390-4h131m-98 4h52m-318 1h85"/>
+    </g>
+    <use href="#headland" transform="translate(645 52) scale(.95)"/>
+    <use href="#skiff" transform="translate(424 172)"/>
+    <!-- The wake breaks the reflection of the headland. -->
+    <g stroke-width="1.35">
+      <path d="M98 175h60m70-6h72m15 1h45m14-8h-23m-92 14h117m-42 5h54m-118 0h48m-67 5h83m12-2h32m23 16h-79m-49-5h88m-112-3h29m26-2h31m60 6h34m35 4h63m-73-16h55m-26-7h40m-52-5h18m-22 19h106m-64-8h76m-31 4h86m-71 8h101m-34-5h38m10-3h46m-28-6h80m-57 9h28m-285 14h49m4-5h56m-60 5h26m23-2h54m-13 4h30m-30-6h57m11-5h23"/>
+      <path d="M137 192h41m9 5h46m-68 5h37m10 2h81m8 0h27m10 3h82m12 2h65m-221 3h79m13 7h29m18-4h55m-43 7h84m-164-1h77m49 8h54m64-17h66m-114-3h22m-55 7h46m-5 3h31m-70 1h10m-42 10h52m14-4h30m-324 7h81m11 0h52m68 1h16m-135 6h99m-33 6h64m-34 7h41m-191-2h94m-91-9h107m-75-6h54m-69 21h60m-112-7h78m-100-13h91"/>
+    </g>
+    <use href="#heron"/>
+    <path d="M137 218q26 3 47-1m-61 4h86m-12 6q14 2 26 0m-76 1h36m6 3h51m-83 4h18m-7 5h33m-16-4h60m-48 7h57m-38 5h9m26-31h46m-14 7h86m-168-13h49m-28 4h11m-104-7h53m-13 16h18m36-5h19m-20 3h51m-17 6h36"/>
+    <path d="M157 223h8m36 8h11m-7 4h12m-8 5h14m-75-9h15m-6 5h11" stroke-width="2.6"/>
+    <!-- Near bank -->
+    <use href="#rush" transform="translate(83 215) rotate(-7) scale(1.12)"/>
+    <use href="#rush" transform="translate(58 213) rotate(-13) scale(.72)"/>
+    <use href="#sedges" transform="translate(44 212) rotate(-15)"/>
+    <use href="#sedges" transform="translate(107 220) scale(1.12 .59)"/>
+    <use href="#sedges" transform="translate(85 218) scale(-1.6 1.2)"/>
+    <path d="M13 214l24-6 13 3 16-5 14 1 9-3 19 9 14-3 25 10 9 5-84-4Z" fill="currentColor" mask="url(#hatch-cut)"/>
+    <path d="M4 215l50-2 18-3 20 5 18-1 7 3 16-1 29 8-57-1-25-4-15 2Z" fill="currentColor"/>
+    <path d="M26 220h23m-11 4h65m-29 4h67m-86 4h39m1 4h52m-64-5h37m-18 10h61m-43 5h39m-22-14h44m-26 12h8m-111-19h7m26-1h34m-65-10h33" stroke-width="1.6"/>
+    <path d="M58 215l13-1 16 3m4 0 10 2m11 1 16 1" stroke="var(--paper)" stroke-width="1.2"/>
+  </symbol>
+
+  <!-- Two dinghies. The seats and strakes follow the curve of the hull. -->
+  <defs>
+    <g id="dinghy">
+      <path d="M0 0Q45-19 113-4L118 6Q115 15 104 22Q66 29 22 21Z" fill="var(--paper)" stroke-width="2.4"/>
+      <path d="M0 0Q38 14 118 6Q111 17 104 22Q66 29 22 21Z" fill="currentColor" mask="url(#grain-cut)"/>
+      <path d="M1 1Q48 16 119 7M7 6Q46 20 116 11M18 17Q49 26 109 17" stroke-width="2"/>
+      <path d="M8 0Q55-15 111-1L115 5Q63 10 8 0Z" fill="currentColor"/>
+      <path d="M23 2l18-9 7-1-16 11m26 2 9-12h10L69 5m21-1 4-8h7l-3 9" fill="var(--paper)" stroke-width="1"/>
+      <path d="M16-8l42 12m-34 0 32-18" stroke-width="2"/>
+      <path d="M17-6l-10-2-5-6 15 4ZM51-13l11-8 7 1-17 10Z" fill="currentColor"/>
+      <path d="M18 23h92M3 26h42m9 1h33m-51 4h24m5 1h42m-48 4h21" stroke-width="1.25"/>
+    </g>
+  </defs>
+  <symbol id="moorings" viewBox="0 0 300 146">
+    <path d="M13 68l31-2 13-5 25-4 38 7 17-1 10-3 12 1 25-7 11 2 19-4 14 2 9-3 28 6 23 2M4 71h285m-244 4h73m-4-5h52m46-3h63m-215-6 14-2 14 2m-62 16h26m180 3h44m-58 6h44" opacity=".7"/>
+    <use href="#gull" transform="translate(103 20) rotate(-9) scale(.72)"/>
+    <use href="#gull" transform="translate(138 12) rotate(12) scale(.46)"/>
+    <use href="#dinghy" transform="translate(167 71) scale(-.88 .82)"/>
+    <path d="M14 101h93m-60 4h42m22-23h80m-20-5q29 18 41-30m-46 24q20 26 46-24"/>
+    <path d="M208 93l-4-61q3-4 12-2l4 64Z" fill="var(--paper)"/>
+    <path d="M205 33l7 1 3 47m0-43 4 47m-16-40 16-1m-16 5 17-2m-17-6 15-2" stroke-width="2.5"/>
+    <use href="#dinghy" transform="translate(255 95) scale(-1.25 1.1)"/>
+    <path d="M253 94q24 34 30-21M24 109h56m-21 4h40m177-40v40m8-44-2 44m-6-41 9-1m-9 6h9m-5-7v42m-19 2h31m-37 3h23m-40 4h35m-75 6h40m-43 11h-49m-69-15h43m-35 6h61m-18 15h48m-71-8h23" stroke-width="1.9"/>
+  </symbol>
+
+  <!-- A heron in flight, the tracking tag hanging from its bill -->
+  <symbol id="flight" viewBox="0 0 362 145">
+    <path d="M15 99h79m-56-6h41m-40 13h25m27-55 31 1M246 26h40m-19-5q8-5 22-4 16-10 32-5M294 23h36" opacity=".57"/>
+    <path d="M155 73Q105 44 66 43Q39 45 6 64Q10 65 39 59L19 66Q18 69 55 64L44 69 64 68Q111 62 140 85Z" fill="var(--paper)"/>
+    <path d="M155 73Q105 44 66 43Q39 45 6 64Q10 65 39 59L19 66Q18 69 55 64L44 69 64 68Q111 62 140 85Z" fill="currentColor" mask="url(#grain-cut)"/>
+    <path d="M34 58Q60 48 78 49M52 61q16-6 40-4m-13 7 24 1m-59-9-18 5M41 121l85-44m-73 51 77-48m-87 41-19 5m31 1-17 6" stroke-width="2.4"/>
+    <path d="M89 105l19-21Q127 60 171 57L195 45Q215 30 229 46L309 66 226 57Q218 60 204 59L183 78Q169 93 128 92Z" fill="var(--paper)" stroke-width="2.25"/>
+    <path d="M83 108l36-29 58-15-13 17-32 7Z" fill="currentColor"/>
+    <path d="M184 51q24-19 43-5-18-6-29 2l-18 13 3-6-29 6ZM225 47l84 19-79-14-12-3Z" fill="currentColor"/>
+    <path d="M228 53l53 9m-66-12 6 1m-10 2-12 5m15-2-18 5-16 14m12-17-15 9m-4 5-15 13m13-3 12-6m-41 12 20-5"/>
+    <circle cx="216" cy="47" r="2" fill="currentColor"/>
+    <path d="M168 65Q150 60 132 24L96 9Q67 7 23 31Q33 33 51 27L38 35 62 30 53 36 77 32 70 37 92 36Q101 58 116 77Q124 87 136 81L162 73" fill="var(--paper)" stroke-width="2"/>
+    <path d="M155 66Q146 62 121 26L94 13Q56 15 25 31L54 26 38 35 63 29 54 36 81 30 71 36 94 34Q99 55 116 77L133 79Z" fill="currentColor" mask="url(#hatch-cut)"/>
+    <path d="M29 30L80 16 53 21 36 25 57 18 79 14 65 20 83 18 53 30 73 21 42 33 87 21 63 33 81 28 95 28 74 35 92 32 101 44 98 30 104 39 110 26 93 17 69 18Z" fill="currentColor"/>
+    <path d="M134 69l-23-35m-5 7 19 32m-17-23 8 18m22-7-15-20m17 11-24-26m17 48 19-7m-26 10 18-3m-25 1 9 6"/>
+    <path d="M292 63q-2 20 14 25 9-8-14-25" stroke-width="1.8"/>
+    <g transform="translate(304 83) rotate(-28)">
+      <path d="M0 0l17 11v37h-34V11Z" fill="var(--paper)" stroke-width="2"/>
+      <path d="M-14 14v30h28V14M-8 22h16m-16 5h16m-16 5h9M-13 37l24-19" stroke-width="1.3"/>
+      <circle cy="10" r="3.5"/>
+    </g>
+  </symbol>
+
+  <!-- The keeper's key, barrel, notches and stamped fob -->
+  <symbol id="keeper" viewBox="0 0 390 248">
+    <path d="M19 207h39m6-4h97m-119 9h72m10-2h55m-85 7h63m18-13h37m11 3h78m13 4h52m-213 17h75m33-4h64m-126-9h84m-26 4h97m-116 16h48" opacity=".68" stroke-width="1.25"/>
+    <g transform="rotate(-13 135 112)">
+      <path d="M28 94Q0 80 18 46T71 42Q99 78 71 100L55 89" stroke-width="6"/>
+      <path d="M28 94Q0 80 18 46T71 42Q99 78 71 100" stroke="var(--paper)" stroke-width="2.3"/>
+      <path d="M125 96H358V151H343V138H331V153H321V140H312V149H303V115H125Z" fill="var(--paper)" stroke-width="2.5"/>
+      <path d="M128 104H358V151H343V138H331V153H321V140H312V149H303V115H125Z" fill="currentColor" mask="url(#grain-cut)"/>
+      <path d="M118 114H357V151M311 148v-26h10v17m8 10v-23h14v11m6 9v-28" stroke-width="3.25"/>
+      <path d="M172 102h113m6 1h56m-163-4h58m9 0h23m-118 12h144m-96-4h66"/>
+      <path d="M155 93h17v25h-17Zm136-1h9v27h-9ZM350 91h8v26h-8Z" fill="var(--paper)" stroke-width="2.25"/>
+      <path d="M160 96v21m6-16v14m129-21v24m60-23v20" stroke-width="3"/>
+      <path fill="var(--paper)" stroke-width="2.7" d="M130 92h21v30h-21Q93 173 37 134Q2 106 37 71Q97 28 130 92Z"/>
+      <path fill="currentColor" fill-rule="evenodd" mask="url(#hatch-cut)" d="M130 92h20v30h-20Q93 173 37 134Q2 106 37 71Q97 28 130 92ZM113 102a36 29 0 1 0-72 0 36 29 0 1 0 72 0"/>
+      <ellipse cx="76" cy="102" rx="41" ry="33" stroke-width="3"/>
+      <ellipse cx="76" cy="102" rx="34" ry="26" stroke-width="2"/>
+      <path d="M34 88Q81 35 125 91m-7-1q15 10 3 26m-90 4q41 51 98 0m-73 20q31 14 64-11M133 95v24m9-23v23" stroke-width="2.4"/>
+      <path d="M44 102q12-24 31-12l14 12q12 12 21-2m-66 2q12 24 31 12l14-12q12-12 21-2" stroke-width="3.8"/>
+      <path d="M64 105Q35 75 24 37" stroke-width="7"/>
+      <path d="M62 103Q37 75 24 37" stroke="var(--paper)" stroke-width="2"/>
+    </g>
+    <g transform="translate(55 70) rotate(-51)">
+      <path d="M0 0Q37 0 42 54V199Q39 240 0 245Q-39 240-42 199V54Q-37 0 0 0Z" fill="var(--paper)" stroke-width="2.5"/>
+      <path d="M0 0Q37 0 42 54V199Q39 240 0 245Q-39 240-42 199V54Q-37 0 0 0Z" fill="currentColor" mask="url(#hatch-cut)"/>
+      <rect x="-35" y="7" width="70" height="230" rx="35" fill="var(--paper)" stroke-width="2"/>
+      <circle cy="35" r="10" stroke-width="3"/>
+      <path d="M-3-27Q-6-3-2 32" stroke-width="7"/>
+      <path d="M-3-27Q-6-3-2 32" stroke="var(--paper)" stroke-width="2"/>
+      <path d="M-17 62h34m-33 138h32m-23 8H7m-24-24q3-5 8 0t8 0 8 0 9 0m-36 7q6-5 12 0t12 0 12 0"/>
+      <path d="M-20 175l6-6L-7 107H7L14 169 20 175ZM-12 107v-5h24v5ZM-11 87 0 75 11 87ZM-7 87v15H7V87ZM0 75v-6" stroke-width="2.3"/>
+      <path d="M-8 118l17 9 1 12-20-10Zm-3 23 22 10 1 13-24-11ZM-3 175v-11h6v11Z" fill="currentColor"/>
+      <path d="M-17 94h-11m9-6-7-5m40 11h12m-9-6 9-6M0 92v4M-21 167l-8 6m47-8 10 5"/>
+    </g>
+  </symbol>
+
+  <symbol id="passage" viewBox="0 0 400 153">
+    <use href="#gull" transform="translate(53 44) rotate(-14) scale(.85)"/>
+    <use href="#gull" transform="translate(95 20) rotate(8) scale(.54)"/>
+    <use href="#gull" transform="translate(109 53) rotate(12) scale(.38)"/>
+    <use href="#headland" transform="translate(307 34) scale(.48)"/>
+    <path d="M14 99h124m44-1h135m-247 7h72m-114 3h26m41-15 20-2 13 2 28-7 36-1 39 8 59-6m-180 25h71m20-4h37m30 0h44m-86 5h49m-17 4h56m-6 4h45m-89 3h42m-196 6h70m26 2h78m-144 9h42m38 4h39"/>
+    <use href="#skiff" transform="translate(168 105) scale(1.1)"/>
+  </symbol>
+</svg>

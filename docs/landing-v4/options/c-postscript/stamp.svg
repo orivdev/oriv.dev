@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 312 232">
+ <defs>
+  <pattern width="4" height="4" patternUnits="userSpaceOnUse" id="paper" patternTransform="rotate(-18)"><path d="M0 0V4" fill="none" stroke="#553f29" opacity=".28" stroke-width="1.5"/></pattern>
+  <mask id="perf">
+   <path fill="white" d="M123 19h154v190H123Z"/>
+   <path stroke="#000" fill="none" stroke-linecap="round" stroke-width="6.8" stroke-dasharray=".1 10.9" d="M123 19h154v190H123Z"/>
+  </mask>
+  <filter id="wear" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="2" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.3" xChannelSelector="R" yChannelSelector="B"/>
+  </filter>
+  <clipPath id="frame"><path d="M135 31h130v151H135Z"/></clipPath>
+  <path id="line" d="M9 124c22 18 48-19 75 1s43-15 73-2"/>
+ </defs>
+ <g transform="rotate(9 200 115)" mask="url(#perf)">
+  <path fill="#fdf6dc" d="M123 19h154v190H123Z"/>
+  <path fill="none" stroke="#545d49" stroke-width="2.5" d="M132 28h136v172H132Z"/>
+  <path fill="#abcac3" d="M135 31h130v151H135Z"/>
+  <g clip-path="url(#frame)">
+    <circle cx="183" cy="90" r="50" fill="#f2db9f"/>
+    <path fill="#73968a" d="M118 121q21-11 40-2 48 9 87-15l34 5v84H118Z"/>
+    <path fill="#536e60" d="M117 140q26-10 77 2l86-12v53H117Z"/>
+    <path fill="#ddc67c" d="M133 158q32-11 77-4l59-17 2 10-62 12-73 7Z"/>
+    <path fill="#815d43" d="M135 166q8-8 67-8l65-14v7l-60 12-42-1-34 7Z"/>
+    <!-- A small kingfisher above the water. -->
+    <path fill="none" stroke="#a43e21" stroke-width="4.5" stroke-linecap="round" d="M198 147l-3 9-8 1m22-12-5 9-5 4"/>
+    <path fill="#213a44" d="M222 123l30 30-9 1 9 8-34-17-10-4Z"/>
+    <path fill="#b8512b" d="M211 73q21 15 17 54-3 23-24 24-28 0-30-28-4-23 10-40Z"/>
+    <path fill="#dc8241" d="M197 83q11 19 5 31-13 25-9 33-20-8-19-34l6-27Z"/>
+    <path fill="#fff1c6" d="M182 79q-6 16-6 22 12 1 21-16l5-7Z"/>
+    <path fill="#1c4850" d="M173 70q5-24 29-21 16 1 29 20l-7-1 7 8-9-1 4 9-26 5-17-8Z"/>
+    <path fill="#357479" d="M176 63q16-30 55 6-32-12-55-6Z"/>
+    <path fill="#263842" d="m137 77 51-12 31 4-24 8Z"/>
+    <path fill="#c36232" d="M138 77l53-6-7 5Z"/>
+    <path fill="#ea8b41" d="M184 76q14-6 32-6-7 13-21 14Z"/>
+    <path fill="#f8edcb" d="M197 84q16-2 23-11l-1 11-14 7Z"/>
+    <path fill="#1b5259" d="M209 87q21-18 27 21l9 33-12-6 7 10q-25-7-33-18-14-20 2-40Z"/>
+    <path fill="#3a8886" d="M203 98q10-29 25-10l12 35-16-21-15 3Z"/>
+    <circle fill="#f9dd8d" cx="186" cy="68" r="5"/>
+    <circle fill="#152c32" cx="186" cy="68" r="4"/>
+    <circle fill="#fffdec" cx="185" cy="66.5" r="1.35"/>
+    <path stroke="#a3c5a6" stroke-linecap="round" stroke-width="2.4" d="M190 56l3-1m4-1h4m5 1 4 2m4 2 4 3m-26-2h3m6 0 4 1m5 0 3 2m6 35 3 3m-12 2 3 4m3-2 2 3m1 5 4 4m-13-6 3 4m-2 5 8 9m-1-10 13 15m-5-23 5 8"/>
+    <path stroke="#823c26" stroke-width="1.4" fill="none" d="M187 124q-2 13 10 20m-7-16 1 5 2 3m4-5 4 8 4 2m-5-20 3 6"/>
+    <path fill="#234942" d="M145 185q-12-50 7-79-3 49-7 79m6 0q-4-26 20-54-15 41-20 54m-5-24-21-17q16-1 21 17m98 23q-9-50 22-72-11 45-22 72m8 0q1-22 26-26-16 20-26 26m-12-5q-19-23-21-23 19 1 21 23Z"/>
+  </g>
+  <path fill="#445b50" d="M136 185h128v12H136Z"/>
+  <path stroke="#fff1cf" fill="none" stroke-width="1.55" d="M143 191h33m48 0h33m-73 0a3.6 3.6 0 1 1 7.2 0 3.6 3.6 0 1 1-7.2 0Zm11 4v-8h3a2 2 0 0 1 0 4h-3m3 0 3 4m3-8h4m-2 0v8m-2 0h4m3-8 3 8 3-8"/>
+  <path fill="url(#paper)" d="M123 19h154v190H123Z"/>
+ </g>
+ <g fill="none" stroke="#805d46" stroke-width="2.1" transform="rotate(-14 86 140)" filter="url(#wear)" opacity=".72">
+  <circle cx="87" cy="145" r="51"/>
+  <circle cx="87" cy="145" r="46" stroke-dasharray="2 4" stroke-width="3"/>
+  <use xlink:href="#line"/><use xlink:href="#line" y="11"/><use xlink:href="#line" y="22"/><use xlink:href="#line" y="33"/><use xlink:href="#line" y="44"/>
+ </g>
+</svg>

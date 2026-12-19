@@ -17,7 +17,7 @@ The browser window, address slip and marginal note give each section a different
 ## Shared details
 
 - The [official woven mark](../../site/assets/Oriv-Mark.svg) has the same geometry as the Brand source. The masthead and footer use it as a mask in the drawing’s ink. A plum tile at those sizes would draw the eye away from the print. The original plum app icon remains in the download dialog so visitors can recognise the app they install.
-- The [five drawings](../../site/assets/estuary.svg) share the same hatch patterns, boat and lighthouse. The guides reuse individual plates, the same type and the same navigation treatment. The text inside all five supporting pages is unchanged. The site’s share image uses the new opening.
+- The [five drawings](estuary-final/estuary.svg) share the same hatch patterns, boat and lighthouse. The guides reuse individual plates, the same type and the same navigation treatment. The text inside all five supporting pages is unchanged. The site’s share image uses the new opening.
 - Newsreader and Hanken Grotesk are served locally with OFL notices. Both are preloaded with optional font display to prevent a late font swap. The page has no animation.
 - The release script still owns one DMG address in the home page. Both current version labels follow that URL. Keep the release history in **What’s new** hand-edited. Both feeds, CNAME, robots.txt and the sitemap are unchanged.
 

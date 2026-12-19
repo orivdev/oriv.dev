@@ -58,7 +58,7 @@ Preserve existing fragment IDs (or attach alias `id`s on wrapper elements) so bo
 
 ## 4. Asset & Screenshot Inventory
 
-All real app screenshots are already present in `site/assets/shots/`:
+All real app screenshots are already present in `docs/landing-v2/shots/`:
 - **Mac (2880 × 1696):** `mac-page-personal.webp`, `mac-profile-work.webp`, `mac-profile-study.webp`, `mac-start.webp`, `mac-address.webp`, `mac-private.webp`
 - **Mac Popover (720 × 1118):** `mac-site-privacy.webp`
 - **iPhone (804 × 1748):** `iphone-tabs.webp`, `iphone-page.webp`, `iphone-private.webp`, `iphone-bookmarks.webp`, `iphone-suggestions.webp`, `iphone-settings.webp`

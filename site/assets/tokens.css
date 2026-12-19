@@ -26,10 +26,6 @@
   --focus: light-dark(#1263b4, #ffdb8d);
   --work: light-dark(#775032, #f7c997);
   --work-wash: light-dark(#f7eee2, #392d26);
-  --light: light-dark(#fdfcf8, #ffebbc);
-  --day: 0.63;
-  --night: 0;
-  --beam: 0;
   --gap: clamp(3rem, 6vw, 5.5rem);
   --gutter: clamp(1.25rem, 6vw, 5rem);
 }
@@ -38,15 +34,9 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --day: 0;
-  --night: 1;
-  --beam: 0.42;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --day: 0;
-    --night: 1;
-    --beam: 0.42;
   }
 }

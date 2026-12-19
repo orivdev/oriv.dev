@@ -1,0 +1,345 @@
+@font-face {
+  font-family: Archivo;
+  src: url(../fonts/archivo.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --face: Archivo;
+  --paper: #f8f3ef;
+  --ink: #251931;
+  --line: #3b22463b;
+  --secondary: #733568;
+  --highlight: #ece3fa;
+  --button: #592651;
+  --label: white;
+  --wide: 1260px;
+  --radius: 9px;
+}
+:root[data-dark] {
+  --paper: #19141f;
+  --ink: #fff6ea;
+  --line: #ffffff4c;
+  --secondary: #e9b0df;
+  --highlight: #281d33;
+  --button: #efd4f2;
+  --label: #271033;
+}
+.bar {
+  padding: 29px 0;
+  border-bottom: 1px solid var(--line);
+}
+.hero {
+  padding-block: clamp(72px, 7.4vw, 110px);
+  display: grid;
+  grid-template-columns: 50% 45%;
+  gap: 5%;
+  align-items: center;
+}
+.copy {
+  grid-row: 1;
+  grid-column: 2;
+}
+.label,
+.peek,
+figcaption {
+  font:
+    600 13px/1.5 ui-monospace,
+    monospace;
+  color: var(--secondary);
+}
+.label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 26px;
+}
+h1 {
+  font-size: clamp(40px, 4.84vw, 70px);
+  font-weight: 690;
+  letter-spacing: -0.064em;
+  line-height: 1.01;
+}
+h1 em {
+  color: var(--secondary);
+  font-style: normal;
+}
+.copy > p:not(.label, .note),
+.defaults > div:first-child p:not(.label),
+.phone p:not(.label, .note) {
+  font-size: clamp(18px, 1.5vw, 21px);
+  letter-spacing: -0.02em;
+  line-height: 1.49;
+  margin: 24px 0 30px;
+  max-width: 23em;
+}
+.note {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.action {
+  padding: 16px 22px;
+}
+.stationery {
+  text-align: center;
+}
+.envelope {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: 91%;
+  margin: 0 auto;
+  aspect-ratio: 1.19;
+  transform: rotate(-6deg);
+  border-radius: 3%;
+}
+.envelope .inside,
+.front {
+  position: absolute;
+  inset: 33% 0 0;
+  border-radius: 3.2% / 5%;
+  overflow: hidden;
+}
+.inside {
+  background: linear-gradient(164deg, #8561b7, #c0a8ee 49%, #674c9a);
+  box-shadow:
+    0 3px 4px #1e072728,
+    0 11px 14px -4px #23103526,
+    0 36px 46px -14px #35143d52;
+}
+.envelope > img {
+  position: absolute;
+  top: 3%;
+  left: 4%;
+  width: 92%;
+  box-shadow:
+    0 6px 12px #251b3436,
+    0 14px 38px #37123e29;
+  border-radius: 1.6%;
+  transition: transform 0.35s;
+}
+.envelope:hover > img,
+.envelope:focus-visible > img {
+  transform: translateY(-10%) rotate(3deg);
+}
+.front {
+  background: linear-gradient(90deg, #ccb5f7, #b79ed6);
+  clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
+  box-shadow: inset 0 -2px 2px #361d6255;
+}
+.front:before,
+.front:after,
+.front span {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.front:before {
+  clip-path: polygon(0 0, 54% 55%, 0 100%);
+  background: linear-gradient(120deg, #dac8fa, #b598d7);
+}
+.front:after {
+  clip-path: polygon(100% 0, 47% 55%, 100% 100%);
+  background: linear-gradient(240deg, #dbc6fd, #ae92cc);
+}
+.front span {
+  z-index: 1;
+  background: linear-gradient(180deg, #dac6f8, #cbb3f1);
+  clip-path: polygon(0 100%, 50% 42%, 100% 100%);
+}
+.seal {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 18%;
+  aspect-ratio: 1;
+  left: 41%;
+  top: 56%;
+  border-radius: 50%;
+  background: linear-gradient(130deg, #a64d66, #572338);
+  box-shadow:
+    inset 2px 3px 4px #ffb49b70,
+    inset -3px -3px 4px #33091b6e,
+    0 4px 8px #28122e4d;
+}
+.seal img {
+  width: 91%;
+  border-radius: 50%;
+  box-shadow:
+    inset 1px 2px 3px #32071866,
+    0 1px 2px #faadaa99;
+}
+.peek {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 14px 8px 5px;
+  margin-top: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.peek svg {
+  width: 15px;
+}
+.journey {
+  background: var(--highlight);
+  padding-block: clamp(60px, 7.5vw, 110px);
+}
+.journey h2 {
+  text-align: center;
+}
+ol {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6%;
+  margin: 54px 0;
+}
+li {
+  counter-increment: step;
+}
+li:before {
+  content: counter(step, decimal-leading-zero);
+  border-bottom: 1px solid var(--line);
+  display: block;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  color: var(--secondary);
+  font:
+    600 15px ui-monospace,
+    monospace;
+}
+li p {
+  margin-top: 14px;
+}
+.journey img {
+  width: 100%;
+  filter: drop-shadow(0 12px 16px #30103e2e);
+}
+figcaption {
+  text-align: center;
+  margin-top: 24px;
+}
+.defaults,
+.phone {
+  display: grid;
+  grid-template-columns: 45% 48%;
+  gap: 7%;
+  padding-block: clamp(62px, 8vw, 120px);
+}
+.phone {
+  align-items: center;
+  grid-template-columns: 54% 39%;
+  padding: 6% 9%;
+  background: var(--highlight);
+  border-radius: 26px;
+}
+.phone img {
+  width: min(90%, 254px);
+  margin: auto;
+  border-radius: 12%/5.5%;
+  box-shadow: 0 12px 26px #2615353b;
+  transform: rotate(5deg);
+}
+.ps {
+  padding-block: 86px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.stamp {
+  width: 106px;
+  transform: rotate(-8deg);
+}
+.ps h2 {
+  font-size: 40px;
+  margin-bottom: 7px;
+}
+.ps .action {
+  margin-left: auto;
+}
+#letter {
+  width: min(94%, 1060px);
+  padding-top: 50px;
+}
+#letter img {
+  width: 100%;
+  max-height: 59vh;
+  object-fit: contain;
+  margin: 18px auto;
+}
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 46% 50%;
+    gap: 4%;
+  }
+  .ps {
+    gap: 18px;
+  }
+  .ps .stamp {
+    width: 75px;
+  }
+}
+@media (max-width: 760px) {
+  .bar {
+    padding-block: 15px;
+  }
+  .hero,
+  .defaults,
+  .phone,
+  ol {
+    grid-template-columns: 100%;
+    gap: 34px;
+  }
+  .copy {
+    grid-column: 1;
+  }
+  .hero {
+    padding: 50px 0 34px;
+    text-align: center;
+  }
+  .label {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: clamp(33px, 10.1vw, 60px);
+  }
+  .copy > p:not(.label, .note) {
+    margin: 20px auto 24px;
+    font-size: 17px;
+  }
+  .note {
+    font-size: 13px;
+  }
+  .envelope {
+    max-width: 436px;
+    width: 90%;
+  }
+  .peek {
+    margin-top: 28px;
+  }
+  ol {
+    margin: 38px 0;
+  }
+  .journey h2 {
+    text-align: left;
+  }
+  .defaults {
+    gap: 4px;
+  }
+  .phone {
+    padding: 48px 7%;
+  }
+  .phone img {
+    width: min(75%, 224px);
+  }
+  .ps {
+    flex-direction: column;
+    text-align: center;
+    padding-block: 60px;
+  }
+  .ps .action {
+    margin: auto;
+  }
+}

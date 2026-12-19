@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>A link from Mail · Oriv for Mac</title>
+    <link rel="icon" href="../assets/icon-512.png" />
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="../common.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="bar wrap">
+      <a class="word" href="#top"><img src="../assets/icon-512.png" alt="" width="42" height="42" />Oriv</a>
+      <nav aria-label="Page">
+        <a href="#journey">How it works</a><a class="secondary" href="#defaults">Defaults</a
+        ><a class="secondary" href="#phone">iPhone</a
+        ><button class="mode" aria-label="Switch appearance">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20 M12 2v20 M15 3v18M18 5v14M20 7v10" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero wrap">
+        <div class="copy">
+          <p class="label">Oriv Browser &nbsp; / &nbsp; Mac</p>
+          <h1>A link from Mail?<br /><em>Open it signed out.</em></h1>
+          <p>
+            Oriv opens links from other apps in a private window by default. Your usual sign-ins stay in their
+            profiles.
+          </p>
+          <button class="action" data-show="get" aria-haspopup="dialog">
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M12 3v13m-6-6 6 6 6-6M4 16v4h16v-4" /></svg
+            >Get Oriv for Mac
+          </button>
+          <p class="note">Public beta v0.30.33 · Free · macOS 26+</p>
+        </div>
+        <div class="stationery">
+          <button
+            aria-label="Open the envelope to inspect Oriv’s private window"
+            aria-haspopup="dialog"
+            data-show="letter"
+            class="envelope"
+          >
+            <span class="inside"></span
+            ><img width="2880" height="1696" src="../assets/mac-private.webp" alt="" /><span class="front"
+              ><span></span></span
+            ><span class="seal"><img src="../assets/Oriv-Mark.svg" alt="" /></span>
+          </button>
+          <button class="peek" data-show="letter" aria-haspopup="dialog">
+            Look inside
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </button>
+        </div>
+      </section>
+      <section id="journey" class="journey">
+        <div class="wrap">
+          <h2>From your inbox to a tab.</h2>
+          <ol>
+            <li>
+              <h3>Open the link.</h3>
+              <p>
+                Click a link in Mail or Messages. Oriv starts a separate private window, away from your regular
+                cookies.
+              </p>
+            </li>
+            <li>
+              <h3>Need to sign in?</h3>
+              <p>
+                Choose a profile in the “Opened privately” banner. Only the address moves. The private window’s
+                cookies and session stay behind.
+              </p>
+            </li>
+            <li>
+              <h3>Done with the page?</h3>
+              <p>
+                Private pages stay out of history. Close the last tab sharing that private data and Oriv
+                discards it. Files you downloaded stay on your Mac.
+              </p>
+            </li>
+          </ol>
+          <figure>
+            <img
+              src="../assets/mac-private.webp"
+              width="2880"
+              height="1696"
+              alt="Oriv’s private start page lists what disappears and what stays"
+            />
+            <figcaption>
+              Private browsing on Mac · Websites and your network can still see your activity.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="defaults wrap" id="defaults">
+        <div>
+          <p class="label">Browser defaults</p>
+          <h2>On the way out.</h2>
+          <p>
+            Sending a page back to someone? Copy Link removes known tracking tags on your device. Copy Original
+            Link keeps the full address.
+          </p>
+        </div>
+        <div>
+          <details open>
+            <summary>Will a sign-in link still work?</summary>
+            <p>
+              Oriv leaves recognised sign-in, checkout and password reset links intact. You can always choose
+              Copy Original Link.
+            </p>
+          </details>
+          <details>
+            <summary>What gets blocked?</summary>
+            <p>
+              Balanced blocking uses bundled rules for ads and trackers. Some streaming sites are exceptions.
+              Open Site Privacy to change the setting for one site.
+            </p>
+          </details>
+          <details>
+            <summary>Does Oriv see the pages I open?</summary>
+            <p>
+              Oriv has no analytics or telemetry. Sites you visit see your IP address. Automatic update checks
+              on Mac contact oriv.dev and GitHub.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="phone" class="wrap phone">
+        <div>
+          <p class="label">Coming to iPhone</p>
+          <h2>A private tab group on your phone.</h2>
+          <p>
+            On iPhone, links from other apps open signed out in a private tab group by default. Private tabs
+            stay on the device, even with iCloud sync on.
+          </p>
+          <p class="note">For iOS 26 or later · TestFlight first, then the App Store</p>
+        </div>
+        <img
+          src="../assets/iphone-private.webp"
+          width="804"
+          height="1748"
+          alt="Private Browsing on iPhone with a private search field"
+        />
+      </section>
+      <section class="wrap ps">
+        <span class="stamp"><img src="../assets/icon-512.png" alt="" /></span>
+        <div>
+          <h2>Oriv for Mac</h2>
+          <p>Free · macOS 26+ · Public beta v0.30.33</p>
+        </div>
+        <button class="action" data-show="get" aria-haspopup="dialog">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M12 3v13m-6-6 6 6 6-6M4 16v4h16v-4" /></svg
+          >Get Oriv for Mac
+        </button>
+      </section>
+    </main>
+    <dialog id="letter" aria-labelledby="letter-title">
+      <button class="close" aria-label="Close" autofocus>×</button>
+      <h2 id="letter-title">Inside a private window</h2>
+      <img src="../assets/mac-private.webp" alt="The private start page in Oriv for Mac" />
+      <p>
+        Private tabs stay out of history. Downloads stay on the Mac and websites can still see your IP address.
+      </p>
+    </dialog>
+    <footer class="end wrap">
+      <a class="word" href="#top"><img src="../assets/icon-512.png" alt="" width="42" height="42" />Oriv</a
+      ><span>Free · Open source · MIT licence</span><a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog id="get" aria-labelledby="get-title">
+      <button class="close" aria-label="Close" autofocus>×</button><img src="../assets/icon-512.png" alt="" />
+      <h2 id="get-title">Oriv for Mac</h2>
+      <p>Free public beta v0.30.33<br />macOS 26 or later · Apple silicon and Intel</p>
+      <p>
+        Visit <strong>oriv.dev</strong> on your Mac. Choose Download for Mac, open the disk image and drag Oriv
+        to Applications.
+      </p>
+      <p class="note">This offline design preview won’t start a download.</p>
+    </dialog>
+  </body>
+</html>

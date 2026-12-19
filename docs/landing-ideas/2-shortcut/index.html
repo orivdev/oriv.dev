@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Find that tab · Oriv for Mac</title>
+    <link rel="icon" href="../assets/icon-512.png" />
+    <link rel="stylesheet" href="../common.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="../common.js"></script>
+    <script defer src="guide.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="wrap bar">
+      <a class="word" href="#top"><img src="../assets/icon-512.png" alt="" width="42" height="42" />Oriv</a>
+      <nav aria-label="Page">
+        <a href="#keys" class="secondary">Shortcut guide</a><a href="#privacy" class="secondary">Privacy</a
+        ><button class="mode" aria-label="Switch appearance">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20 M12 2v20 M15 3v18M18 5v14M20 7v10" />
+          </svg></button
+        ><button class="action" data-show="get" aria-haspopup="dialog">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M12 3v13m-6-6 6 6 6-6M4 16v4h16v-4" /></svg
+          >Get Oriv for Mac
+        </button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero wrap">
+        <h1>
+          Find that tab with
+          <span class="keys" role="img" aria-label="Command T"><kbd>⌘</kbd><kbd>T</kbd></span>
+        </h1>
+        <p>
+          Oriv is a Mac browser that looks through your tabs, bookmarks and history on this device as you type.
+        </p>
+        <div class="figure">
+          <div class="strip"><span>Oriv for Mac</span><span>Address suggestions</span></div>
+          <button
+            class="zoom"
+            data-show="screen"
+            aria-label="View the complete address bar screenshot"
+            aria-haspopup="dialog"
+          >
+            <img
+              src="../assets/mac-address.webp"
+              width="2880"
+              height="1696"
+              alt="Address field with results for dev, grouped by open tab, bookmark and history"
+            /><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div class="edge">
+          <p>Free · macOS 26+ · Public beta v0.30.33</p>
+          <a class="jump" href="#keys"
+            >Learn the keys
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M4 12h16m-6-6 6 6-6 6" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="keys" class="guide wrap">
+        <div class="title">
+          <p>01 / Keyboard</p>
+          <h2>Stay on the keys.</h2>
+        </div>
+        <div class="picker" role="group" aria-label="Show shortcuts for">
+          <button aria-pressed="true" aria-controls="find">Find a page</button
+          ><button aria-pressed="false" aria-controls="move">Move around</button
+          ><button aria-pressed="false" aria-controls="return">Get it back</button>
+        </div>
+        <div aria-live="polite">
+          <dl id="find">
+            <dt>Open the command bar</dt>
+            <dd><kbd>⌘</kbd><kbd>T</kbd></dd>
+            <dt>Choose a result</dt>
+            <dd><kbd>↑</kbd> or <kbd>↓</kbd></dd>
+            <dt>Open it in the background</dt>
+            <dd><kbd>⌘</kbd><kbd>Return</kbd></dd>
+          </dl>
+          <dl id="move" hidden>
+            <dt>Switch to a recent tab</dt>
+            <dd><kbd>Ctrl</kbd><kbd>Tab</kbd></dd>
+            <dt>Go to the next tab</dt>
+            <dd><kbd>⌘</kbd><kbd>⇧</kbd><kbd>]</kbd></dd>
+            <dt>Go to the previous tab</dt>
+            <dd><kbd>⌘</kbd><kbd>⇧</kbd><kbd>[</kbd></dd>
+          </dl>
+          <dl id="return" hidden>
+            <dt>Reopen a closed tab</dt>
+            <dd><kbd>⌘</kbd><kbd>⇧</kbd><kbd>T</kbd></dd>
+            <dt>Look up an archived tab</dt>
+            <dd><kbd>⌘</kbd><kbd>T</kbd></dd>
+            <dt>Find words on the page</dt>
+            <dd><kbd>⌘</kbd><kbd>F</kbd></dd>
+          </dl>
+        </div>
+        <p class="note">
+          The archive holds up to 200 tabs on this Mac. Clearing history clears the archive too.
+        </p>
+      </section>
+      <section id="privacy" class="wrap notes">
+        <div class="title">
+          <p>02 / Privacy</p>
+          <h2>Before you press Return.</h2>
+        </div>
+        <div class="columns">
+          <div>
+            <h3>While you type</h3>
+            <p>
+              Suggestions come from your own open tabs, bookmarks and history. Oriv doesn’t send each letter to
+              a search engine.
+            </p>
+          </div>
+          <div>
+            <h3>When you search</h3>
+            <p>
+              Your chosen search engine receives the query you submit. Websites see your IP address when you
+              visit them.
+            </p>
+          </div>
+          <div>
+            <h3>For a private tab</h3>
+            <p>
+              Press ⌘⇧N. Private pages stay out of history. When the last tab sharing their website data closes,
+              Oriv discards that data.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap last">
+        <div>
+          <p class="number">03 / iPhone</p>
+          <h2>Out of reach of your keyboard?</h2>
+          <p>
+            Oriv for iPhone is coming to TestFlight first, then the App Store. With iCloud sync on, regular tabs
+            and bookmarks can come with you. Your cookies and private tabs stay put.
+          </p>
+          <p class="note">Requires iOS 26 or later</p>
+        </div>
+        <img src="../assets/iphone-tabs.webp" width="804" height="1748" alt="The tab grid on iPhone" />
+      </section>
+      <section class="wrap get">
+        <div>
+          <h2>Oriv for Mac</h2>
+          <p>Free public beta v0.30.33 · macOS 26 or later</p>
+        </div>
+        <button class="action" data-show="get" aria-haspopup="dialog">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M12 3v13m-6-6 6 6 6-6M4 16v4h16v-4" /></svg
+          >Get Oriv for Mac
+        </button>
+      </section>
+    </main>
+    <dialog id="screen" aria-labelledby="screen-title">
+      <button class="close" aria-label="Close" autofocus>×</button>
+      <h2 id="screen-title">Address suggestions</h2>
+      <img src="../assets/mac-address.webp" alt="An existing tab, a bookmark and two history results for dev" />
+    </dialog>
+    <footer class="end wrap">
+      <a class="word" href="#top"><img src="../assets/icon-512.png" alt="" width="42" height="42" />Oriv</a
+      ><span>Free · Open source · MIT licence</span><a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog id="get" aria-labelledby="get-title">
+      <button class="close" aria-label="Close" autofocus>×</button><img src="../assets/icon-512.png" alt="" />
+      <h2 id="get-title">Oriv for Mac</h2>
+      <p>Free public beta v0.30.33<br />macOS 26 or later · Apple silicon and Intel</p>
+      <p>
+        Visit <strong>oriv.dev</strong> on your Mac. Choose Download for Mac, open the disk image and drag Oriv
+        to Applications.
+      </p>
+      <p class="note">This offline design preview won’t start a download.</p>
+    </dialog>
+  </body>
+</html>

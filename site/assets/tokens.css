@@ -1,9 +1,4 @@
 :root {
-  --oriv-vignette-stage: #f4ece2;
-  --oriv-vignette-chrome: rgba(255, 253, 249, 0.92);
-  --oriv-vignette-glass: rgba(255, 250, 244, 0.78);
-  --oriv-vignette-pill: rgba(56, 22, 42, 0.065);
-  --oriv-vignette-bar: rgba(56, 22, 42, 0.12);
   color-scheme: light;
 
   --oriv-bg-canvas: #fcf8f2;
@@ -66,18 +61,12 @@
 
   --oriv-focus-ring: #1755a6;
   --oriv-focus-offset-bg: var(--oriv-bg-canvas);
-
-  --oriv-hero-sky-top: #fdf8f0;
-  --oriv-hero-sky-mid: #fbebd8;
-  --oriv-hero-sky-horizon: #f6c5a2;
-  --oriv-hero-sun: #ffb578;
-  --oriv-hero-sun-halo: rgba(255, 211, 152, 0.62);
 }
 
 :root {
-  --oriv-font-display: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --oriv-font-display: Fraunces, "Display fallback", "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --oriv-font-sans:
-    -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", sans-serif;
+    "Hanken Grotesk", "Text fallback", -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", sans-serif;
   --oriv-font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --oriv-text-xs: 0.75rem;
@@ -170,45 +159,10 @@
   --oriv-icon-sm: 1rem;
   --oriv-icon-md: 1.25rem;
   --oriv-icon-lg: 1.5rem;
-  --mat-warm: linear-gradient(145deg, #f2d2be, #b56272);
-  --mat-cool: linear-gradient(145deg, #b5c8d4, #6f6a8e);
-  --sky-top: #fcf8f2;
-  --sky-mid: #fbead6;
-  --sky-low: #f4c3a0;
-  --celestial: #ffb87a;
-  --celestial-rim: #ffe6be;
-  --halo: #ffcf99;
-  --cloud: #fff7eb;
-  --star-op: 0;
-  --ridge-far: #e5a594;
-  --ridge-mid: #bc757b;
-  --ridge-near: #82465b;
-  --headland: #4e283d;
-  --fore-shore: #2d1626;
-  --mist: #fbe2ca;
-  --water-top: #efa691;
-  --water-mid: #b76677;
-  --water-deep: #5e2f47;
-  --water-glint: #fff0d4;
-  --sail-main: #fff7ea;
-  --sail-shade: #f2c5ae;
-  --sail-jib: #8f2e46;
-  --hull: #2c1524;
-  --beacon: #fff1c7;
-  --beacon-op: 0.35;
-  --bird: #7b4154;
-  --canvas-fade: #fcf8f2;
 }
 
 :root[data-theme="dark"] {
-  --oriv-vignette-stage: #19131e;
-  --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
-  --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
-  --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
-  --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
   color-scheme: dark;
-  --mat-warm: linear-gradient(145deg, #522938, #281523);
-  --mat-cool: linear-gradient(145deg, #273445, #211d33);
   /* Applied inside @media (prefers-color-scheme: dark) :root:not([data-theme="light"])
      and mirrored on :root[data-theme="dark"] */
   --oriv-bg-canvas: #140f17;
@@ -272,54 +226,16 @@
   --oriv-focus-ring: #7ccbff;
   --oriv-focus-offset-bg: var(--oriv-bg-canvas);
 
-  --oriv-hero-sky-top: #140e1a;
-  --oriv-hero-sky-mid: #25162b;
-  --oriv-hero-sky-horizon: #6d3856;
-  --oriv-hero-sun: #fce6c2;
-  --oriv-hero-sun-halo: rgba(218, 146, 156, 0.38);
   --oriv-shadow-xs: 0 1px 2px rgba(6, 2, 10, 0.35);
   --oriv-shadow-sm: 0 4px 14px rgba(6, 2, 10, 0.42);
   --oriv-shadow-md: 0 14px 36px rgba(6, 2, 10, 0.58);
   --oriv-shadow-window: 0 24px 64px -10px rgba(4, 1, 8, 0.78), 0 0 0 1px rgba(255, 232, 240, 0.14);
   --oriv-grain-opacity: 0.035;
-  --sky-top: #140f17;
-  --sky-mid: #24162b;
-  --sky-low: #693554;
-  --celestial: #fbe9c8;
-  --celestial-rim: #fff6e5;
-  --halo: #c7798e;
-  --cloud: #59344e;
-  --star-op: 0.82;
-  --ridge-far: #5b324e;
-  --ridge-mid: #44243e;
-  --ridge-near: #311a30;
-  --headland: #221224;
-  --fore-shore: #140b17;
-  --mist: #613452;
-  --water-top: #613350;
-  --water-mid: #381d34;
-  --water-deep: #1b0f1e;
-  --water-glint: #fce4c4;
-  --sail-main: #f2dec8;
-  --sail-shade: #be9498;
-  --sail-jib: #b84962;
-  --hull: #130a16;
-  --beacon: #ffe1a8;
-  --beacon-op: 0.92;
-  --bird: #9e687e;
-  --canvas-fade: #140f17;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --oriv-vignette-stage: #19131e;
-    --oriv-vignette-chrome: rgba(38, 29, 45, 0.94);
-    --oriv-vignette-glass: rgba(52, 39, 62, 0.76);
-    --oriv-vignette-pill: rgba(255, 232, 240, 0.08);
-    --oriv-vignette-bar: rgba(255, 232, 240, 0.14);
     color-scheme: dark;
-    --mat-warm: linear-gradient(145deg, #522938, #281523);
-    --mat-cool: linear-gradient(145deg, #273445, #211d33);
     /* Applied inside @media (prefers-color-scheme: dark) :root:not([data-theme="light"])
        and mirrored on :root[data-theme="dark"] */
     --oriv-bg-canvas: #140f17;
@@ -383,41 +299,10 @@
     --oriv-focus-ring: #7ccbff;
     --oriv-focus-offset-bg: var(--oriv-bg-canvas);
 
-    --oriv-hero-sky-top: #140e1a;
-    --oriv-hero-sky-mid: #25162b;
-    --oriv-hero-sky-horizon: #6d3856;
-    --oriv-hero-sun: #fce6c2;
-    --oriv-hero-sun-halo: rgba(218, 146, 156, 0.38);
     --oriv-shadow-xs: 0 1px 2px rgba(6, 2, 10, 0.35);
     --oriv-shadow-sm: 0 4px 14px rgba(6, 2, 10, 0.42);
     --oriv-shadow-md: 0 14px 36px rgba(6, 2, 10, 0.58);
     --oriv-shadow-window: 0 24px 64px -10px rgba(4, 1, 8, 0.78), 0 0 0 1px rgba(255, 232, 240, 0.14);
     --oriv-grain-opacity: 0.035;
-    --sky-top: #140f17;
-    --sky-mid: #24162b;
-    --sky-low: #693554;
-    --celestial: #fbe9c8;
-    --celestial-rim: #fff6e5;
-    --halo: #c7798e;
-    --cloud: #59344e;
-    --star-op: 0.82;
-    --ridge-far: #5b324e;
-    --ridge-mid: #44243e;
-    --ridge-near: #311a30;
-    --headland: #221224;
-    --fore-shore: #140b17;
-    --mist: #613452;
-    --water-top: #613350;
-    --water-mid: #381d34;
-    --water-deep: #1b0f1e;
-    --water-glint: #fce4c4;
-    --sail-main: #f2dec8;
-    --sail-shade: #be9498;
-    --sail-jib: #b84962;
-    --hull: #130a16;
-    --beacon: #ffe1a8;
-    --beacon-op: 0.92;
-    --bird: #9e687e;
-    --canvas-fade: #140f17;
   }
 }

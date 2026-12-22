@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.38</title>
+      <pubDate>Tue, 22 Dec 2026 15:29:45 GMT</pubDate>
+      <sparkle:version>89</sparkle:version>
+      <sparkle:shortVersionString>0.30.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.38</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;See where a link goes on Mac.&lt;/strong&gt; Point at a link and its address appears at the bottom of the page, with the site's name standing out. It moves aside when the pointer is in its corner.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zoom is remembered for each site.&lt;/strong&gt; Zoom in on a site once and it opens at that size next time, in every tab, on Mac and iPhone. Private tabs forget it. A new default zoom now applies to open pages straight away. The zoom choices are kept on this device and cleared with site permissions or Forget Site.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A notice when a page fills the screen on Mac.&lt;/strong&gt; It names the site and shows that esc exits, then fades.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer help with addresses on Mac.&lt;/strong&gt; An address Oriv can't open now gets a short message under the address field instead of an alert. What you typed stays there to correct, or you can search for it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zoom percentages are exact.&lt;/strong&gt; 115% no longer shows as 114%.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.38/Oriv-0.30.38-macOS.dmg" length="18275067" type="application/octet-stream" sparkle:edSignature="NeXb0bx8Xhy5mPf66b8Hu0DsJG8EbIIieGEpqKzehOZjZ7TPN//d2jIufAI0zAbSe0Qm6lu3+OtPOhdau0XCDQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.37</title>
       <pubDate>Tue, 22 Dec 2026 10:17:50 GMT</pubDate>
       <sparkle:version>88</sparkle:version>

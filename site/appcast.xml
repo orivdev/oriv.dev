@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.37</title>
+      <pubDate>Tue, 22 Dec 2026 10:17:50 GMT</pubDate>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>0.30.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.37</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Links open sooner when Oriv isn't running.&lt;/strong&gt; Oriv on Mac prepares more in the background as it starts, and the link uses the empty tab instead of leaving a blank one behind.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less work on every page.&lt;/strong&gt; The large script that answers cookie banners now loads only on pages that seem to have one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A blocking list almost half the size.&lt;/strong&gt; Rules that could never match are gone, so the list is ready sooner after an update. The same ads and trackers are blocked. On Mac and iPhone, Oriv also deletes older copies of the list.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Quieter background tabs on Mac.&lt;/strong&gt; Tabs with paused video or audio are no longer woken every minute.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Icons keep loading.&lt;/strong&gt; Leaving a page while Oriv was fetching its icon from another address could hold on to that tab in memory and, after many such pages, stop new icons from loading.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.37/Oriv-0.30.37-macOS.dmg" length="18193628" type="application/octet-stream" sparkle:edSignature="4CgHiq52ToCjozgN/wf9srX5mb12oHdzYawdQm6g4mZ6PQ+ZN/Xyxliu7TUN/+LZONeOZNm29oZz1VENrEdWDA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.36</title>
       <pubDate>Tue, 22 Dec 2026 08:07:11 GMT</pubDate>
       <sparkle:version>87</sparkle:version>

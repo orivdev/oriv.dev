@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.42</title>
+      <pubDate>Tue, 22 Dec 2026 23:48:01 GMT</pubDate>
+      <sparkle:version>93</sparkle:version>
+      <sparkle:shortVersionString>0.30.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.42</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pages load with less work on Mac.&lt;/strong&gt; The turning ring on a loading tab and the progress line in the address bar now run apart from the rest of Oriv. In our tests, that cut Oriv's own work during a page load by about 70%. They look the same as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Faster switching between tabs on Mac.&lt;/strong&gt; The window now updates once per switch instead of twice. In our tests a page appeared in 41 thousandths of a second instead of 48.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Steadier tab dragging on Mac.&lt;/strong&gt; A short tab list no longer jumps for a moment when you start dragging a tab.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.42/Oriv-0.30.42-macOS.dmg" length="18287906" type="application/octet-stream" sparkle:edSignature="N1s59xsnBah+cmkV6Np6zKjfUsmUa+7csnPgFwWMIyL05YUQ7CojjxAYworGdZZ2CltiCqCA6m9knUqCc8gzDQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.41</title>
       <pubDate>Tue, 22 Dec 2026 22:04:18 GMT</pubDate>
       <sparkle:version>92</sparkle:version>

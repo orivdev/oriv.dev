@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.34</title>
+      <pubDate>Tue, 22 Dec 2026 01:14:49 GMT</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.30.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.34</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;All your verification codes in one place.&lt;/strong&gt; &lt;strong&gt;Codes&lt;/strong&gt;, at the top of Oriv Passwords on Mac and iPhone, shows every login's current code with the time it has left. Copy one with a click or a tap. Codes are worked out on your device, with no server, and sync through your iCloud with the rest of your passwords.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Two-page sign-ins.&lt;/strong&gt; After you fill your username, the same login is ready on the password page. Before, Oriv offered nothing there for a minute.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new strong password is never lost.&lt;/strong&gt; When you use one to change a password, Oriv keeps it safely next to the current one until you confirm the change. If you miss the prompt, the login asks &lt;strong&gt;Did this password change?&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oriv asks to save after you're signed in.&lt;/strong&gt; If the page asks for the password again, Oriv takes it as mistyped and doesn't offer to save it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Verification codes fill on more websites&lt;/strong&gt;, including ones that split the code into boxes or label the field in their own way. A code about to run out is never filled: Oriv waits a moment for the next one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Copied passwords stay on your Mac.&lt;/strong&gt; Passwords, codes and recovery keys you copy no longer reach your other devices through Universal Clipboard.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.34/Oriv-0.30.34-macOS.dmg" length="18405672" type="application/octet-stream" sparkle:edSignature="i15IcSa+g75/n0wx+3xPBnVeQ4kRMPYn1F8LRyU0Wj9twxzySdoczQSSjHkAdMcPNGSY0hAYEiE5uenZxccZAg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.33</title>
       <pubDate>Fri, 18 Dec 2026 04:50:08 GMT</pubDate>
       <sparkle:version>84</sparkle:version>

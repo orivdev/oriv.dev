@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.40</title>
+      <pubDate>Tue, 22 Dec 2026 20:40:55 GMT</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>0.30.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.40</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Undo changes to your tabs on Mac.&lt;/strong&gt; ⌘Z brings back the tab you just closed, in its old place, and ⇧⌘Z closes it again. It also takes back Close Other Tabs, pinning, moving, and opening or separating a split. The Edit menu names what it will undo. Undo leaves alone anything you've done since, and never brings back private tabs. Clearing history or forgetting a site also clears what undo remembers.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Site icons in the tab grid on iPhone.&lt;/strong&gt; Each tab shows its site's icon instead of a letter. The close button stays readable over any page, and the private tab you're on has a purple border.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Your sites stay in reach on iPhone.&lt;/strong&gt; Tapping the address bar keeps your bookmarks and frequently visited sites on screen until you type. Before, the page went blank.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidier iPhone screens.&lt;/strong&gt; Ad blocking comes first under Privacy, Acknowledgments moved to About, and Sync, Appearance, Bookmarks and History now match the other screens. Start page tiles no longer leave a gap under short names.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less memory after switching profiles on iPhone.&lt;/strong&gt; If a page was busy as you switched, Oriv now tries a few more times to put that page to sleep. Before, it could stay in memory.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Small fixes on Mac and iPhone.&lt;/strong&gt; A site's settings show its address without ":443", and the System appearance has its own preview, half light and half dark.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.40/Oriv-0.30.40-macOS.dmg" length="18460086" type="application/octet-stream" sparkle:edSignature="tOeheHLzJbfaqhIJ+SVf5gmYOUx881uZpBPZr+EVfRpuWM8VN9PwJfc573dPA0IYYE3L6spp7GVvArvj9yMjBg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.39</title>
       <pubDate>Tue, 22 Dec 2026 17:07:42 GMT</pubDate>
       <sparkle:version>90</sparkle:version>

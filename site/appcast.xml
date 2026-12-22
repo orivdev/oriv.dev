@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.41</title>
+      <pubDate>Tue, 22 Dec 2026 22:04:18 GMT</pubDate>
+      <sparkle:version>92</sparkle:version>
+      <sparkle:shortVersionString>0.30.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.41</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your last page comes back sooner when you open Oriv on Mac.&lt;/strong&gt; In our tests on a rested Mac, a small page appeared in 0.68 seconds instead of 0.73, and starting up took 13% less work.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;No wait for the blocking lists on a busy Mac.&lt;/strong&gt; Oriv now finds its ad and tracker lists while the window is still opening. Before, the first page could wait up to a third of a second for them. Pages still never load without protection.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.41/Oriv-0.30.41-macOS.dmg" length="18289725" type="application/octet-stream" sparkle:edSignature="k3RiRw44kzQHwkP4wNFuF4u/JU37EQnPJtQKJxd0Y/3hy1L/nbbAODNQ5R6EK2a91OOEFHREXjAlLS4/yognCQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.40</title>
       <pubDate>Tue, 22 Dec 2026 20:40:55 GMT</pubDate>
       <sparkle:version>91</sparkle:version>

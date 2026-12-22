@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.36</title>
+      <pubDate>Tue, 22 Dec 2026 08:07:11 GMT</pubDate>
+      <sparkle:version>87</sparkle:version>
+      <sparkle:shortVersionString>0.30.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.36</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Open tabs save promptly on a busy Mac or iPhone.&lt;/strong&gt; Saving could lag by a couple of seconds when the device was hot or under load, so a crash in that moment could lose your latest tab changes. Saves no longer wait for a quiet moment.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.36/Oriv-0.30.36-macOS.dmg" length="18519529" type="application/octet-stream" sparkle:edSignature="6YlBy+a5kSUU0rRq3sVH07iAJw2iF/WZM/QQAt5Ph/hgH01WYfSRQVybp59izSFZEmqznXZrOhDdvdHyep99DA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.35</title>
       <pubDate>Tue, 22 Dec 2026 03:58:02 GMT</pubDate>
       <sparkle:version>86</sparkle:version>

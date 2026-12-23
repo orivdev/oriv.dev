@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.47</title>
+      <pubDate>Wed, 23 Dec 2026 09:20:39 GMT</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.30.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.47</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Close duplicate tabs.&lt;/strong&gt; One command closes the extra tabs when a page is open more than once, and keeps the one you used last. Pinned tabs, tabs in a split, and tabs that are playing something or hold text you typed stay open. On Mac, right-click a tab, or press ⌘T and type "duplicate". On iPhone, use the tab view's menu. ⌘Z brings them back on Mac.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sort your tabs.&lt;/strong&gt; Put them in order by site, by title or by last used. Pinned tabs stay where they are, and split tabs stay together.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Earlier tabs.&lt;/strong&gt; Oriv now keeps the tabs you had open at the end of each day, for the last seven days you used it. Open one page or a whole day again from the Library. They stay on your device, private tabs are never included, and clearing your history removes them.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.47/Oriv-0.30.47-macOS.dmg" length="18871309" type="application/octet-stream" sparkle:edSignature="d3rBkZ/55G4QDIk2nubqb4BAE38r6ocCRW/Xv6pDRRYGg79ZZIM5e5/AGd/bYWxyPqaHcPVnvpvdjJTlJYfEDA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.45</title>
       <pubDate>Wed, 23 Dec 2026 06:52:58 GMT</pubDate>
       <sparkle:version>96</sparkle:version>

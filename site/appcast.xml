@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.43</title>
+      <pubDate>Wed, 23 Dec 2026 00:56:35 GMT</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>0.30.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.43</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Look at a link without leaving the page, on Mac.&lt;/strong&gt; Shift-click a link and its page opens in a card over the one you're on. Press Esc or click outside to close it, or ⌘O to keep it as a tab. You can also open both side by side. The right-click menu has Preview Link too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Previews leave nothing behind.&lt;/strong&gt; A preview isn't in your tab list or your History unless you keep it, and a preview from a private tab stays private. If you typed something in it, Oriv asks before closing it. You can turn off Shift-click in Settings → General → Tabs.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.43/Oriv-0.30.43-macOS.dmg" length="18369289" type="application/octet-stream" sparkle:edSignature="dn2nv3yer9t7gooSA43pD9wSWv9z0N97TFGJtW3Sqs70ngymogVduCHyp1I/VzSfnLKvtV2etQVc6bW/jiC5Dg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.42</title>
       <pubDate>Tue, 22 Dec 2026 23:48:01 GMT</pubDate>
       <sparkle:version>93</sparkle:version>

@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.45</title>
+      <pubDate>Wed, 23 Dec 2026 06:52:58 GMT</pubDate>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>0.30.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.45</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Send links to the right profile, on Mac.&lt;/strong&gt; Link rules choose where links from other apps open. Pick an app, a site, or both, and a profile or a private window. For example, everything from Slack can open in Work. A rule can cover part of a site, such as github.com/acme.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See what a rule does before you rely on it.&lt;/strong&gt; Paste a link in the box under your rules to see where it would open and which rule decides. The first rule that matches is used, and you can change their order. Find them in Settings → General → Link rules. Without rules, links open as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sites can ask for your location on Mac.&lt;/strong&gt; Maps, delivery and weather sites that ask now get a question from Oriv, naming the site. Allow or refuse once, or have Oriv remember. Change your answer later from the site information button by the address. The first time, macOS also asks whether Oriv may use your location. A site embedded in a page is named separately and asked about every time.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save as PDF from the print window works again on Mac.&lt;/strong&gt; The preview looked right, but the saved file had only blank pages. A page's own Print button now works too.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.45/Oriv-0.30.45-macOS.dmg" length="18713431" type="application/octet-stream" sparkle:edSignature="KvY5Kb/ZZ8bKHhxLmUr7c9oevk35n7Mk2nwNGxkxif3K8q05kKGpNKzacUsG6/ksKmREkE4W7U9bEt6iQa9uAA==" />
+    </item>
+    <item>
       <title>Oriv 0.30.44</title>
       <pubDate>Wed, 23 Dec 2026 02:35:36 GMT</pubDate>
       <sparkle:version>95</sparkle:version>

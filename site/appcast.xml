@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.48</title>
+      <pubDate>Wed, 23 Dec 2026 13:11:49 GMT</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>0.30.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.48</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Hide part of a page.&lt;/strong&gt; Take away a banner, a sign-up panel or a sidebar you never want to see. On Mac, press ⌃⌘H or right-click the part and choose Hide This Part. On iPhone, open the page menu and choose Hide Part of Page. Make the choice larger or smaller before you hide it, and undo it if it was the wrong one.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;It stays hidden.&lt;/strong&gt; Oriv tells you whether a part will be hidden on the whole site or only on that page. If a panel had stopped the page from scrolling, it scrolls again. Bring everything back from Site Privacy. What you hide stays on your device, and private tabs forget it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save a whole page as a picture.&lt;/strong&gt; Get one image from the top of the page to the bottom, including what is scrolled out of view. On Mac, use File → Save Page as Picture. On iPhone, use the page menu, then save it to Photos or Files, or share it.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.48/Oriv-0.30.48-macOS.dmg" length="18990550" type="application/octet-stream" sparkle:edSignature="PAuSYJ2u9T1VmdIaAjBzaqZlfXn4Pc+dqqs81otwScE7DVFrmpjbLyDb7nJQMrrsH9Diii5DuWNvZ26x38IVCw==" />
+    </item>
+    <item>
       <title>Oriv 0.30.47</title>
       <pubDate>Wed, 23 Dec 2026 09:20:39 GMT</pubDate>
       <sparkle:version>98</sparkle:version>

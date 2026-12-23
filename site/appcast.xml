@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 0.30.44</title>
+      <pubDate>Wed, 23 Dec 2026 02:35:36 GMT</pubDate>
+      <sparkle:version>95</sparkle:version>
+      <sparkle:shortVersionString>0.30.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v0.30.44</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Open links from other apps in a small window, on Mac.&lt;/strong&gt; A link you click in Mail or Slack can open in a compact window with only the page, on the display you're using. Press Esc to close it, or ⌘O to open it in a full window with everything you typed still there. Turn it on in Settings → General → External links. It's off to begin with.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;It keeps to your privacy choice.&lt;/strong&gt; If links from other apps open privately, the small window is private too, with its own session that ends when you close it. You can also open the page in any of your profiles from its header.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v0.30.44/Oriv-0.30.44-macOS.dmg" length="18479179" type="application/octet-stream" sparkle:edSignature="K/Pa5A8HJxRISAA30iIT2f9vyzZSpNrKTE7IQadET9CXYDZ7x72D5Mgz5LTDXRv4m9Wt6TiiN5wtKYAEN7KbBg==" />
+    </item>
+    <item>
       <title>Oriv 0.30.43</title>
       <pubDate>Wed, 23 Dec 2026 00:56:35 GMT</pubDate>
       <sparkle:version>94</sparkle:version>

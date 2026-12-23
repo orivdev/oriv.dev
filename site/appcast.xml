@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.0</title>
+      <pubDate>Wed, 23 Dec 2026 18:26:44 GMT</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;p&gt;Oriv leaves its public beta. Everything from the beta is here, and your tabs, bookmarks, history and passwords stay as they are.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Translate a page.&lt;/strong&gt; When a page is in a language you don't read, a translate button appears in the address bar. Click it to read the page in your own language, with its links, layout and pictures where they were. You can also choose Translate Page from the page menu, or press ⌘T and type "translate" on Mac.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;It happens on your device.&lt;/strong&gt; The page's text never leaves your Mac or iPhone, in private tabs too. If a language isn't on your device yet, Oriv offers to download it from Apple first. The languages are the ones Apple's translator has.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;What you're looking at comes first.&lt;/strong&gt; The part on screen is translated before the rest, and more follows as you scroll. Other pages you open on the same site are translated too, until you choose Show Original, which brings the page back without reloading it. Pages are never translated until you ask.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords is no longer marked as a beta.&lt;/strong&gt; It's still optional, and off until you turn it on.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.0/Oriv-1.0-macOS.dmg" length="19157514" type="application/octet-stream" sparkle:edSignature="+pJwo0oiWqfy7p3kXPiGMfuB58l3ADNCCI1Uiev912/FhYsIxMLtsSiuC9mn9UKkQRVZM9DA8PWQa/YCg9MjAQ==" />
+    </item>
+    <item>
       <title>Oriv 0.30.48</title>
       <pubDate>Wed, 23 Dec 2026 13:11:49 GMT</pubDate>
       <sparkle:version>99</sparkle:version>

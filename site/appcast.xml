@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.7</title>
+      <pubDate>Thu, 24 Dec 2026 23:38:26 GMT</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.7</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Ask about this page, on Mac.&lt;/strong&gt; Press ⌃⌘A or choose Ask about This Page in the page menu. The assistant opens beside the page. It’s off until you turn it on in Settings → Assistant.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Choose who answers.&lt;/strong&gt; Apple Intelligence answers on your Mac. For Claude or GPT, add your own API key. Oriv shows where your question and page text will go before you send. Anthropic or OpenAI bills you directly.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Know its limits.&lt;/strong&gt; Apple Intelligence reads only parts of a long page and says so under the answer. It can miss exceptions or repeat a false claim from a page, so check important details.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Compare pages.&lt;/strong&gt; Add up to five tabs from the same profile, or remove the current page to ask without it. Private tabs stay private.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pick up where you left off.&lt;/strong&gt; Each tab keeps its conversation until you clear it, close the tab or quit Oriv. Oriv never saves it to disk.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: removing an extension, on Mac,&lt;/strong&gt; could in rare cases stop another one you had just added from saving its first settings.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.7/Oriv-1.7-macOS.dmg" length="21360920" type="application/octet-stream" sparkle:edSignature="Sx4+jXopENwGFbPOEmbMdktveGh4XIWTfNorzMUnx7ikZXQ9JZyBc9Il5gwlAuZjdq/YoXkddpkieMPasunABg==" />
+    </item>
+    <item>
       <title>Oriv 1.6</title>
       <pubDate>Thu, 24 Dec 2026 20:06:38 GMT</pubDate>
       <sparkle:version>107</sparkle:version>

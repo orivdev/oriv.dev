@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.6</title>
+      <pubDate>Thu, 24 Dec 2026 20:06:38 GMT</pubDate>
+      <sparkle:version>107</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.6</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv in your terminal, on Mac.&lt;/strong&gt; The new &lt;code&gt;oriv&lt;/code&gt; command opens and reads web pages from Terminal, a script or any AI agent. Try &lt;code&gt;oriv open example.com&lt;/code&gt;, &lt;code&gt;oriv find &amp;quot;text&amp;quot;&lt;/code&gt; or &lt;code&gt;oriv picture&lt;/code&gt;. Settings → AI Agents has the line that sets it up.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;You still approve each website.&lt;/strong&gt; The command asks in Oriv before it reads a site, and you choose for how long. Commands in one terminal window share that permission, and other windows and programs ask for their own.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See who is asking.&lt;/strong&gt; Oriv now checks which program wants to read a page and who signed it, such as Claude Code, signed by Anthropic. If it can't confirm the name, it says so.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Reading only.&lt;/strong&gt; The command can't click, type, download or see private tabs and passwords.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Agents connect in a new way.&lt;/strong&gt; Copy the new line from Settings → AI Agents to have Oriv recognize your agent. The old way still works, but is shown as not confirmed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: saving in Oriv Passwords could crash Oriv, on Mac.&lt;/strong&gt; Saving, canceling or locking while you were still in a field could close Oriv. What you typed last is now saved with the rest.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: reloading a page before it first appeared.&lt;/strong&gt; Pressing Reload while a slow page was still opening could leave it loading forever.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed: deleting a profile you just used&lt;/strong&gt; could show an error when its last page was still closing. Oriv now waits a moment and tries again.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.6/Oriv-1.6-macOS.dmg" length="20937389" type="application/octet-stream" sparkle:edSignature="ri3VtJS/aGcvH75Wp+fPVqx9o0Nupvj9FpMu2fE/R3Gt1Idj6yfu6ub7eZC8LWauP/PMjFZeVKnmIhpfCGlSDA==" />
+    </item>
+    <item>
       <title>Oriv 1.5</title>
       <pubDate>Thu, 24 Dec 2026 14:11:26 GMT</pubDate>
       <sparkle:version>106</sparkle:version>

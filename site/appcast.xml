@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.3</title>
+      <pubDate>Thu, 24 Dec 2026 07:08:27 GMT</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.3</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Extensions, on Mac.&lt;/strong&gt; Settings → Extensions has a short list that Oriv has tested: Dark Reader gives bright websites a dark look, SponsorBlock skips sponsor messages inside YouTube videos, and Obsidian Web Clipper saves pages to your notes. None is on until you add it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Know what each one can see.&lt;/strong&gt; An extension comes from another maker, and it can read the pages it works on. Oriv says which pages those are, and what the extension contacts, before you add it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kept to one profile.&lt;/strong&gt; An extension runs only in the profile you add it to, and never in private tabs. Removing it also deletes what it saved there. Reload a page that's already open to see the change.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Only the version Oriv tested.&lt;/strong&gt; Oriv downloads an extension from its maker's releases and uses it only if it's exactly the file that was tested. Newer versions come with Oriv's own updates, and one that can see more asks you first.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One button in the toolbar.&lt;/strong&gt; Open an extension from there. With more than one, it's a menu.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixed:&lt;/strong&gt; a Settings search result could stay hidden below the window, and deleting a profile right after using it could show an error.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.3/Oriv-1.3-macOS.dmg" length="20135757" type="application/octet-stream" sparkle:edSignature="8WTju72V1PYfITAiI9FPQRtrfpLGjfHkTeWZeFNOAsNIjujh+Sqd6iNlu0VutLuUoV5ngS+bb1S/pS9MXHtfCg==" />
+    </item>
+    <item>
       <title>Oriv 1.2</title>
       <pubDate>Thu, 24 Dec 2026 04:41:51 GMT</pubDate>
       <sparkle:version>103</sparkle:version>

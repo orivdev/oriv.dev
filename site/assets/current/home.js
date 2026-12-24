@@ -92,11 +92,10 @@ for (const picture of document.querySelectorAll(
     full.alt = image.alt;
     full.sizes = "2304px";
     full.srcset = source && matchMedia(source.media).matches ? source.srcset : image.srcset;
-    full.width = button.matches(".shot")
-      ? 1440
-      : button.matches(".vault")
-        ? 860
-        : Number(image.getAttribute("width"));
+    full.width = Number(image.getAttribute("width"));
+    if (button.matches(".shot")) full.width = 1440;
+    if (button.matches(".vault")) full.width = 860;
+    if (button.matches(".privacy-shot")) full.width = 520;
     full.height = Math.round((full.width * image.getAttribute("height")) / image.getAttribute("width"));
     frame.replaceChildren(full);
     button.focus({ preventScroll: true });

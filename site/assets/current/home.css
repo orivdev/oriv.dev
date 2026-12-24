@@ -504,7 +504,7 @@ body:has(#profile2:checked) .follow .p2 {
 }
 .privacy-shot,
 .preview-phone {
-  width: min(100%, 338px);
+  max-width: 370px;
   margin: auto;
   border-radius: 25px;
 }
@@ -642,9 +642,6 @@ body:has(#profile2:checked) .follow .p2 {
   }
   .follow picture {
     transform: translateY(-10%);
-  }
-  .privacy-shot {
-    width: min(100%, 325px);
   }
   .split {
     aspect-ratio: 1.36;

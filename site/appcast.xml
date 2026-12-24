@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.2</title>
+      <pubDate>Thu, 24 Dec 2026 04:41:51 GMT</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.2</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Summarize a page.&lt;/strong&gt; Choose Summarize Page from the page menu, or press ⌘T and type "summarize" on Mac. Oriv gives you a few short points that cover the page from start to finish, and they appear as they're ready.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See where each point came from.&lt;/strong&gt; Choose a point and the page scrolls to the passage behind it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;It happens on your device.&lt;/strong&gt; Summaries are made by Apple Intelligence on your Mac or iPhone, in private tabs too. The page's text isn't sent anywhere, nothing is saved, and Oriv never summarizes a page until you ask.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Checked before you see it.&lt;/strong&gt; Oriv leaves out a point if it has a number that isn't in that part of the page. A summary can still be wrong, so check anything important.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;What it needs.&lt;/strong&gt; Apple Intelligence has to be turned on, on a Mac with Apple silicon or an iPhone 15 Pro or later. Other devices don't show the command. Apple's model doesn't read every language, and Oriv says so when it can't.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.2/Oriv-1.2-macOS.dmg" length="19842936" type="application/octet-stream" sparkle:edSignature="JQkiwHq6zBoNriIq0m0VPj6AZMTTvuRrcZKel/u5RjjMIY8nOVei+QGl8YsegglVF1hZSBqjB/F2zzegNuXiCA==" />
+    </item>
+    <item>
       <title>Oriv 1.1</title>
       <pubDate>Wed, 23 Dec 2026 23:32:12 GMT</pubDate>
       <sparkle:version>102</sparkle:version>

@@ -1,75 +1,221 @@
-<!DOCTYPE html><html lang="en"><head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-dns-prefetch-control" content="off">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Oriv — A private browser for Mac and iPhone</title>
-    <meta name="description" content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight.">
-    <link rel="canonical" href="https://oriv.dev/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Oriv">
-    <meta property="og:url" content="https://oriv.dev/">
-    <meta property="og:title" content="Oriv — A private browser for Mac and iPhone">
-    <meta property="og:description" content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight.">
-    <meta property="og:image" content="https://oriv.dev/assets/og.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Oriv — Quiet by design.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Oriv — A private browser for Mac and iPhone">
-    <meta name="twitter:description" content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight.">
-    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg">
-    <meta name="theme-color" content="#c8d9df">
-    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" href="/assets/current/manrope.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="preload" href="/assets/current/dm-sans.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="stylesheet" href="/assets/current/home.css">
-<script>try{const theme=localStorage.getItem('oriv-theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme}catch{}</script>
-<script src="/assets/current/home.js" defer=""></script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Oriv",
-  "url": "https://oriv.dev/",
-  "description": "Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight.",
-  "operatingSystem": [
-    "macOS 26 or later",
-    "iOS 26 or later"
-  ],
-  "applicationCategory": "BrowserApplication",
-  "isAccessibleForFree": true,
-  "license": "https://github.com/orivdev/browser/blob/main/LICENSE",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
-}</script></head>
+    <meta
+      name="description"
+      content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight."
+    />
+    <link rel="canonical" href="https://oriv.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/" />
+    <meta property="og:title" content="Oriv — A private browser for Mac and iPhone" />
+    <meta
+      property="og:description"
+      content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oriv — A private browser for Mac and iPhone" />
+    <meta
+      name="twitter:description"
+      content="Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#c8d9df" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/current/manrope.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="preload" href="/assets/current/dm-sans.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="stylesheet" href="/assets/current/home.css" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <script src="/assets/current/home.js" defer=""></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Oriv",
+        "url": "https://oriv.dev/",
+        "description": "Oriv is a free, open-source browser for Mac and iPhone. Block ads and trackers, separate your profiles and use Split View. Download for Mac. iPhone is on TestFlight.",
+        "operatingSystem": ["macOS 26 or later", "iOS 26 or later"],
+        "applicationCategory": "BrowserApplication",
+        "isAccessibleForFree": true,
+        "license": "https://github.com/orivdev/browser/blob/main/LICENSE",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header>
       <nav class="wrap" aria-label="Main">
-        <a href="#main" class="brand"><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42">Oriv</a><a class="mobile" href="#iphone">iPhone</a><a href="#privacy">Privacy</a><a href="#tabs">Tabs</a><a href="#read">Reading</a><a href="#passwords">Passwords</a><a href="#iphone">iPhone</a><button type="button" id="theme-toggle" hidden="" aria-label="Switch theme"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path></path></svg></button><a href="#download" class="navget">Get Oriv ↓</a>
+        <a href="#main" class="brand"
+          ><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42" />Oriv</a
+        ><a class="mobile" href="#iphone">iPhone</a><a href="#privacy">Privacy</a><a href="#tabs">Tabs</a
+        ><a href="#read">Reading</a><a href="#passwords">Passwords</a><a href="#iphone">iPhone</a
+        ><button type="button" id="theme-toggle" hidden="" aria-label="Switch theme">
+          <svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path></path>
+          </svg></button
+        ><a href="#download" class="navget">Get Oriv ↓</a>
       </nav>
     </header>
     <main id="main" tabindex="-1">
-      <section id="opening"><div class="sea"><img src="/assets/current/sea-640.webp" srcset="/assets/current/sea-640.webp 640w, /assets/current/sea-1024.webp 1024w, /assets/current/sea-1600.webp 1600w, /assets/current/sea-2400.webp 2400w" sizes="100vw" width="640" height="427" alt="" fetchpriority="high"></div>
+      <section id="opening">
+        <div class="sea">
+          <img
+            src="/assets/current/sea-640.webp"
+            srcset="
+              /assets/current/sea-640.webp   640w,
+              /assets/current/sea-1024.webp 1024w,
+              /assets/current/sea-1600.webp 1600w,
+              /assets/current/sea-2400.webp 2400w
+            "
+            sizes="100vw"
+            width="640"
+            height="427"
+            alt=""
+            fetchpriority="high"
+          />
+        </div>
         <div class="wrap">
-          <h1>One browser. <span>Many sides of you.</span></h1><p class="lead">
-                Oriv is a free, private browser for Mac and iPhone. It blocks
-                ads and trackers and collects nothing about you.
-              </p><p class="spec">Oriv <span class="oriv-version">v1.1</span> · macOS 26+ · Apple silicon and Intel</p><a class="get" href="#download" data-download="" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg>Download for Mac</a><div class="switcher">
-                <fieldset class="choice profile">
-                  <legend>Choose a Mac profile</legend>
-                  <input id="profile0" type="radio" name="profile" checked=""><label for="profile0">Personal</label><input id="profile1" type="radio" name="profile"><label for="profile1">Work</label><input id="profile2" type="radio" name="profile"><label for="profile2">Study</label>
-                </fieldset>
-                <div class="stack">
-                  <picture class="mac p0"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/personal-dark-480.webp 480w, /assets/current/personal-dark-800.webp 800w, /assets/current/personal-dark-1200.webp 1200w, /assets/current/personal-dark-1680.webp 1680w, /assets/current/personal-dark-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"><img src="/assets/current/personal-light-480.webp" srcset="/assets/current/personal-light-480.webp 480w, /assets/current/personal-light-800.webp 800w, /assets/current/personal-light-1200.webp 1200w, /assets/current/personal-light-1680.webp 1680w, /assets/current/personal-light-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" width="480" height="283" alt="Oriv on Mac in the personal profile" fetchpriority="high"></picture><picture class="mac p1"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/work-dark-480.webp 480w, /assets/current/work-dark-800.webp 800w, /assets/current/work-dark-1200.webp 1200w, /assets/current/work-dark-1680.webp 1680w, /assets/current/work-dark-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"><img src="/assets/current/work-light-480.webp" srcset="/assets/current/work-light-480.webp 480w, /assets/current/work-light-800.webp 800w, /assets/current/work-light-1200.webp 1200w, /assets/current/work-light-1680.webp 1680w, /assets/current/work-light-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" width="480" height="283" alt="Oriv on Mac in the work profile" loading="lazy"></picture><picture class="mac p2"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/study-dark-480.webp 480w, /assets/current/study-dark-800.webp 800w, /assets/current/study-dark-1200.webp 1200w, /assets/current/study-dark-1680.webp 1680w, /assets/current/study-dark-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"><img src="/assets/current/study-light-480.webp" srcset="/assets/current/study-light-480.webp 480w, /assets/current/study-light-800.webp 800w, /assets/current/study-light-1200.webp 1200w, /assets/current/study-light-1680.webp 1680w, /assets/current/study-light-2240.webp 2240w" sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" width="480" height="283" alt="Oriv on Mac in the study profile" loading="lazy"></picture>
-                </div>
-              </div>
+          <h1>One browser. <span>Many sides of you.</span></h1>
+          <p class="lead">
+            Oriv is a free, private browser for Mac and iPhone. It blocks ads and trackers and collects
+            nothing about you.
+          </p>
+          <p class="spec">
+            Oriv <span class="oriv-version">v1.1</span> · macOS 26+ · Apple silicon and Intel
+          </p>
+          <a class="get" href="#download" data-download="" aria-haspopup="dialog"
+            ><svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              width="21"
+              height="21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg
+            >Download for Mac</a
+          >
+          <div class="switcher">
+            <fieldset class="choice profile">
+              <legend>Choose a Mac profile</legend>
+              <input id="profile0" type="radio" name="profile" checked="" /><label for="profile0"
+                >Personal</label
+              ><input id="profile1" type="radio" name="profile" /><label for="profile1">Work</label
+              ><input id="profile2" type="radio" name="profile" /><label for="profile2">Study</label>
+            </fieldset>
+            <div class="stack">
+              <picture class="mac p0"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/personal-dark-480.webp   480w,
+                    /assets/current/personal-dark-800.webp   800w,
+                    /assets/current/personal-dark-1200.webp 1200w,
+                    /assets/current/personal-dark-1680.webp 1680w,
+                    /assets/current/personal-dark-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" />
+                <img
+                  src="/assets/current/personal-light-480.webp"
+                  srcset="
+                    /assets/current/personal-light-480.webp   480w,
+                    /assets/current/personal-light-800.webp   800w,
+                    /assets/current/personal-light-1200.webp 1200w,
+                    /assets/current/personal-light-1680.webp 1680w,
+                    /assets/current/personal-light-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"
+                  width="480"
+                  height="283"
+                  alt="Oriv on Mac in the personal profile"
+                  fetchpriority="high" /></picture
+              ><picture class="mac p1"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/work-dark-480.webp   480w,
+                    /assets/current/work-dark-800.webp   800w,
+                    /assets/current/work-dark-1200.webp 1200w,
+                    /assets/current/work-dark-1680.webp 1680w,
+                    /assets/current/work-dark-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" />
+                <img
+                  src="/assets/current/work-light-480.webp"
+                  srcset="
+                    /assets/current/work-light-480.webp   480w,
+                    /assets/current/work-light-800.webp   800w,
+                    /assets/current/work-light-1200.webp 1200w,
+                    /assets/current/work-light-1680.webp 1680w,
+                    /assets/current/work-light-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"
+                  width="480"
+                  height="283"
+                  alt="Oriv on Mac in the work profile"
+                  loading="lazy" /></picture
+              ><picture class="mac p2"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/study-dark-480.webp   480w,
+                    /assets/current/study-dark-800.webp   800w,
+                    /assets/current/study-dark-1200.webp 1200w,
+                    /assets/current/study-dark-1680.webp 1680w,
+                    /assets/current/study-dark-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px" />
+                <img
+                  src="/assets/current/study-light-480.webp"
+                  srcset="
+                    /assets/current/study-light-480.webp   480w,
+                    /assets/current/study-light-800.webp   800w,
+                    /assets/current/study-light-1200.webp 1200w,
+                    /assets/current/study-light-1680.webp 1680w,
+                    /assets/current/study-light-2240.webp 2240w
+                  "
+                  sizes="(max-width:740px) 94vw, (max-width:1350px) 81vw, 1110px"
+                  width="480"
+                  height="283"
+                  alt="Oriv on Mac in the study profile"
+                  loading="lazy"
+              /></picture>
+            </div>
+          </div>
           <nav class="jump" aria-label="On this page">
-            <a href="#privacy">Privacy ↓</a><a href="#tabs">Tabs ↓</a><a href="#read">Reading ↓</a><a href="#passwords">Passwords ↓</a>
+            <a href="#privacy">Privacy ↓</a><a href="#tabs">Tabs ↓</a><a href="#read">Reading ↓</a
+            ><a href="#passwords">Passwords ↓</a>
           </nav>
         </div>
       </section>
@@ -78,23 +224,79 @@
           <div class="pair">
             <div>
               <div class="follow">
-                <picture class="shot tabs"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/personal-sidebar-dark-320.webp 320w, /assets/current/personal-sidebar-dark-544.webp 544w" sizes="320px"><img src="/assets/current/personal-sidebar-light-320.webp" srcset="/assets/current/personal-sidebar-light-320.webp 320w, /assets/current/personal-sidebar-light-544.webp 544w" sizes="320px" width="320" height="602" alt="Five pages arranged below two pinned tabs in Oriv for Mac" loading="lazy"></picture><picture class="mac p1"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/work-sidebar-dark-320.webp 320w, /assets/current/work-sidebar-dark-544.webp 544w" sizes="320px"><img src="/assets/current/work-sidebar-light-320.webp" srcset="/assets/current/work-sidebar-light-320.webp 320w, /assets/current/work-sidebar-light-544.webp 544w" sizes="320px" width="320" height="602" alt="Oriv on Mac in the work profile" loading="lazy"></picture><picture class="mac p2"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/study-sidebar-dark-320.webp 320w, /assets/current/study-sidebar-dark-544.webp 544w" sizes="320px"><img src="/assets/current/study-sidebar-light-320.webp" srcset="/assets/current/study-sidebar-light-320.webp 320w, /assets/current/study-sidebar-light-544.webp 544w" sizes="320px" width="320" height="602" alt="Oriv on Mac in the study profile" loading="lazy"></picture>
+                <picture class="shot tabs"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/personal-sidebar-dark-320.webp 320w,
+                      /assets/current/personal-sidebar-dark-544.webp 544w
+                    "
+                    sizes="320px" />
+                  <img
+                    src="/assets/current/personal-sidebar-light-320.webp"
+                    srcset="
+                      /assets/current/personal-sidebar-light-320.webp 320w,
+                      /assets/current/personal-sidebar-light-544.webp 544w
+                    "
+                    sizes="320px"
+                    width="320"
+                    height="602"
+                    alt="Five pages arranged below two pinned tabs in Oriv for Mac"
+                    loading="lazy" /></picture
+                ><picture class="mac p1"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/work-sidebar-dark-320.webp 320w,
+                      /assets/current/work-sidebar-dark-544.webp 544w
+                    "
+                    sizes="320px" />
+                  <img
+                    src="/assets/current/work-sidebar-light-320.webp"
+                    srcset="
+                      /assets/current/work-sidebar-light-320.webp 320w,
+                      /assets/current/work-sidebar-light-544.webp 544w
+                    "
+                    sizes="320px"
+                    width="320"
+                    height="602"
+                    alt="Oriv on Mac in the work profile"
+                    loading="lazy" /></picture
+                ><picture class="mac p2"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/study-sidebar-dark-320.webp 320w,
+                      /assets/current/study-sidebar-dark-544.webp 544w
+                    "
+                    sizes="320px" />
+                  <img
+                    src="/assets/current/study-sidebar-light-320.webp"
+                    srcset="
+                      /assets/current/study-sidebar-light-320.webp 320w,
+                      /assets/current/study-sidebar-light-544.webp 544w
+                    "
+                    sizes="320px"
+                    width="320"
+                    height="602"
+                    alt="Oriv on Mac in the study profile"
+                    loading="lazy"
+                /></picture>
               </div>
             </div>
             <div>
               <div class="label">Profiles</div>
               <h2>Same site. Different logins.</h2>
               <p class="lead">
-                A work inbox and a personal inbox can both stay signed in. Each
-                profile gets its own colour, tabs, history and bookmarks.
+                A work inbox and a personal inbox can both stay signed in. Each profile gets its own colour,
+                tabs, history and bookmarks.
               </p>
               <details class="wide-open" open="">
                 <summary>Which link opens where?</summary>
                 <div>
                   <p>
-                    In Mac Settings → General → Link rules, pick an app, a site
-                    or both. For example, send Slack links to Work. The first
-                    match wins. You can test a URL right there.
+                    In Mac Settings → General → Link rules, pick an app, a site or both. For example, send
+                    Slack links to Work. The first match wins. You can test a URL right there.
                   </p>
                 </div>
               </details>
@@ -109,17 +311,16 @@
               <div class="label">Privacy</div>
               <h2>Skip the ad. Lose the banner.</h2>
               <p class="lead">
-                Oriv blocks known ads and trackers, then tries to reject cookie
-                banners for you. Hiding a banner leaves consent undecided.
+                Oriv blocks known ads and trackers, then tries to reject cookie banners for you. Hiding a
+                banner leaves consent undecided.
               </p>
               <details class="wide-open" open="">
                 <summary>Keep a site working</summary>
                 <div>
                   <p>
-                    Balanced blocking is on by default, with exceptions for some
-                    streaming sites. Go stricter or pause blocking for one site.
-                    To remove a leftover panel, choose Hide This Part on Mac or
-                    Hide Part of Page on iPhone.
+                    Balanced blocking is on by default, with exceptions for some streaming sites. Go stricter
+                    or pause blocking for one site. To remove a leftover panel, choose Hide This Part on Mac
+                    or Hide Part of Page on iPhone.
                   </p>
                 </div>
               </details>
@@ -127,28 +328,45 @@
                 <summary>Open a link signed out</summary>
                 <div>
                   <p>
-                    Unless a rule says otherwise, links from other apps start in
-                    a private window on Mac. Move the URL to a profile to use
-                    its login. Temporary cookies disappear when the last tab or
+                    Unless a rule says otherwise, links from other apps start in a private window on Mac. Move
+                    the URL to a profile to use its login. Temporary cookies disappear when the last tab or
                     pop-up sharing them closes.
                   </p>
                 </div>
               </details>
-              <a class="more" href="/privacy/">How Oriv handles your data <span aria-hidden="true">↗</span></a>
+              <a class="more" href="/privacy/"
+                >How Oriv handles your data <span aria-hidden="true">↗</span></a
+              >
             </div>
             <div>
-              <picture class="privacy-shot"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/privacy-dark-400.webp 400w, /assets/current/privacy-dark-720.webp 720w" sizes="370px"><img src="/assets/current/privacy-light-400.webp" srcset="/assets/current/privacy-light-400.webp 400w, /assets/current/privacy-light-720.webp 720w" sizes="370px" width="400" height="869" alt="Per-site controls for ad blocking, link cleaning and cookie banners" loading="lazy"></picture>
+              <picture class="privacy-shot"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/privacy-dark-400.webp 400w,
+                    /assets/current/privacy-dark-720.webp 720w
+                  "
+                  sizes="370px" />
+                <img
+                  src="/assets/current/privacy-light-400.webp"
+                  srcset="
+                    /assets/current/privacy-light-400.webp 400w,
+                    /assets/current/privacy-light-720.webp 720w
+                  "
+                  sizes="370px"
+                  width="400"
+                  height="441"
+                  alt="Per-site controls for ad blocking, link cleaning and cookie banners"
+                  loading="lazy"
+              /></picture>
             </div>
           </div>
           <div class="example">
             <h3>Share the recipe, skip the tracking.</h3>
-            <p>
-              When you copy a link, Oriv removes known campaign tags and keeps
-              the recipe ID.
-            </p>
-            <input id="clean" type="checkbox" aria-label="Remove tracking tag">
-            <div class="url">
-              example.com/cake<wbr>?id=12<span>&amp;utm_source=mail</span>
+            <p>When you copy a link, Oriv removes known campaign tags and keeps the recipe ID.</p>
+            <input id="clean" type="checkbox" />
+            <div class="url" aria-live="polite">
+              example.com/cake<wbr />?id=12<span>&amp;utm_source=mail</span>
             </div>
             <label for="clean"><span>Remove tracking tag</span><span>Show original link</span></label>
           </div>
@@ -159,25 +377,70 @@
           <div class="label">Split View on Mac</div>
           <h2>The walk on the left. The ride home on the right.</h2>
           <p class="lead">
-            Drag a sidebar tab onto either half of the page. The blue line tells
-            you which side you’re searching. Drag the divider to give it more
-            room.
+            Drag a sidebar tab onto either half of the page. The blue line tells you which side you’re
+            searching. Drag the divider to give it more room.
           </p>
-          <picture class="shot split"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/split-dark-640.webp 640w, /assets/current/split-dark-1120.webp 1120w, /assets/current/split-dark-1560.webp 1560w, /assets/current/split-dark-2304.webp 2304w" sizes="(max-width:740px) 112vw, (max-width:1320px) 88vw, 1160px"><img src="/assets/current/split-light-640.webp" srcset="/assets/current/split-light-640.webp 640w, /assets/current/split-light-1120.webp 1120w, /assets/current/split-light-1560.webp 1560w, /assets/current/split-light-2304.webp 2304w" sizes="(max-width:740px) 112vw, (max-width:1320px) 88vw, 1160px" width="640" height="377" alt="A coastal walk beside live tram times. The blue line marks the active right pane." loading="lazy"></picture>
+          <picture class="shot split"
+            ><source
+              media="(prefers-color-scheme: dark)"
+              srcset="
+                /assets/current/split-dark-640.webp   640w,
+                /assets/current/split-dark-1120.webp 1120w,
+                /assets/current/split-dark-1560.webp 1560w,
+                /assets/current/split-dark-2304.webp 2304w
+              "
+              sizes="(max-width:740px) 112vw, (max-width:1320px) 88vw, 1160px" />
+            <img
+              src="/assets/current/split-light-640.webp"
+              srcset="
+                /assets/current/split-light-640.webp   640w,
+                /assets/current/split-light-1120.webp 1120w,
+                /assets/current/split-light-1560.webp 1560w,
+                /assets/current/split-light-2304.webp 2304w
+              "
+              sizes="(max-width:740px) 112vw, (max-width:1320px) 88vw, 1160px"
+              width="640"
+              height="377"
+              alt="A coastal walk beside live tram times. The blue line marks the active right pane."
+              loading="lazy"
+          /></picture>
         </div>
       </section>
       <section id="preview">
         <div class="wrap">
           <div class="pair peek">
             <div>
-              <picture class="shot preview"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/preview-dark-640.webp 640w, /assets/current/preview-dark-1120.webp 1120w, /assets/current/preview-dark-1560.webp 1560w, /assets/current/preview-dark-2304.webp 2304w" sizes="(max-width:740px) 112vw, (max-width:1320px) 69vw, 900px"><img src="/assets/current/preview-light-640.webp" srcset="/assets/current/preview-light-640.webp 640w, /assets/current/preview-light-1120.webp 1120w, /assets/current/preview-light-1560.webp 1560w, /assets/current/preview-light-2304.webp 2304w" sizes="(max-width:740px) 112vw, (max-width:1320px) 69vw, 900px" width="640" height="377" alt="A lemon cake recipe in a link preview over a bookshop page" loading="lazy"></picture>
+              <picture class="shot preview"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/preview-dark-640.webp   640w,
+                    /assets/current/preview-dark-1120.webp 1120w,
+                    /assets/current/preview-dark-1560.webp 1560w,
+                    /assets/current/preview-dark-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 112vw, (max-width:1320px) 69vw, 900px" />
+                <img
+                  src="/assets/current/preview-light-640.webp"
+                  srcset="
+                    /assets/current/preview-light-640.webp   640w,
+                    /assets/current/preview-light-1120.webp 1120w,
+                    /assets/current/preview-light-1560.webp 1560w,
+                    /assets/current/preview-light-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 112vw, (max-width:1320px) 69vw, 900px"
+                  width="640"
+                  height="377"
+                  alt="A lemon cake recipe in a link preview over a bookshop page"
+                  loading="lazy"
+              /></picture>
             </div>
             <div>
               <div class="label">Link previews</div>
               <h2>Peek at the recipe.</h2>
               <p class="lead">
-                Shift-click a link on Mac. Check the ingredients, then hit Esc.
-                A dismissed preview stays out of your tabs and history.
+                Shift-click a link on Mac. Check the ingredients, then hit Esc. A dismissed preview stays out
+                of your tabs and history.
               </p>
               <p>Worth keeping? Press ⌘O to give it a tab of its own.</p>
             </div>
@@ -186,8 +449,7 @@
             <div>
               <h3>Tidy a busy sidebar.</h3>
               <p>
-                Pin favourites up top. Search by title or site, or collapse the
-                list to just the site icons.
+                Pin favourites up top. Search by title or site, or collapse the list to just the site icons.
               </p>
             </div>
             <div>
@@ -195,9 +457,8 @@
                 <summary>Sort tabs and close duplicates</summary>
                 <div>
                   <p>
-                    Sort by site, title or last use. Pins stay put and split
-                    pairs stick together. Close Duplicates keeps the last copy
-                    you used and spares pins, split pairs, playing media and
+                    Sort by site, title or last use. Pins stay put and split pairs stick together. Close
+                    Duplicates keeps the last copy you used and spares pins, split pairs, playing media and
                     unsent text.
                   </p>
                 </div>
@@ -206,9 +467,8 @@
                 <summary>Undo a change or reopen a day</summary>
                 <div>
                   <p>
-                    Press ⌘Z on Mac to undo closing, moving or splitting a tab.
-                    In Library → Earlier Tabs, reopen the end of any of your
-                    last seven days in Oriv. Neither brings back private tabs.
+                    Press ⌘Z on Mac to undo closing, moving or splitting a tab. In Library → Earlier Tabs,
+                    reopen the end of any of your last seven days in Oriv. Neither brings back private tabs.
                   </p>
                 </div>
               </details>
@@ -221,25 +481,72 @@
           <div class="label">Translation</div>
           <h2>French in. English out.</h2>
           <p class="lead">
-            Switch languages and watch the headline. Apple’s translator works on
-            your device, with the pictures and links right where you left them.
+            Switch languages and watch the headline. Apple’s translator works on your device, with the
+            pictures and links right where you left them.
           </p>
           <div class="comparison">
             <fieldset class="choice language">
               <legend>Compare the same page in two languages</legend>
-              <input id="language0" type="radio" name="language" checked=""><label for="language0">French</label><input id="language1" type="radio" name="language"><label for="language1">English</label>
+              <input id="language0" type="radio" name="language" checked="" /><label for="language0"
+                >French</label
+              ><input id="language1" type="radio" name="language" /><label for="language1">English</label>
             </fieldset>
             <div class="aligned">
-              <picture class="shot translate-before"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/translate-before-dark-640.webp 640w, /assets/current/translate-before-dark-1120.webp 1120w, /assets/current/translate-before-dark-1560.webp 1560w, /assets/current/translate-before-dark-2304.webp 2304w" sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px"><img src="/assets/current/translate-before-light-640.webp" srcset="/assets/current/translate-before-light-640.webp 640w, /assets/current/translate-before-light-1120.webp 1120w, /assets/current/translate-before-light-1560.webp 1560w, /assets/current/translate-before-light-2304.webp 2304w" sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px" width="640" height="377" alt="The original French walking guide" loading="lazy"></picture><picture class="shot translate-after"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/translate-after-dark-640.webp 640w, /assets/current/translate-after-dark-1120.webp 1120w, /assets/current/translate-after-dark-1560.webp 1560w, /assets/current/translate-after-dark-2304.webp 2304w" sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px"><img src="/assets/current/translate-after-light-640.webp" srcset="/assets/current/translate-after-light-640.webp 640w, /assets/current/translate-after-light-1120.webp 1120w, /assets/current/translate-after-light-1560.webp 1560w, /assets/current/translate-after-light-2304.webp 2304w" sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px" width="640" height="377" alt="The same guide in English, with Show Original in the translation bar" loading="lazy"></picture>
+              <picture class="shot translate-before"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/translate-before-dark-640.webp   640w,
+                    /assets/current/translate-before-dark-1120.webp 1120w,
+                    /assets/current/translate-before-dark-1560.webp 1560w,
+                    /assets/current/translate-before-dark-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px" />
+                <img
+                  src="/assets/current/translate-before-light-640.webp"
+                  srcset="
+                    /assets/current/translate-before-light-640.webp   640w,
+                    /assets/current/translate-before-light-1120.webp 1120w,
+                    /assets/current/translate-before-light-1560.webp 1560w,
+                    /assets/current/translate-before-light-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px"
+                  width="640"
+                  height="377"
+                  alt="The original French walking guide"
+                  loading="lazy" /></picture
+              ><picture class="shot translate-after"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/translate-after-dark-640.webp   640w,
+                    /assets/current/translate-after-dark-1120.webp 1120w,
+                    /assets/current/translate-after-dark-1560.webp 1560w,
+                    /assets/current/translate-after-dark-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px" />
+                <img
+                  src="/assets/current/translate-after-light-640.webp"
+                  srcset="
+                    /assets/current/translate-after-light-640.webp   640w,
+                    /assets/current/translate-after-light-1120.webp 1120w,
+                    /assets/current/translate-after-light-1560.webp 1560w,
+                    /assets/current/translate-after-light-2304.webp 2304w
+                  "
+                  sizes="(max-width:740px) 128vw, (max-width:1320px) 113vw, 1480px"
+                  width="640"
+                  height="377"
+                  alt="The same guide in English, with Show Original in the translation bar"
+                  loading="lazy"
+              /></picture>
             </div>
           </div>
           <details class="wide-open" open="">
             <summary>Read just the text or save the whole page</summary>
             <div>
               <p>
-                On Mac, open Reader with Read Page Text and adjust the type. To
-                keep the layout instead, use Save Page as Picture. You get one
-                image, even if the page goes on for miles.
+                On Mac, open Reader with Read Page Text and adjust the type. To keep the layout instead, use
+                Save Page as Picture. You get one image, even if the page goes on for miles.
               </p>
             </div>
           </details>
@@ -250,48 +557,146 @@
           <div class="label">Oriv Passwords</div>
           <h2>Forgot the password? Good thing you saved it.</h2>
           <p class="lead">
-            Turn on Oriv Passwords in Settings when you’re ready. It’s off by
-            default. Apple Passwords still works alongside it.
+            Turn on Oriv Passwords in Settings when you’re ready. It’s off by default. Apple Passwords still
+            works alongside it.
           </p>
           <div class="workbench">
-            <picture class="desk vault"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/vault-dark-640.webp 640w, /assets/current/vault-dark-960.webp 960w, /assets/current/vault-dark-1720.webp 1720w" sizes="(max-width:740px) 135vw, (max-width:1320px) 55vw, 760px"><img src="/assets/current/vault-light-640.webp" srcset="/assets/current/vault-light-640.webp 640w, /assets/current/vault-light-960.webp 960w, /assets/current/vault-light-1720.webp 1720w" sizes="(max-width:740px) 135vw, (max-width:1320px) 55vw, 760px" width="640" height="500" alt="Oriv Passwords on Mac showing a sample login, code and password history" loading="lazy"></picture>
+            <picture class="desk vault"
+              ><source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/current/vault-dark-640.webp   640w,
+                  /assets/current/vault-dark-960.webp   960w,
+                  /assets/current/vault-dark-1720.webp 1720w
+                "
+                sizes="(max-width:740px) 135vw, (max-width:1320px) 55vw, 760px" />
+              <img
+                src="/assets/current/vault-light-640.webp"
+                srcset="
+                  /assets/current/vault-light-640.webp   640w,
+                  /assets/current/vault-light-960.webp   960w,
+                  /assets/current/vault-light-1720.webp 1720w
+                "
+                sizes="(max-width:740px) 135vw, (max-width:1320px) 55vw, 760px"
+                width="640"
+                height="500"
+                alt="Oriv Passwords on Mac showing a sample login, code and password history"
+                loading="lazy"
+            /></picture>
             <div>
               <h3>At your Mac</h3>
               <p>
-                Find a login from any app. Turn on the menu bar item, unlock
-                with Touch ID and copy a password or code.
+                Find a login from any app. Turn on the menu bar item, unlock with Touch ID and copy a password
+                or code.
               </p>
-              <picture class="desk panel"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/menu-dark-352.webp 352w, /assets/current/menu-dark-704.webp 704w" sizes="350px"><img src="/assets/current/menu-light-352.webp" srcset="/assets/current/menu-light-352.webp 352w, /assets/current/menu-light-704.webp 704w" sizes="350px" width="352" height="472" alt="Saved logins in the Mac menu bar panel" loading="lazy"></picture>
+              <picture class="desk panel"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="/assets/current/menu-dark-352.webp 352w, /assets/current/menu-dark-704.webp 704w"
+                  sizes="350px" />
+                <img
+                  src="/assets/current/menu-light-352.webp"
+                  srcset="/assets/current/menu-light-352.webp 352w, /assets/current/menu-light-704.webp 704w"
+                  sizes="350px"
+                  width="352"
+                  height="472"
+                  alt="Saved logins in the Mac menu bar panel"
+                  loading="lazy"
+              /></picture>
             </div>
           </div>
           <div class="pair fill">
             <div>
               <div class="code-pile">
-                <picture class="slip logins"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/logins-dark-402.webp 402w, /assets/current/logins-dark-804.webp 804w" sizes="350px"><img src="/assets/current/logins-light-402.webp" srcset="/assets/current/logins-light-402.webp 402w, /assets/current/logins-light-804.webp 804w" sizes="350px" width="402" height="490" alt="Saved logins on iPhone" loading="lazy"></picture><picture class="slip codes"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/codes-dark-402.webp 402w, /assets/current/codes-dark-804.webp 804w" sizes="350px"><img src="/assets/current/codes-light-402.webp" srcset="/assets/current/codes-light-402.webp 402w, /assets/current/codes-light-804.webp 804w" sizes="350px" width="402" height="428" alt="Time-based verification codes on iPhone" loading="lazy"></picture>
+                <picture class="slip logins"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/logins-dark-402.webp 402w,
+                      /assets/current/logins-dark-804.webp 804w
+                    "
+                    sizes="350px" />
+                  <img
+                    src="/assets/current/logins-light-402.webp"
+                    srcset="
+                      /assets/current/logins-light-402.webp 402w,
+                      /assets/current/logins-light-804.webp 804w
+                    "
+                    sizes="350px"
+                    width="402"
+                    height="490"
+                    alt="Saved logins on iPhone"
+                    loading="lazy" /></picture
+                ><picture class="slip codes"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/codes-dark-402.webp 402w,
+                      /assets/current/codes-dark-804.webp 804w
+                    "
+                    sizes="350px" />
+                  <img
+                    src="/assets/current/codes-light-402.webp"
+                    srcset="
+                      /assets/current/codes-light-402.webp 402w,
+                      /assets/current/codes-light-804.webp 804w
+                    "
+                    sizes="350px"
+                    width="402"
+                    height="428"
+                    alt="Time-based verification codes on iPhone"
+                    loading="lazy"
+                /></picture>
               </div>
             </div>
             <div>
               <h3>Fill the code, too.</h3>
               <p>
-                AutoFill handles passwords and verification codes in Oriv,
-                Safari and other apps. Even when the digits go in separate
-                boxes.
+                AutoFill handles passwords and verification codes in Oriv, Safari and other apps. Even when
+                the digits go in separate boxes.
               </p>
-              <picture class="slip strip"><img src="/assets/current/autofill-402.webp" srcset="/assets/current/autofill-402.webp 402w, /assets/current/autofill-804.webp 804w" sizes="350px" width="402" height="77" alt="Suggested logins above the iPhone keyboard" loading="lazy"></picture>
+              <picture class="slip strip"
+                ><img
+                  src="/assets/current/autofill-402.webp"
+                  srcset="/assets/current/autofill-402.webp 402w, /assets/current/autofill-804.webp 804w"
+                  sizes="350px"
+                  width="402"
+                  height="77"
+                  alt="Suggested logins above the iPhone keyboard"
+                  loading="lazy"
+              /></picture>
               <details>
                 <summary>Bring passwords and codes over</summary>
                 <div>
                   <div class="pair illustrated">
                     <div>
                       <p>
-                        Transfer directly from Apple Passwords or a manager with
-                        Credential Exchange. Chrome and Firefox can export a
-                        CSV. Scan the QR codes from Google Authenticator →
-                        Transfer accounts and review each match.
+                        Transfer directly from Apple Passwords or a manager with Credential Exchange. Chrome
+                        and Firefox can export a CSV. Scan the QR codes from Google Authenticator → Transfer
+                        accounts and review each match.
                       </p>
                     </div>
                     <div>
-                      <picture class="slip review"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/review-dark-402.webp 402w, /assets/current/review-dark-804.webp 804w" sizes="350px"><img src="/assets/current/review-light-402.webp" srcset="/assets/current/review-light-402.webp 402w, /assets/current/review-light-804.webp 804w" sizes="350px" width="402" height="480" alt="Review imported verification codes before adding them" loading="lazy"></picture>
+                      <picture class="slip review"
+                        ><source
+                          media="(prefers-color-scheme: dark)"
+                          srcset="
+                            /assets/current/review-dark-402.webp 402w,
+                            /assets/current/review-dark-804.webp 804w
+                          "
+                          sizes="350px" />
+                        <img
+                          src="/assets/current/review-light-402.webp"
+                          srcset="
+                            /assets/current/review-light-402.webp 402w,
+                            /assets/current/review-light-804.webp 804w
+                          "
+                          sizes="350px"
+                          width="402"
+                          height="480"
+                          alt="Review imported verification codes before adding them"
+                          loading="lazy"
+                      /></picture>
                     </div>
                   </div>
                 </div>
@@ -302,12 +707,31 @@
                   <div class="pair illustrated">
                     <div>
                       <p>
-                        Oriv spots weak and reused passwords on this device. You
-                        can also turn on compromised password checks.
+                        Oriv spots weak and reused passwords on this device. You can also turn on compromised
+                        password checks.
                       </p>
                     </div>
                     <div>
-                      <picture class="slip security"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/security-dark-402.webp 402w, /assets/current/security-dark-804.webp 804w" sizes="350px"><img src="/assets/current/security-light-402.webp" srcset="/assets/current/security-light-402.webp 402w, /assets/current/security-light-804.webp 804w" sizes="350px" width="402" height="665" alt="Security recommendations for weak and reused passwords" loading="lazy"></picture>
+                      <picture class="slip security"
+                        ><source
+                          media="(prefers-color-scheme: dark)"
+                          srcset="
+                            /assets/current/security-dark-402.webp 402w,
+                            /assets/current/security-dark-804.webp 804w
+                          "
+                          sizes="350px" />
+                        <img
+                          src="/assets/current/security-light-402.webp"
+                          srcset="
+                            /assets/current/security-light-402.webp 402w,
+                            /assets/current/security-light-804.webp 804w
+                          "
+                          sizes="350px"
+                          width="402"
+                          height="665"
+                          alt="Security recommendations for weak and reused passwords"
+                          loading="lazy"
+                      /></picture>
                     </div>
                   </div>
                 </div>
@@ -318,13 +742,31 @@
                   <div class="pair illustrated">
                     <div>
                       <p>
-                        Create and use passkeys in Safari and other apps. Apple
-                        still needs to grant permission for passkeys in Oriv
-                        tabs.
+                        Create and use passkeys in Safari and other apps. Apple still needs to grant
+                        permission for passkeys in Oriv tabs.
                       </p>
                     </div>
                     <div>
-                      <picture class="slip passkey"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/passkey-dark-402.webp 402w, /assets/current/passkey-dark-804.webp 804w" sizes="350px"><img src="/assets/current/passkey-light-402.webp" srcset="/assets/current/passkey-light-402.webp 402w, /assets/current/passkey-light-804.webp 804w" sizes="350px" width="402" height="500" alt="A passkey saved with its login" loading="lazy"></picture>
+                      <picture class="slip passkey"
+                        ><source
+                          media="(prefers-color-scheme: dark)"
+                          srcset="
+                            /assets/current/passkey-dark-402.webp 402w,
+                            /assets/current/passkey-dark-804.webp 804w
+                          "
+                          sizes="350px" />
+                        <img
+                          src="/assets/current/passkey-light-402.webp"
+                          srcset="
+                            /assets/current/passkey-light-402.webp 402w,
+                            /assets/current/passkey-light-804.webp 804w
+                          "
+                          sizes="350px"
+                          width="402"
+                          height="500"
+                          alt="A passkey saved with its login"
+                          loading="lazy"
+                      /></picture>
                     </div>
                   </div>
                 </div>
@@ -334,19 +776,35 @@
           <div class="pair near">
             <div>
               <div class="sharebox">
-                <picture class="desk qr"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/sharing-dark-420.webp 420w, /assets/current/sharing-dark-840.webp 840w" sizes="350px"><img src="/assets/current/sharing-light-420.webp" srcset="/assets/current/sharing-light-420.webp 420w, /assets/current/sharing-light-840.webp 840w" sizes="350px" width="420" height="586" alt="Share a sample login nearby using a QR code" loading="lazy"></picture>
+                <picture class="desk qr"
+                  ><source
+                    media="(prefers-color-scheme: dark)"
+                    srcset="
+                      /assets/current/sharing-dark-420.webp 420w,
+                      /assets/current/sharing-dark-840.webp 840w
+                    "
+                    sizes="350px" />
+                  <img
+                    src="/assets/current/sharing-light-420.webp"
+                    srcset="
+                      /assets/current/sharing-light-420.webp 420w,
+                      /assets/current/sharing-light-840.webp 840w
+                    "
+                    sizes="350px"
+                    width="420"
+                    height="586"
+                    alt="Share a sample login nearby using a QR code"
+                    loading="lazy"
+                /></picture>
               </div>
             </div>
             <div>
               <h3>Pass it to the person beside you.</h3>
               <p class="lead">
-                They scan the login in Oriv on iPhone. The QR code disappears
-                after a minute. Nothing goes over the network.
+                They scan the login in Oriv on iPhone. The QR code disappears after a minute. Nothing goes
+                over the network.
               </p>
-              <p>
-                Keep the screen between you. A photo of the code gives away the
-                password.
-              </p>
+              <p>Keep the screen between you. A photo of the code gives away the password.</p>
               <a class="more" href="/passwords/">Explore Oriv Passwords <span aria-hidden="true">↗</span></a>
             </div>
           </div>
@@ -361,13 +819,13 @@
             </div>
             <ol>
               <li>A local agent asks to sign in.</li>
-              <li>
-                You approve the exact site in your front tab with Touch ID.
-              </li>
+              <li>You approve the exact site in your front tab with Touch ID.</li>
               <li>Oriv fills the password or code.</li>
               <li>The agent gets confirmation. The secret stays with you.</li>
             </ol>
-            <a class="more" href="/passwords/#agents">How agent approval works <span aria-hidden="true">↗</span></a>
+            <a class="more" href="/passwords/#agents"
+              >How agent approval works <span aria-hidden="true">↗</span></a
+            >
           </div>
           <p>Off by default. Never available in private windows.</p>
         </div>
@@ -379,16 +837,15 @@
               <div class="label">Oriv for iPhone</div>
               <h2>Take the tab with you.</h2>
               <p class="lead">
-                Choose Open on iPhone on your Mac. Your page opens in the
-                matching profile, ready for the ride home.
+                Choose Open on iPhone on your Mac. Your page opens in the matching profile, ready for the ride
+                home.
               </p>
               <details class="wide-open" open="">
                 <summary>What travels through my iCloud?</summary>
                 <div>
                   <p>
-                    Turn on Continuity for profiles, regular tabs, bookmarks,
-                    recent history and regular site rules. Oriv Passwords has
-                    separate, optional end-to-end encrypted sync.
+                    Turn on Continuity for profiles, regular tabs, bookmarks, recent history and regular site
+                    rules. Oriv Passwords has separate, optional end-to-end encrypted sync.
                   </p>
                 </div>
               </details>
@@ -396,19 +853,50 @@
                 <summary>What stays here?</summary>
                 <div>
                   <p>
-                    Cookies, website sessions, private tabs, downloads, forms
-                    and archived tabs stay on the device. So do Mac window
-                    colours and developer settings.
+                    Cookies, website sessions, private tabs, downloads, forms and archived tabs stay on the
+                    device. So do Mac window colours and developer settings.
                   </p>
                 </div>
               </details>
-              <p>
-                iOS 26+ · On TestFlight with no public invite. The App Store
-                release is in preparation.
-              </p>
+              <p>iOS 26+ · On TestFlight with no public invite. The App Store release is in preparation.</p>
             </div>
-            <div class="waterline"><div class="sea"><img src="/assets/current/sea-640.webp" srcset="/assets/current/sea-640.webp 640w, /assets/current/sea-1024.webp 1024w, /assets/current/sea-1600.webp 1600w, /assets/current/sea-2400.webp 2400w" sizes="100vw" width="640" height="427" alt="" loading="lazy"></div>
-              <picture class="preview-phone"><source media="(prefers-color-scheme: dark)" srcset="/assets/current/iphone-dark-360.webp 360w, /assets/current/iphone-dark-720.webp 720w" sizes="(max-width:740px) 236px, 310px"><img src="/assets/current/iphone-light-360.webp" srcset="/assets/current/iphone-light-360.webp 360w, /assets/current/iphone-light-720.webp 720w" sizes="(max-width:740px) 236px, 310px" width="360" height="782" alt="Oriv on iPhone with navigation controls at the bottom" loading="lazy"></picture>
+            <div class="waterline">
+              <div class="sea">
+                <img
+                  src="/assets/current/sea-640.webp"
+                  srcset="
+                    /assets/current/sea-640.webp   640w,
+                    /assets/current/sea-1024.webp 1024w,
+                    /assets/current/sea-1600.webp 1600w,
+                    /assets/current/sea-2400.webp 2400w
+                  "
+                  sizes="100vw"
+                  width="640"
+                  height="427"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+              <picture class="preview-phone"
+                ><source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/current/iphone-dark-360.webp 360w,
+                    /assets/current/iphone-dark-720.webp 720w
+                  "
+                  sizes="(max-width:740px) 236px, 310px" />
+                <img
+                  src="/assets/current/iphone-light-360.webp"
+                  srcset="
+                    /assets/current/iphone-light-360.webp 360w,
+                    /assets/current/iphone-light-720.webp 720w
+                  "
+                  sizes="(max-width:740px) 236px, 310px"
+                  width="360"
+                  height="782"
+                  alt="Open tabs in the Oriv tab grid on iPhone"
+                  loading="lazy"
+              /></picture>
             </div>
           </div>
         </div>
@@ -419,21 +907,24 @@
             <div>
               <div class="label">Free under the MIT licence</div>
               <h2>You can read the code.</h2>
-              <p>
-                Oriv uses SwiftUI and Apple’s WebKit. Engine security fixes
-                arrive with your OS updates.
-              </p>
-              <a class="more" href="https://github.com/orivdev/browser">Oriv on GitHub <span aria-hidden="true">↗</span></a>
+              <p>Oriv uses SwiftUI and Apple’s WebKit. Engine security fixes arrive with your OS updates.</p>
+              <a class="more" href="https://github.com/orivdev/browser"
+                >Oriv on GitHub <span aria-hidden="true">↗</span></a
+              >
             </div>
-            <div><h3>What’s new</h3>
-<!-- One short item per release change. Historical release links keep their own version. -->
-<ul class="updates">
-<li>Copy a login or verification code from the Mac menu bar.</li>
-<li>Share a login nearby by QR code.</li>
-<li>Move codes from Google Authenticator and review each match.</li>
-</ul>
-<p>Oriv left public beta with on-device translation in <a href="https://github.com/orivdev/browser/releases/tag/v1.0">its first stable release</a>.</p>
-<a class="more" href="https://github.com/orivdev/browser/releases">Releases and checksums <span aria-hidden="true">↗</span></a></div>
+            <div>
+              <h3>What’s new in <span class="oriv-version">v1.1</span></h3>
+              <!-- One short item per release change. Keep the current version in an oriv-version span. -->
+              <ul class="updates">
+                <li>Copy a login or verification code from the Mac menu bar.</li>
+                <li>Share a login nearby by QR code.</li>
+                <li>Move codes from Google Authenticator and review each match.</li>
+              </ul>
+              <p>Oriv left public beta with on-device translation in its first stable release.</p>
+              <a class="more" href="https://github.com/orivdev/browser/releases"
+                >Releases and checksums <span aria-hidden="true">↗</span></a
+              >
+            </div>
           </div>
           <div class="pair" id="faq">
             <div><h3>Before you download</h3></div>
@@ -441,18 +932,15 @@
               <details>
                 <summary>Will I need another account?</summary>
                 <div>
-                  <p>
-                    No. Download Oriv and start browsing. There’s no
-                    subscription or Oriv login.
-                  </p>
+                  <p>No. Download Oriv and start browsing. There’s no subscription or Oriv login.</p>
                 </div>
               </details>
               <details>
                 <summary>Can sites see my IP address?</summary>
                 <div>
                   <p>
-                    Yes. Private tabs keep visits out of your history. The sites
-                    you open can still see your IP address.
+                    Yes. Private tabs keep visits out of your history. The sites you open can still see your
+                    IP address.
                   </p>
                 </div>
               </details>
@@ -460,9 +948,8 @@
                 <summary>Does Oriv report what I do?</summary>
                 <div>
                   <p>
-                    No analytics, telemetry or built-in crash reporter. Search
-                    suggestions come from your device. Your search engine
-                    receives the search you submit.
+                    No analytics, telemetry or built-in crash reporter. Search suggestions come from your
+                    device. Your search engine receives the search you submit.
                   </p>
                 </div>
               </details>
@@ -470,44 +957,89 @@
           </div>
         </div>
       </section>
-      <section id="download" class="closing"><div class="sea"><img src="/assets/current/sea-640.webp" srcset="/assets/current/sea-640.webp 640w, /assets/current/sea-1024.webp 1024w, /assets/current/sea-1600.webp 1600w, /assets/current/sea-2400.webp 2400w" sizes="100vw" width="640" height="427" alt="" loading="lazy"></div>
+      <section id="download" class="closing">
+        <div class="sea">
+          <img
+            src="/assets/current/sea-640.webp"
+            srcset="
+              /assets/current/sea-640.webp   640w,
+              /assets/current/sea-1024.webp 1024w,
+              /assets/current/sea-1600.webp 1600w,
+              /assets/current/sea-2400.webp 2400w
+            "
+            sizes="100vw"
+            width="640"
+            height="427"
+            alt=""
+            loading="lazy"
+          />
+        </div>
         <div class="wrap">
           <div>
-            <img class="icon" src="/assets/Oriv-Icon-Default.png" alt="" width="84" height="84" loading="lazy">
+            <img
+              class="icon"
+              src="/assets/Oriv-Icon-Default.png"
+              alt=""
+              width="84"
+              height="84"
+              loading="lazy"
+            />
             <h2>Make Oriv yours.</h2>
-            <a class="get" href="#download" data-download="" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg>Download for Mac</a>
+            <a class="get" href="#download" data-download="" aria-haspopup="dialog"
+              ><svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                width="21"
+                height="21"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg
+              >Download for Mac</a
+            >
             <p>Oriv <span class="oriv-version">v1.1</span> · macOS 26+ · Apple silicon and Intel</p>
             <p>Signed and notarized DMG from GitHub</p>
           </div>
-        <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
-      <form method="dialog">
-        <button class="icon-btn" aria-label="Close" autofocus="">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
-        </button>
-      </form>
-      <img src="/assets/Oriv-Icon-Default.png" loading="lazy" width="56" height="56" alt="">
-      <h2 id="dl-modal-title">Download Oriv</h2>
-      <span class="badge badge-beta"><span class="oriv-version">v1.1</span></span>
-      <p>macOS 26+ · Apple silicon &amp; Intel</p>
-      <p>
-        Open the signed, notarized disk image and drag Oriv to Applications. Sparkle keeps Oriv up to date. Change
-        automatic updates in Settings → About.
-      </p>
-      <!-- The release script updates this URL in place. -->
-      <a class="btn btn-primary dl-ready get" href="https://github.com/orivdev/browser/releases/download/v1.1/Oriv-1.1-macOS.dmg"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"></path></svg>Download DMG</a>
-      <div class="more">
-        <a href="https://github.com/orivdev/browser/releases">Releases &amp; .sha256 checksums →</a>
-      </div>
-    </dialog></div>
+          <dialog id="dl-modal" data-state="ready" aria-labelledby="dl-modal-title">
+            <form method="dialog">
+              <button class="icon-btn" aria-label="Close" autofocus="">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6l12 12M18 6 6 18"></path>
+                </svg>
+              </button>
+            </form>
+            <img src="/assets/Oriv-Icon-Default.png" loading="lazy" width="56" height="56" alt="" />
+            <h2 id="dl-modal-title">Download Oriv</h2>
+            <span class="badge badge-beta"><span class="oriv-version">v1.1</span></span>
+            <p>macOS 26+ · Apple silicon &amp; Intel</p>
+            <p>
+              Open the signed, notarized disk image and drag Oriv to Applications. Sparkle keeps Oriv up to
+              date. Change automatic updates in Settings → About.
+            </p>
+            <!-- The release script updates this URL in place. -->
+            <a
+              class="btn btn-primary dl-ready get"
+              href="https://github.com/orivdev/browser/releases/download/v1.1/Oriv-1.1-macOS.dmg"
+              ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"></path></svg
+              >Download DMG</a
+            >
+            <div class="more">
+              <a href="https://github.com/orivdev/browser/releases">Releases &amp; .sha256 checksums →</a>
+            </div>
+          </dialog>
+        </div>
       </section>
     </main>
     <footer>
       <nav class="wrap" aria-label="Footer">
-        <a class="brand" href="#main"><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42">Oriv</a><a href="/features/">Features</a><a href="/passwords/">Passwords</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="/pulse/">Pulse</a><a href="https://github.com/orivdev/browser">GitHub ↗</a>
+        <a class="brand" href="#main"
+          ><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42" />Oriv</a
+        ><a href="/features/">Features</a><a href="/passwords/">Passwords</a><a href="/privacy/">Privacy</a
+        ><a href="/support/">Support</a><a href="/pulse/">Pulse</a
+        ><a href="https://github.com/orivdev/browser">GitHub ↗</a>
       </nav>
     </footer>
-  
-
-</body></html>
+  </body>
+</html>

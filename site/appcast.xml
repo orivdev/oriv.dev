@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.7.2</title>
+      <pubDate>Fri, 25 Dec 2026 05:55:15 GMT</pubDate>
+      <sparkle:version>111</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.7.2</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;p&gt;A check of Oriv Passwords found no way for a website, app or AI agent to read a saved password. It did find these problems, all fixed here. Update every device you use Oriv Passwords on.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Deleting for good now always reaches iCloud.&lt;/strong&gt; If you chose Delete Now and quit before Oriv synced, the deleted password stayed in iCloud, still encrypted.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Changing your Apple Account.&lt;/strong&gt; Oriv could put its encryption key into the new account's iCloud, though never your passwords. It now checks the account first and pauses syncing.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One item can't stop syncing.&lt;/strong&gt; A very large note, or an item Oriv couldn't read, stopped everything else from syncing. Oriv now syncs the rest and tells you if an item is too large.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Your latest change wins,&lt;/strong&gt; even if the clock on another device was wrong. Before, an older password could come back.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Imports show everything they add.&lt;/strong&gt; On Mac and iPhone, an import with only passkeys or verification codes couldn't be finished. Importing a passkey also no longer replaces one you already have.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Recently Deleted and daily backups&lt;/strong&gt; now keep to their schedule when you're offline, without iCloud, or leave Oriv open for days.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Copied passwords are cleared when you quit, on Mac.&lt;/strong&gt; They used to stay on the clipboard if you quit within 90 seconds. An unanswered question about saving a password is also forgotten after 10 minutes.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See where a login is from.&lt;/strong&gt; When Oriv suggests a login saved on another part of the same website, it shows that address.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Know who is asking, on Mac.&lt;/strong&gt; When a program wants to sign in for you, the Touch ID question also names who signed it.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.7.2/Oriv-1.7.2-macOS.dmg" length="21659089" type="application/octet-stream" sparkle:edSignature="KNS1x0DLVCNyMKK/MzLSfrMZxzZ+F4RPpJg7MYvLlppMFAmZCbMcNRcrPe+wrZ0Tf61g5nulJntPikIi0vH3Cg==" />
+    </item>
+    <item>
       <title>Oriv 1.7.1</title>
       <pubDate>Fri, 25 Dec 2026 04:14:40 GMT</pubDate>
       <sparkle:version>110</sparkle:version>

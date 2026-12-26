@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.7.6</title>
+      <pubDate>Sat, 26 Dec 2026 23:56:11 GMT</pubDate>
+      <sparkle:version>115</sparkle:version>
+      <sparkle:shortVersionString>1.7.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.7.6</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;p&gt;No new features. Oriv has less to wait for after an install and when it opens, and iPhone screens close with the page they belong to without losing what you're writing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Speed&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The first page after an install or a block list update&lt;/strong&gt; waits for fewer lists with Balanced or Strict blocking. The others follow in the background.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords opens in the background.&lt;/strong&gt; With a thousand saved items, that used to stop Oriv for about a fifth of a second at each launch.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The daily backup of your passwords&lt;/strong&gt; is made in the background too. With a thousand items, it used to stop Oriv for over a third of a second.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;iPhone&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Site Privacy, Share, link previews and the password list&lt;/strong&gt; now close when their page closes itself. A password, note, message or longer text you're writing stays until you're done, except after the last page of a private window from another app closes.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scanning a verification code&lt;/strong&gt; from a login field's editor reads only that page.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Fixes&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Oriv Passwords and iCloud.&lt;/strong&gt; Turning Oriv Passwords off, on and off again in the middle of a sync now always stops that sync.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Typing in the address bar.&lt;/strong&gt; On Mac, typing the same single letter that was already there, right after opening the address bar, is no longer lost to the next letter.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Block list errors.&lt;/strong&gt; An old error in Settings goes away once everything your settings need is ready.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.7.6/Oriv-1.7.6-macOS.dmg" length="22497899" type="application/octet-stream" sparkle:edSignature="iQzf1dJ4f+MCinmIH1wGQPMROUc5wubaTPCCvmbleMLCWXyxeaMKp9jOlzaYNQ4C9ZZOi+1Wbx8aT/Ci5rkQAg==" />
+    </item>
+    <item>
       <title>Oriv 1.7.5</title>
       <pubDate>Sat, 26 Dec 2026 20:15:41 GMT</pubDate>
       <sparkle:version>114</sparkle:version>

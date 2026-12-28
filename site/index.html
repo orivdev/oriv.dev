@@ -68,7 +68,8 @@
         <a href="#main" class="brand"
           ><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42" />Oriv</a
         ><a class="mobile" href="#iphone">iPhone</a><a href="#privacy">Privacy</a><a href="#tabs">Tabs</a
-        ><a href="#read">Reading</a><a href="#passwords">Passwords</a><a href="#iphone">iPhone</a
+        ><a href="#read">Reading</a><a href="#passwords">Passwords</a><a href="#agents">AI agents</a
+        ><a href="#iphone">iPhone</a
         ><button type="button" id="theme-toggle" hidden="" aria-label="Switch theme">
           <svg
             width="21"
@@ -214,8 +215,8 @@
             </div>
           </div>
           <nav class="jump" aria-label="On this page">
-            <a href="#privacy">Privacy ↓</a><a href="#tabs">Tabs ↓</a><a href="#read">Reading ↓</a
-            ><a href="#passwords">Passwords ↓</a>
+            <a href="#profiles">Profiles ↓</a><a href="#privacy">Privacy ↓</a><a href="#tabs">Tabs ↓</a
+            ><a href="#read">Reading ↓</a><a href="#passwords">Passwords ↓</a><a href="#agents">AI agents ↓</a>
           </nav>
         </div>
       </section>
@@ -297,6 +298,26 @@
                   <p>
                     In Mac Settings → General → Link rules, pick an app, a site or both. For example, send
                     Slack links to Work. The first match wins. You can test a URL right there.
+                  </p>
+                </div>
+              </details>
+            </div>
+            <div id="extensions">
+              <h3>Extensions on Mac</h3>
+              <p>
+                Want Dark Reader just for Work? Add it in Settings → Extensions. Oriv has also tested
+                SponsorBlock and Obsidian Web Clipper.
+              </p>
+              <details>
+                <summary>What can an extension see?</summary>
+                <div>
+                  <p>
+                    Extensions come from other makers and can read the pages they work on, including
+                    what you type. Oriv shows you which pages before you add one.
+                  </p>
+                  <p>
+                    Only the exact version Oriv tested runs, and only in the profile you added it to.
+                    Extensions never run in private tabs.
                   </p>
                 </div>
               </details>
@@ -447,28 +468,33 @@
           </div>
           <div class="pair tidy">
             <div>
-              <h3>Tidy a busy sidebar.</h3>
+              <h3>Careful with your work.</h3>
               <p>
-                Pin favourites up top. Search by title or site, or collapse the list to just the site icons.
+                Typed a reply but haven’t sent it? Oriv asks before you close the tab or private window.
+                It asks about unfinished private downloads, too.
               </p>
+              <p>After an update, your regular tabs and split views come back together.</p>
             </div>
             <div>
-              <details>
-                <summary>Sort tabs and close duplicates</summary>
-                <div>
-                  <p>
-                    Sort by site, title or last use. Pins stay put and split pairs stick together. Close
-                    Duplicates keeps the last copy you used and spares pins, split pairs, playing media and
-                    unsent text.
-                  </p>
-                </div>
-              </details>
-              <details>
-                <summary>Undo a change or reopen a day</summary>
+              <details class="wide-open" open="">
+                <summary>Closed a tab by mistake?</summary>
                 <div>
                   <p>
                     Press ⌘Z on Mac to undo closing, moving or splitting a tab. In Library → Earlier Tabs,
                     reopen the end of any of your last seven days in Oriv. Neither brings back private tabs.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Tidy a busy sidebar</summary>
+                <div>
+                  <p>
+                    Pin favourites, search by title or site, or collapse the list to just the icons.
+                    Sort by site, title or last use. Pins stay put and split pairs stick together.
+                  </p>
+                  <p>
+                    Close Duplicates keeps the last copy you used and spares pins, split pairs,
+                    playing media and unsent text.
                   </p>
                 </div>
               </details>
@@ -541,12 +567,51 @@
               /></picture>
             </div>
           </div>
-          <details class="wide-open" open="">
+          <div class="pair reading">
+            <div id="assistant">
+              <h3>Ask about this page.</h3>
+              <p>
+                On Mac, press ⌃⌘A to ask a question beside the page, or compare up to five open tabs.
+                The assistant reads and answers. It can’t click, type or open links.
+              </p>
+              <details>
+                <summary>Where does my question go?</summary>
+                <div>
+                  <p>
+                    Turn on the panel in Settings → Assistant. It’s off by default and never includes
+                    private tabs. With Apple Intelligence, everything stays on your Mac. No key needed.
+                  </p>
+                  <p>
+                    For Claude or GPT, use your own API key. Anthropic or OpenAI bills you. Oriv shows
+                    where your question and the page text will go before you send.
+                  </p>
+                </div>
+              </details>
+            </div>
+            <div id="summaries">
+              <h3>Get the short version.</h3>
+              <p>
+                Choose Summarize Page to turn a long read into a few short points. Pick one to see
+                the passage it came from. The summary stays on your device and isn’t saved.
+              </p>
+              <details>
+                <summary>Which devices can do this?</summary>
+                <div>
+                  <p>
+                    Summaries need Apple Intelligence on a Mac with Apple silicon or an iPhone 15 Pro
+                    or later.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+          <p class="check">Answers and summaries can be wrong. Check important details against the page.</p>
+          <details>
             <summary>Read just the text or save the whole page</summary>
             <div>
               <p>
-                On Mac, open Reader with Read Page Text and adjust the type. To keep the layout instead, use
-                Capture Whole Page. Save it as one long picture or a PDF, print it or copy it.
+                On Mac, open Reader with Read Page Text and adjust the type. To keep the layout instead,
+                choose Whole Page in the File menu. Save it as a picture or PDF, print it or copy it.
               </p>
             </div>
           </details>
@@ -812,22 +877,62 @@
       </section>
       <section id="agents">
         <div class="wrap">
-          <div class="sequence">
+          <div class="label">AI agents on Mac</div>
+          <h2>A tab for your agent.</h2>
+          <div class="pair access">
             <div>
-              <div class="label">AI agent sign-in · Mac beta</div>
-              <h2>Let an agent sign in. Keep the password.</h2>
+              <p class="lead">
+                Connect an agent you already use, like Claude Code or Codex. It can open and read
+                pages in Oriv. Oriv asks before it reads each website. You can allow 15&nbsp;minutes,
+                1&nbsp;hour or 4&nbsp;hours.
+              </p>
+              <p>
+                Your agent and its AI service receive the text and pictures it reads, even on pages
+                you’re signed in to.
+              </p>
             </div>
+            <div>
+              <p>
+                Agents are off until you turn them on in Settings → AI Agents. They can’t click, type
+                or download, and never see private tabs or passwords.
+              </p>
+              <details>
+                <summary>How do I stop an agent?</summary>
+                <div>
+                  <p>
+                    Each agent works in its own marked tab. Choose Stop there, or press ⌥⌘. to stop
+                    every agent.
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>Use Oriv from Terminal</summary>
+                <div>
+                  <p>
+                    Settings → AI Agents has the line to set up the <code>oriv</code> command.
+                    Oriv asks before it reads a website. Each terminal window gets its own permission.
+                  </p>
+                  <pre><code>oriv open example.com
+oriv find "text"
+oriv picture</code></pre>
+                </div>
+              </details>
+            </div>
+          </div>
+          <div class="sequence">
+            <div class="label">Agent sign-in · Mac beta</div>
+            <h3>Let an agent sign in. Keep the password.</h3>
             <ol>
               <li>A local agent asks to sign in.</li>
               <li>You approve the exact site in your front tab with Touch ID.</li>
               <li>Oriv fills the password or code.</li>
               <li>The agent gets confirmation. The secret stays with you.</li>
             </ol>
+            <p>Sign-in is off by default. It’s never available in private windows.</p>
             <a class="more" href="/passwords/#agents"
               >How agent approval works <span aria-hidden="true">↗</span></a
             >
           </div>
-          <p>Off by default. Never available in private windows.</p>
         </div>
       </section>
       <section id="iphone">

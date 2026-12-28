@@ -75,7 +75,7 @@ for (const dialog of [download, viewer]) {
 
 // Use the largest matching source only when the reader asks for a closer look.
 for (const picture of document.querySelectorAll(
-  ".split,.preview,.aligned picture,.vault,.panel,.slip,.privacy-shot,.preview-phone",
+  ".split,.preview,.aligned picture,.reading picture,.vault,.panel,.slip,.agent-demo picture,.privacy-shot,.preview-phone",
 )) {
   const image = picture.querySelector("img");
   const button = document.createElement("button");
@@ -100,7 +100,10 @@ for (const picture of document.querySelectorAll(
     frame.replaceChildren(full);
     button.focus({ preventScroll: true });
     viewer.showModal();
-    const x = button.matches(".vault") ? 0.3 : button.matches(".shot") ? 0.54 : 0;
+    let x = 0;
+    if (button.matches(".vault")) x = 0.3;
+    if (button.matches(".split,.preview,.aligned .shot")) x = 0.54;
+    if (button.matches(".agent-stop")) x = 1;
     frame.scrollTo(x * (frame.scrollWidth - frame.clientWidth), 0);
   });
 }

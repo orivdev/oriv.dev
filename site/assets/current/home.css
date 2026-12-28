@@ -21,7 +21,6 @@
   --tint: #dcebef;
   --sky: #c8d9df;
   --shade: transparent;
-  --qr: #e5e5e5;
   --width: 1160px;
   --gap: clamp(36px, 6vw, 108px);
   --pad: clamp(64px, 7vw, 116px);
@@ -346,7 +345,6 @@ nav .mobile {
   --tint: #19343e;
   --sky: #102a38;
   --shade: #0a2029cf;
-  --qr: #292929;
   --deep: #09262f;
 }
 @media (prefers-color-scheme: dark) {
@@ -358,7 +356,6 @@ nav .mobile {
     --tint: #19343e;
     --sky: #102a38;
     --shade: #0a2029cf;
-    --qr: #292929;
     --deep: #09262f;
   }
 }
@@ -471,6 +468,7 @@ input:focus-visible + label,
   letter-spacing: -0.045em;
 }
 .shot,
+.excerpt,
 .vault,
 .privacy-shot,
 .slip,
@@ -546,7 +544,7 @@ body:has(#profile2:checked) .follow .p2 {
 }
 .qr {
   max-width: 340px;
-  background: var(--qr);
+  overflow: hidden;
   margin: auto;
   border-radius: 16px;
 }
@@ -660,6 +658,7 @@ body:has(#profile2:checked) .follow .p2 {
     margin-top: -5%;
   }
   .shot,
+  .excerpt,
   .vault {
     border-radius: 10px;
   }
@@ -889,6 +888,10 @@ body:has(#profile2:checked) {
 }
 #profiles .pair {
   grid-template-columns: 4fr 5fr;
+  row-gap: 24px;
+}
+#profiles .pair > div:first-child {
+  grid-row: span 2;
 }
 #profiles .follow {
   border-radius: 13px;
@@ -981,8 +984,27 @@ body:has(#profile2:checked) {
   color: #102f39;
 }
 
-#read details {
-  margin-top: 34px;
+.reading {
+  margin-top: var(--gap);
+}
+.reading .excerpt {
+  margin-block: 22px 10px;
+}
+@media (min-width: 741px) {
+  .reading {
+    align-items: stretch;
+    row-gap: 0;
+  }
+  .reading > div {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    align-items: start;
+  }
+}
+.check {
+  max-width: none;
+  margin-top: 24px;
 }
 /* Passwords */
 #passwords h2 {
@@ -1027,14 +1049,45 @@ body:has(#profile2:checked) {
 .near > div:first-child {
   order: 2;
 }
-.sequence h2 {
-  max-width: 21ch;
+/* AI agents */
+.access {
+  align-items: start;
+}
+#agents pre {
+  font: 500 16px/1.7 ui-monospace, monospace;
+  color: #c3e4e2;
+  margin: 16px 0 0;
+}
+.agent-demo {
+  display: grid;
+  grid-template-columns: clamp(242px, 22vw, 300px) minmax(0, 1fr);
+  gap: clamp(24px, 3.2vw, 48px);
+  align-items: center;
+  margin-top: clamp(24px, 3vw, 44px);
+}
+.agent-window {
+  position: relative;
+}
+/* Line up the close-up with the bottom of the Stop bar in the full window. */
+.agent-stop {
+  position: absolute;
+  left: 59.17%;
+  bottom: 2.3%;
+  transform: translateX(-50%);
+  max-width: min(470px, 74%);
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 100px;
+  box-shadow: 0 4px 16px #06212838;
+}
+.sequence {
+  margin-top: var(--gap);
 }
 .sequence ol {
   display: grid;
   grid-template-columns: 1fr 1.35fr 1.3fr 1.4fr;
   gap: 3.5%;
-  margin: 48px 0 26px;
+  margin: 30px 0 22px;
 }
 .sequence li {
   display: block;
@@ -1047,9 +1100,6 @@ body:has(#profile2:checked) {
   border-bottom: 1px solid #a1c6c980;
   margin-bottom: 16px;
   padding-bottom: 16px;
-}
-#agents .wrap > p {
-  font-size: 16px;
 }
 .waterline {
   isolation: isolate;
@@ -1161,9 +1211,44 @@ footer nav {
     width: 142%;
     margin-left: -42%;
   }
+  /* Show the last three tabs (280 × 152 at y = 288 in the 1440 × 848 window). */
+  .agent-window {
+    width: min(100%, 470px);
+    justify-self: center;
+  }
+  .agent-tab {
+    position: relative;
+    max-width: 300px;
+    margin: auto;
+    aspect-ratio: 280/152;
+  }
+  .agent-tab img {
+    position: absolute;
+    top: -189.47%;
+    left: 0;
+    width: 514.29%;
+  }
+  .agent-stop {
+    position: static;
+    transform: none;
+    max-width: none;
+    margin-top: 16px;
+  }
   .sequence ol {
     grid-template-columns: 1fr 1fr;
     gap: 28px;
+  }
+}
+@media (min-width: 741px) and (max-width: 840px) {
+  header nav {
+    gap: 9px;
+    font-size: 15px;
+  }
+  header .brand {
+    font-size: 26px;
+  }
+  header .navget {
+    padding-inline: 12px;
   }
 }
 @media (max-width: 740px) {
@@ -1222,6 +1307,10 @@ footer nav {
   .fill > div:first-child {
     order: 2;
   }
+  #extensions {
+    order: 3;
+    margin-top: 16px;
+  }
   .example {
     display: block;
     padding: 22px;
@@ -1237,15 +1326,25 @@ footer nav {
   #tabs .split {
     margin: 0;
   }
+  .tidy,
+  .access {
+    gap: 1em;
+  }
   .tidy {
     padding-top: 24px;
-    gap: 6px;
   }
   #read .comparison {
     margin-top: 20px;
   }
-  #read details {
-    margin-top: 20px;
+  .agent-demo {
+    grid-template-columns: 100%;
+    justify-items: center;
+  }
+  .permission {
+    max-width: 300px;
+  }
+  .agent-window {
+    width: min(95vw, 470px);
   }
 
   .workbench {
@@ -1271,7 +1370,7 @@ footer nav {
   }
   .sequence ol {
     display: block;
-    margin: 20px 0 0;
+    margin: 20px 0 12px;
   }
   .sequence li {
     display: flex;

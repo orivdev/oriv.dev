@@ -21,7 +21,6 @@
   --tint: #dcebef;
   --sky: #c8d9df;
   --shade: transparent;
-  --qr: #e5e5e5;
   --width: 1160px;
   --gap: clamp(36px, 6vw, 108px);
   --pad: clamp(64px, 7vw, 116px);
@@ -346,7 +345,6 @@ nav .mobile {
   --tint: #19343e;
   --sky: #102a38;
   --shade: #0a2029cf;
-  --qr: #292929;
   --deep: #09262f;
 }
 @media (prefers-color-scheme: dark) {
@@ -358,7 +356,6 @@ nav .mobile {
     --tint: #19343e;
     --sky: #102a38;
     --shade: #0a2029cf;
-    --qr: #292929;
     --deep: #09262f;
   }
 }
@@ -546,7 +543,7 @@ body:has(#profile2:checked) .follow .p2 {
 }
 .qr {
   max-width: 340px;
-  background: var(--qr);
+  overflow: hidden;
   margin: auto;
   border-radius: 16px;
 }

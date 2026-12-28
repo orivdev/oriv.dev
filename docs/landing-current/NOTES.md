@@ -6,7 +6,8 @@ The tour groups extensions with profiles, and tab recovery with the sidebar. [Re
 
 ## Sources and licences
 
-- The Oriv 1.7.7 captures use sample sites and accounts. The Personal profile and sidebar, Split View, link preview, translation and iPhone password screens use locally cropped and scaled WebP files. The light AutoFill strip appears in both themes because the dark capture has low-contrast text on grey buttons.
+- The Oriv 1.7.7 captures use sample sites and accounts. They cover the Personal profile and sidebar, Split View, link preview, translation, reading tools, agents, Passwords on both devices, and the iPhone tab grid and protection panel. The light AutoFill strip appears in both themes because the dark capture has low-contrast text on grey buttons.
+- The assistant answer and summary come from Apple Intelligence reading the same walking guide. Both are cropped to the panel text. The agent example pairs the permission prompt with the marked tab. The Stop bar is a close-up from that window. At widths up to 1000 CSS pixels, only the sidebar tabs and Stop bar appear beside or below the prompt. Select the tabs to enlarge the full window.
 - [Sea photograph](https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=2400&q=88&fit=max&fm=jpg) from Unsplash, used under the [Unsplash License](https://unsplash.com/license).
 - [Fontsource](https://fontsource.org/) Latin variable WOFF2 files, licensed under the SIL Open Font License 1.1. The repository includes the licences for [Manrope](../../site/assets/current/manrope-OFL.txt) and [DM Sans](../../site/assets/current/dm-sans-OFL.txt).
 
@@ -16,13 +17,15 @@ Each cell shows the original page at `bc7f925` → the extended tour in decimal 
 
 | Viewport | Chromium light | Chromium dark | WebKit light | WebKit dark |
 | --- | ---: | ---: | ---: | ---: |
-| 390 × 844 at 1× | 238 → 228 | 241 → 229 | 192 → 195 | 194 → 196 |
-| 390 × 844 at 3× | 430 → 386 | 435 → 387 | 303 → 304 | 307 → 305 |
-| 1440 × 900 at 1× | 367 → 361 | 370 → 361 | 293 → 293 | 295 → 294 |
-| 1440 × 900 at 2× | 624 → 607 | 619 → 599 | 500 → 495 | 497 → 490 |
+| 390 × 844 at 1× | 238 → 235 | 241 → 235 | 192 → 201 | 194 → 203 |
+| 390 × 844 at 3× | 430 → 395 | 435 → 394 | 303 → 310 | 307 → 312 |
+| 1440 × 900 at 1× | 367 → 369 | 370 → 367 | 293 → 299 | 295 → 300 |
+| 1440 × 900 at 2× | 624 → 616 | 619 → 606 | 500 → 501 | 497 → 496 |
+
+Screenshots below the fold use native lazy loading and local WebP sources. Neither browser requested the assistant, summary or agent pictures before scrolling. Chromium fetched the iPhone protection panel ahead of the viewport.
 
 ## Checks
 
-Chromium and WebKit were tested at 320, 390, 768, 1024, 1440 and 1920 CSS pixels in both themes, with and without JavaScript. Checks included keyboard controls, reduced motion, dialogs and focus, responsive image loading, local links, horizontal overflow and console errors. Chromium also recorded layout shifts and checked contrast, including the text over the sea photograph.
+Chromium and WebKit were tested at 320, 390, 740, 741, 768, 840, 900, 1000, 1001, 1024, 1440 and 1920 CSS pixels in both themes, with and without JavaScript. Checks included keyboard controls, reduced motion, dialogs and focus, theme changes, responsive images, local links, horizontal overflow with details open and closed, and console errors. Chromium recorded zero layout shift on the cold loads and while scrolling through the new pictures. Contrast checks included sampling the sea photograph behind the text. The full-page captures use Chromium at 1×.
 
 The existing [404 page](../../site/404.html) uses JavaScript to route `/pulse/` to the [Oriv Pulse section](../../site/features/index.html#pulse). A directory-listing server bypasses that redirect.

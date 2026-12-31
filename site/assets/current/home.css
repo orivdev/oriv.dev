@@ -1168,6 +1168,51 @@ body:has(#profile2:checked) {
 .closing .sea img {
   object-position: center 33%;
 }
+/* More from Oriv */
+.family {
+  padding-block: 46px 28px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 16px;
+}
+.family h2 {
+  margin: 0;
+  font-size: 32px;
+}
+.family .pair {
+  margin-top: 26px;
+  align-items: stretch;
+}
+.family .pair > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.family-name {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.family h3 {
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+.family-name p,
+.family-note {
+  color: color-mix(in srgb, var(--ink) 78%, var(--paper));
+  font-size: 15px;
+}
+.family a {
+  scroll-margin-block: 1em;
+}
+.family .more {
+  margin-top: auto;
+}
+.family-note {
+  max-width: none;
+  margin-top: 14px;
+  text-wrap: balance;
+}
 footer nav {
   flex-wrap: wrap;
 }
@@ -1427,6 +1472,12 @@ footer nav {
   }
   .closing {
     padding-bottom: 245px;
+  }
+  .family {
+    padding-top: 36px;
+  }
+  .family .pair {
+    row-gap: 24px;
   }
   #dl-modal {
     padding: 24px 16px;

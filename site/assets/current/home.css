@@ -1101,6 +1101,34 @@ body:has(#profile2:checked) {
   margin-bottom: 16px;
   padding-bottom: 16px;
 }
+/* Oriv Pulse */
+#pulse {
+  background: var(--tint);
+}
+#pulse figure {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 544px;
+}
+#pulse figcaption {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 15px;
+}
+@media (min-width: 741px) {
+  #pulse figure {
+    order: -1;
+  }
+}
+@media (max-width: 520px), (min-width: 741px) and (max-width: 1060px) {
+  /* Keep Details, CPU and Memory. */
+  .site-list {
+    aspect-ratio: 374/254;
+  }
+  .site-list img {
+    width: 145.45%;
+  }
+}
 .waterline {
   isolation: isolate;
   position: relative;

@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-dns-prefetch-control" content="off" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oriv Pulse — A performance monitor for Mac</title>
+    <meta
+      name="description"
+      content="See which websites in Oriv Browser are using CPU and memory. Check each app, look back at a slowdown and find out what’s keeping your Mac awake."
+    />
+    <link rel="canonical" href="https://oriv.dev/pulse/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oriv" />
+    <meta property="og:url" content="https://oriv.dev/pulse/" />
+    <meta property="og:title" content="Oriv Pulse — A performance monitor for Mac" />
+    <meta
+      property="og:description"
+      content="See which websites in Oriv Browser are using CPU and memory. Check each app, look back at a slowdown and find out what’s keeping your Mac awake."
+    />
+    <meta property="og:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Oriv — Quiet by design." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oriv Pulse — A performance monitor for Mac" />
+    <meta
+      name="twitter:description"
+      content="See which websites in Oriv Browser are using CPU and memory. Check each app, look back at a slowdown and find out what’s keeping your Mac awake."
+    />
+    <meta name="twitter:image" content="https://oriv.dev/assets/og.jpg" />
+    <meta name="theme-color" content="#c8d9df" />
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/current/manrope.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="preload" href="/assets/current/dm-sans.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="stylesheet" href="/assets/current/home.css" />
+    <link rel="stylesheet" href="/assets/pulse/pulse.css" />
+    <script>
+      try {
+        const theme = localStorage.getItem("oriv-theme");
+        if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <script src="/assets/current/home.js" defer=""></script>
+    <script src="/assets/pulse/release.js" defer=""></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Oriv Pulse",
+        "url": "https://oriv.dev/pulse/",
+        "description": "See which websites in Oriv Browser are using CPU and memory. Check each app, look back at a slowdown and find out what’s keeping your Mac awake.",
+        "operatingSystem": "macOS 26 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "isAccessibleForFree": true,
+        "license": "https://github.com/orivdev/pulse/blob/main/LICENSE",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a href="/" class="brand"
+          ><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42" />Oriv</a
+        ><a href="#activity">Activity</a><a href="#history">History</a><a href="#power">Power</a
+        ><a href="#menu">Menu bar</a><a href="#privacy">Privacy</a
+        ><button type="button" id="theme-toggle" hidden="" aria-label="Switch theme">
+          <svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path></path>
+          </svg></button
+        ><a href="#download" class="navget">Get Pulse ↓</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="opening">
+        <div class="sea">
+          <img
+            src="/assets/current/sea-640.webp"
+            srcset="
+              /assets/current/sea-640.webp   640w,
+              /assets/current/sea-1024.webp 1024w,
+              /assets/current/sea-1600.webp 1600w,
+              /assets/current/sea-2400.webp 2400w
+            "
+            sizes="100vw"
+            width="640"
+            height="427"
+            alt=""
+            fetchpriority="high"
+          />
+        </div>
+        <div class="wrap">
+          <h1>
+            <picture class="pulse-icon">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/icon-dark-96.webp 96w,
+                  /assets/pulse/icon-dark-192.webp 192w
+                "
+                sizes="(max-width: 740px) 52px, 84px" />
+              <img
+                src="/assets/pulse/icon-light-96.webp"
+                srcset="
+                  /assets/pulse/icon-light-96.webp 96w,
+                  /assets/pulse/icon-light-192.webp 192w
+                "
+                sizes="(max-width: 740px) 52px, 84px"
+                width="192"
+                height="192"
+                alt=""
+                fetchpriority="high" />
+            </picture>
+            Oriv Pulse
+          </h1>
+          <p class="lead">
+            See which websites in Oriv Browser are using your Mac’s CPU and memory.
+            Check the rest of your apps, too.
+          </p>
+          <p class="spec">
+            Pulse <span class="pulse-version">1.3.0</span> ·
+            <span class="requirements">macOS 26 or later,</span> <span class="requirements">Apple silicon and Intel</span>
+          </p>
+          <a
+            class="get pulse-download"
+            href="https://github.com/orivdev/pulse/releases/download/v1.3.0/OrivPulse-1.3.0.dmg"
+            ><svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              width="21"
+              height="21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg
+            >Download Pulse for Mac</a
+          >
+          <p class="release-note">
+            Signed and notarized · Free and <a href="https://github.com/orivdev/pulse">open source on GitHub</a>
+          </p>
+          <figure>
+            <picture class="shot websites" data-enlarge="">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/processes-dark-800.webp 800w,
+                  /assets/pulse/processes-dark-1100.webp 1100w,
+                  /assets/pulse/processes-dark-1600.webp 1600w,
+                  /assets/pulse/processes-dark-2000.webp 2000w
+                "
+                sizes="(max-width: 860px) 1100px, (max-width: 1250px) 88vw, 1100px" />
+              <img
+                src="/assets/pulse/processes-light-800.webp"
+                srcset="
+                  /assets/pulse/processes-light-800.webp 800w,
+                  /assets/pulse/processes-light-1100.webp 1100w,
+                  /assets/pulse/processes-light-1600.webp 1600w,
+                  /assets/pulse/processes-light-2000.webp 2000w
+                "
+                sizes="(max-width: 860px) 1100px, (max-width: 1250px) 88vw, 1100px"
+                width="2000"
+                height="608"
+                alt="Pulse shows youtube.com, github.com, developer.apple.com and en.wikipedia.org beside CPU and memory use."
+                fetchpriority="high" />
+            </picture>
+            <figcaption>The readings in these screenshots are examples.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="activity">
+        <div class="wrap">
+          <div class="pair apps">
+            <div>
+              <div class="label">Activity</div>
+              <h2>What’s each app using?</h2>
+              <p class="lead">
+                Pulse groups each app with its helpers. Pick an app to see how much CPU,
+                memory and power it’s using and how that’s changed over time.
+              </p>
+              <p>
+                Switch to Processes to see site names. This works only with regular tabs in Oriv Browser.
+                Private tabs never appear. Pulse keeps the names in memory and leaves them out of history
+                and exports.
+              </p>
+              <p>Pulse works without Oriv Browser, too.</p>
+            </div>
+            <picture class="excerpt app-list" data-enlarge="">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/apps-dark-606.webp 606w,
+                  /assets/pulse/apps-dark-900.webp 900w,
+                  /assets/pulse/apps-dark-1212.webp 1212w
+                "
+                sizes="(max-width: 740px) 600px, (max-width: 1300px) 47vw, 606px" />
+              <img
+                src="/assets/pulse/apps-light-606.webp"
+                srcset="
+                  /assets/pulse/apps-light-606.webp 606w,
+                  /assets/pulse/apps-light-900.webp 900w,
+                  /assets/pulse/apps-light-1212.webp 1212w
+                "
+                sizes="(max-width: 740px) 600px, (max-width: 1300px) 47vw, 606px"
+                width="1212"
+                height="696"
+                alt="Activity lists open apps by CPU use, with Oriv selected above Xcode and Terminal."
+                loading="lazy" />
+            </picture>
+          </div>
+          <div class="pair notes">
+            <div>
+              <h3>How’s the rest of your Mac?</h3>
+              <p>
+                Overview shows memory pressure, free space and network traffic for the whole Mac.
+                Per-app network use isn’t available. macOS hides usage for processes owned by other
+                users or by the system. Pulse marks those rows with a lock.
+              </p>
+            </div>
+            <div>
+              <h3>Quit an app safely.</h3>
+              <p>
+                Quit gives the app a chance to save your work, just like quitting from the Dock.
+                If it stops responding, Force Quit asks you to confirm first. Pulse protects critical
+                system processes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="history">
+        <div class="wrap">
+          <div class="label">History</div>
+          <h2>What happened at 11:32?</h2>
+          <p class="lead">
+            In History, click a moment on a chart to see which apps were busy that minute.
+            At 11:32, Oriv was using the most CPU, followed by Xcode.
+          </p>
+          <div class="timeline">
+            <picture class="shot charts" data-enlarge="">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/history-dark-600.webp 600w,
+                  /assets/pulse/history-dark-970.webp 970w,
+                  /assets/pulse/history-dark-1460.webp 1460w,
+                  /assets/pulse/history-dark-1940.webp 1940w
+                "
+                sizes="(max-width: 740px) 89vw, (max-width: 1300px) 60vw, 810px" />
+              <img
+                src="/assets/pulse/history-light-600.webp"
+                srcset="
+                  /assets/pulse/history-light-600.webp 600w,
+                  /assets/pulse/history-light-970.webp 970w,
+                  /assets/pulse/history-light-1460.webp 1460w,
+                  /assets/pulse/history-light-1940.webp 1940w
+                "
+                sizes="(max-width: 740px) 89vw, (max-width: 1300px) 60vw, 810px"
+                width="1940"
+                height="1300"
+                alt="A day of CPU and memory readings. The shaded gap marks time Pulse didn’t record."
+                loading="lazy" />
+            </picture>
+            <picture class="excerpt minute" data-enlarge="">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/minute-dark-300.webp 300w,
+                  /assets/pulse/minute-dark-600.webp 600w
+                "
+                sizes="300px" />
+              <img
+                src="/assets/pulse/minute-light-300.webp"
+                srcset="
+                  /assets/pulse/minute-light-300.webp 300w,
+                  /assets/pulse/minute-light-600.webp 600w
+                "
+                sizes="300px"
+                width="600"
+                height="960"
+                alt="At 11:32 am the inspector lists Oriv, Xcode, Terminal, Music and Mail in order of CPU use."
+                loading="lazy" />
+            </picture>
+          </div>
+          <div class="pair notes">
+            <div>
+              <h3>Look back a little further.</h3>
+              <p>
+                See the last 24 hours minute by minute. Switch to 7 or 30 days and click an hour
+                to see the apps behind a peak. Export the readings as CSV or JSON.
+              </p>
+            </div>
+            <div>
+              <h3>Why the gap?</h3>
+              <p>
+                Pulse records while it’s running. If your Mac sleeps, or you pause or quit Pulse,
+                the chart leaves that time blank.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="power">
+        <div class="wrap">
+          <div class="pair energy">
+            <div>
+              <div class="label">Power</div>
+              <h2>What’s keeping your Mac awake?</h2>
+              <p class="lead">
+                A video playing in a tab can keep your display on. Look in Power to find
+                the app responsible and see how long it’s kept your Mac or display awake.
+              </p>
+              <picture class="excerpt awake" data-enlarge="">
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/pulse/awake-dark-361.webp 361w,
+                    /assets/pulse/awake-dark-722.webp 722w
+                  "
+                  sizes="361px" />
+                <img
+                  src="/assets/pulse/awake-light-361.webp"
+                  srcset="
+                    /assets/pulse/awake-light-361.webp 361w,
+                    /assets/pulse/awake-light-722.webp 722w
+                  "
+                  sizes="361px"
+                  width="722"
+                  height="270"
+                  alt="The Power panel shows that Oriv is keeping the display on while playing video."
+                  loading="lazy" />
+              </picture>
+            </div>
+            <div>
+              <picture class="shot battery" data-enlarge="">
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/pulse/power-dark-600.webp 600w,
+                    /assets/pulse/power-dark-970.webp 970w,
+                    /assets/pulse/power-dark-1460.webp 1460w,
+                    /assets/pulse/power-dark-1940.webp 1940w
+                  "
+                  sizes="(max-width: 740px) 89vw, (max-width: 1300px) 47vw, 620px" />
+                <img
+                  src="/assets/pulse/power-light-600.webp"
+                  srcset="
+                    /assets/pulse/power-light-600.webp 600w,
+                    /assets/pulse/power-light-970.webp 970w,
+                    /assets/pulse/power-light-1460.webp 1460w,
+                    /assets/pulse/power-light-1940.webp 1940w
+                  "
+                  sizes="(max-width: 740px) 89vw, (max-width: 1300px) 47vw, 620px"
+                  width="1940"
+                  height="1188"
+                  alt="MacBook power use and battery level over a day, with a gap overnight."
+                  loading="lazy" />
+              </picture>
+              <p>
+                Whole-Mac power and battery details need a MacBook. Pulse uses the battery’s meter
+                to show average power over the last minute.
+              </p>
+              <p>
+                For individual apps, macOS estimates power use. That covers CPU work and leaves out
+                the display and most graphics work.
+              </p>
+            </div>
+          </div>
+          <div class="pair notes">
+            <div>
+              <h3>Get a heads-up.</h3>
+              <p>
+                Choose how high CPU use has to get, and for how long, before Pulse alerts you.
+                It can also warn you about memory pressure. Set quiet hours or mute just one app.
+              </p>
+            </div>
+            <div>
+              <h3>Find space on your disk.</h3>
+              <p>
+                Check caches, logs and developer files in Storage, or find files over 100 MB in a
+                folder you choose. Pulse scans only when you ask. Pick what goes to the Trash,
+                then confirm.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="menu">
+        <div class="wrap">
+          <div class="pair">
+            <div>
+              <div class="label">Menu bar</div>
+              <h2>Leave the window closed.</h2>
+              <p class="lead">
+                Keep CPU and memory in the menu bar, side by side or stacked. Or watch a little
+                graph of the last 75 seconds of CPU use.
+              </p>
+              <p>
+                Click to see the top five apps by CPU, memory or power. The list holds still
+                while your pointer is over it. Click an app to open it in Activity.
+              </p>
+              <details>
+                <summary>Take a break from monitoring</summary>
+                <div>
+                  <p>Pause for an hour, four hours or until you resume, right from the menu bar.</p>
+                </div>
+              </details>
+            </div>
+            <div class="waterline">
+              <div class="sea">
+                <img
+                  src="/assets/current/sea-640.webp"
+                  srcset="
+                    /assets/current/sea-640.webp   640w,
+                    /assets/current/sea-1024.webp 1024w,
+                    /assets/current/sea-1600.webp 1600w,
+                    /assets/current/sea-2400.webp 2400w
+                  "
+                  sizes="100vw"
+                  width="640"
+                  height="427"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+              <picture class="excerpt dropdown" data-enlarge="">
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="
+                    /assets/pulse/menu-dark-364.webp 364w,
+                    /assets/pulse/menu-dark-728.webp 728w
+                  "
+                  sizes="364px" />
+                <img
+                  src="/assets/pulse/menu-light-364.webp"
+                  srcset="
+                    /assets/pulse/menu-light-364.webp 364w,
+                    /assets/pulse/menu-light-728.webp 728w
+                  "
+                  sizes="364px"
+                  width="728"
+                  height="750"
+                  alt="The Pulse menu shows a CPU trend, memory breakdown, network speeds, battery and the busiest apps."
+                  loading="lazy" />
+              </picture>
+            </div>
+          </div>
+          <div class="pair widget">
+            <picture class="excerpt status" data-enlarge="">
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="
+                  /assets/pulse/widget-dark-344.webp 344w,
+                  /assets/pulse/widget-dark-688.webp 688w
+                "
+                sizes="344px" />
+              <img
+                src="/assets/pulse/widget-light-344.webp"
+                srcset="
+                  /assets/pulse/widget-light-344.webp 344w,
+                  /assets/pulse/widget-light-688.webp 688w
+                "
+                sizes="344px"
+                width="688"
+                height="328"
+                alt="The medium Mac Status widget shows CPU, memory, free space and battery level."
+                loading="lazy" />
+            </picture>
+            <div>
+              <h3>On your desktop, too.</h3>
+              <p>
+                Add the small or medium Mac Status widget. macOS decides when it refreshes,
+                usually about every 15 minutes. A Control Center button opens Pulse.
+              </p>
+              <details>
+                <summary>Use Pulse with Shortcuts</summary>
+                <div>
+                  <p>
+                    Get your Mac’s status, find the top app or pause and resume monitoring.
+                    Quit Top App asks first.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="privacy">
+        <div class="wrap pair">
+          <div>
+            <div class="label">Privacy</div>
+            <h2>Your history stays on your Mac.</h2>
+            <p class="lead">No account, analytics or tracking. Pulse only goes online for updates.</p>
+            <p>
+              In Settings → Privacy, see Pulse’s own connections or turn on Offline mode to block
+              even update checks. Delete your history or turn off recording and keep the live readings.
+            </p>
+            <details>
+              <summary>How long does Pulse keep history?</summary>
+              <div>
+                <p>
+                  Hourly summaries, alerts and app launches stay for 30 days by default.
+                  Choose 7 days, 90 days or a year instead. A shorter setting removes older history right away.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>What runs in the background?</summary>
+              <div>
+                <p>
+                  With the window and panel closed, Pulse checks each process every 15 seconds.
+                  Menu bar readings still update every 5 seconds. You can check Pulse’s own CPU and
+                  memory use in Settings → Privacy.
+                </p>
+              </div>
+            </details>
+          </div>
+          <div>
+            <h3>How much does Pulse use?</h3>
+            <p>
+              On an M2 Pro, the release build monitored about 650 processes with sampling set to
+              five seconds. These figures are approximate.
+            </p>
+            <table>
+              <thead>
+                <tr><th scope="col">Pulse view</th><th scope="col">CPU</th><th scope="col">Memory</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Menu bar, icon only</th><td>0.12%</td><td>21 MB</td></tr>
+                <tr><th scope="row">Menu bar, CPU and memory</th><td>0.3%</td><td>21 MB</td></tr>
+                <tr><th scope="row">Overview</th><td>0.9%</td><td>41 MB</td></tr>
+                <tr><th scope="row">Activity → Apps</th><td>0.8%</td><td>65 MB</td></tr>
+                <tr><th scope="row">Activity → Processes</th><td>1.9%</td><td>77 MB</td></tr>
+              </tbody>
+            </table>
+            <p class="fine">
+              CPU is the share of one core averaged over several minutes. Memory is the physical footprint.
+              The menu bar figures are from before opening a window. After you close it, macOS keeps
+              some of that memory until you restart Pulse.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="download" class="closing">
+        <div class="sea">
+          <img
+            src="/assets/current/sea-640.webp"
+            srcset="
+              /assets/current/sea-640.webp   640w,
+              /assets/current/sea-1024.webp 1024w,
+              /assets/current/sea-1600.webp 1600w,
+              /assets/current/sea-2400.webp 2400w
+            "
+            sizes="100vw"
+            width="640"
+            height="427"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+        <div class="wrap">
+          <picture class="pulse-icon">
+            <source
+              media="(prefers-color-scheme: dark)"
+              srcset="
+                /assets/pulse/icon-dark-96.webp 96w,
+                /assets/pulse/icon-dark-192.webp 192w
+              "
+              sizes="84px" />
+            <img
+              src="/assets/pulse/icon-light-96.webp"
+              srcset="
+                /assets/pulse/icon-light-96.webp 96w,
+                /assets/pulse/icon-light-192.webp 192w
+              "
+              sizes="84px"
+              width="192"
+              height="192"
+              alt=""
+              loading="lazy" />
+          </picture>
+          <h2>Get Oriv Pulse.</h2>
+          <a
+            class="get pulse-download"
+            href="https://github.com/orivdev/pulse/releases/download/v1.3.0/OrivPulse-1.3.0.dmg"
+            ><svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              width="21"
+              height="21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"></path></svg
+            >Download Pulse for Mac</a
+          >
+          <p>
+            Pulse <span class="pulse-version">1.3.0</span> ·
+            <span class="requirements">macOS 26 or later,</span> <span class="requirements">Apple silicon and Intel</span>
+          </p>
+          <p>
+            Signed and notarized DMG · Free and <a href="https://github.com/orivdev/pulse">open source on GitHub</a>
+          </p>
+        </div>
+      </section>
+      <section class="family">
+        <div class="wrap">
+          <h2>More from Oriv</h2>
+          <p><a href="/">Oriv Browser</a> · A private browser for Mac and iPhone.</p>
+          <p>
+            <a href="https://github.com/orivdev/board">Oriv Board</a> · <strong>Early alpha</strong> ·
+            Follow coding projects from Mac or iPhone. No download yet. Build from source.
+          </p>
+          <p>
+            <a href="https://github.com/orivdev/layer">Oriv Layer</a> · <strong>Early alpha</strong> ·
+            Queue heavy jobs from coding agents. No download yet. Build from source.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <nav class="wrap" aria-label="Footer">
+        <a class="brand" href="/"
+          ><img class="mark" src="/assets/Oriv-Mark.svg" alt="" width="42" height="42" />Oriv</a
+        ><a href="/features/">Features</a><a href="/passwords/">Passwords</a><a href="/privacy/">Privacy</a
+        ><a href="/support/">Support</a><a href="/pulse/">Pulse</a
+        ><a href="https://github.com/orivdev/pulse">GitHub ↗</a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,276 @@
+/* The opening and closing share the home page's sea and type. */
+h1 {
+  display: flex;
+  gap: 0.24em;
+  align-items: center;
+  justify-content: center;
+}
+.pulse-icon {
+  width: 84px;
+}
+h1 .pulse-icon {
+  width: 1em;
+}
+#opening {
+  background: var(--sky);
+}
+/* Keep the horizon below the download details as the text wraps. */
+#opening .sea,
+#opening:before {
+  top: auto;
+  bottom: 0;
+  height: calc(min(88vw, 1100px) * 304 / 1000 + 280px);
+}
+#opening .sea img {
+  object-position: center 43%;
+}
+#opening:before {
+  background:
+    linear-gradient(var(--sky), color-mix(in srgb, var(--sky) 90%, transparent) 140px, var(--shade) 195px, transparent 320px),
+    linear-gradient(transparent 64%, var(--paper) 95%);
+}
+#opening .lead {
+  max-width: 48ch;
+  text-wrap: balance;
+}
+.release-note {
+  margin: 14px auto 0;
+  font-weight: 600;
+  font-size: 15px;
+}
+#opening figure {
+  width: min(88vw, 1100px);
+  margin: clamp(40px, 4vw, 66px) auto 0;
+}
+.websites {
+  border-radius: 22px;
+}
+figcaption,
+.fine {
+  font-size: 15px;
+}
+figcaption {
+  margin-top: 22px;
+}
+/* Activity, one selected minute, and Power */
+.apps,
+.energy {
+  grid-template-columns: 1fr 1.25fr;
+}
+.apps h2,
+.energy h2,
+#menu h2,
+#privacy h2 {
+  font-size: clamp(40px, 4vw, 66px);
+}
+.notes {
+  padding-top: 38px;
+  border-top: 1px solid var(--rule);
+  align-items: start;
+}
+#history {
+  background: var(--deep, #10343e);
+  color: #edf7f7;
+}
+#history .lead {
+  max-width: 61ch;
+}
+.timeline {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(25vw, 300px);
+  align-items: center;
+  gap: 3%;
+}
+.minute,
+.dropdown,
+.status {
+  margin-inline: auto;
+}
+.timeline + .notes {
+  border: 0;
+  margin-top: 10px;
+}
+.awake {
+  max-width: 361px;
+  margin: 28px 0 0;
+}
+.battery {
+  margin-bottom: 28px;
+}
+#menu {
+  background: var(--tint);
+}
+#menu .waterline {
+  padding: 9% 6%;
+}
+.dropdown {
+  max-width: 364px;
+}
+.status {
+  max-width: 344px;
+}
+#privacy {
+  background: var(--paper);
+}
+#privacy .pair {
+  align-items: start;
+}
+table {
+  margin-block: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.94em;
+}
+th,
+td {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 10px;
+  text-align: right;
+}
+th:first-child {
+  text-align: left;
+}
+tbody th {
+  font-weight: 450;
+}
+td,
+th + th {
+  padding-left: 14px;
+  white-space: nowrap;
+}
+.closing .pulse-icon {
+  margin: 0 auto 22px;
+}
+.closing p,
+.spec,
+.release-note {
+  text-wrap: balance;
+}
+.requirements {
+  white-space: nowrap;
+}
+.family {
+  font-size: 16px;
+  padding-block: 46px;
+}
+.family h2 {
+  font-size: 32px;
+}
+.family p {
+  max-width: none;
+  margin: 10px 0 0;
+}
+.family a {
+  font-weight: 700;
+}
+footer .wrap {
+  border-top: 1px solid var(--rule);
+}
+@media (max-width: 960px) {
+  .timeline {
+    grid-template-columns: minmax(0, 1fr) 245px;
+  }
+  .apps,
+  .energy {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* Keep the site names and both usage columns in view on a narrow screen. */
+@media (max-width: 860px) {
+  #opening .sea,
+  #opening:before {
+    height: calc(min(90vw, 460px) * 254 / 374 + 240px);
+  }
+  #opening .sea img {
+    object-position: center 15%;
+  }
+  #opening figure {
+    width: min(90vw, 460px);
+  }
+  .websites {
+    aspect-ratio: 374/254;
+    position: relative;
+    border-radius: 14px;
+  }
+  .websites img {
+    position: absolute;
+    width: 267.38%;
+    left: -121.39%;
+    top: -19.69%;
+  }
+}
+@media (max-width: 740px) {
+  h1 {
+    font-size: clamp(40px, 11.5vw, 64px);
+  }
+  #opening .spec,
+  .release-note {
+    width: 88%;
+    font-size: 14px;
+  }
+  #opening figure {
+    margin-top: 32px;
+  }
+  figcaption {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+  .apps h2,
+  .energy h2,
+  #menu h2,
+  #privacy h2 {
+    font-size: clamp(36px, 9.6vw, 59px);
+  }
+  .apps,
+  .energy,
+  .timeline {
+    grid-template-columns: 100%;
+  }
+  .notes {
+    padding-top: 28px;
+    gap: 28px;
+  }
+  .timeline {
+    margin-top: 26px;
+    gap: 20px;
+  }
+  .minute {
+    max-width: 300px;
+  }
+  .awake {
+    margin: 24px auto 0;
+  }
+  .widget {
+    gap: 24px;
+  }
+  .widget > div {
+    order: -1;
+  }
+  #menu .waterline {
+    padding-inline: 5%;
+  }
+  #privacy .pair {
+    gap: 36px;
+  }
+  .family {
+    padding-block: 36px 12px;
+  }
+  footer .wrap {
+    padding-top: 20px;
+  }
+}
+@media (max-width: 500px), (min-width: 741px) and (max-width: 1050px) {
+  /* Crop the Apps table to Name, CPU and Memory. */
+  .app-list {
+    aspect-ratio: 428/298;
+    position: relative;
+  }
+  .app-list img {
+    position: absolute;
+    width: 141.59%;
+    top: -16.78%;
+    left: 0;
+  }
+}

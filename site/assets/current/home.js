@@ -59,7 +59,7 @@ viewer.innerHTML =
   '<form method="dialog"><button autofocus>Close</button></form><div tabindex="0" role="region" aria-label="Scroll to inspect the screenshot"></div>';
 document.body.append(viewer);
 const frame = viewer.querySelector("div");
-for (const dialog of [download, viewer]) {
+for (const dialog of document.querySelectorAll("dialog")) {
   dialog.addEventListener("click", (event) => {
     if (event.target !== dialog) return;
     const box = dialog.getBoundingClientRect();
@@ -75,7 +75,7 @@ for (const dialog of [download, viewer]) {
 
 // Use the largest matching source only when the reader asks for a closer look.
 for (const picture of document.querySelectorAll(
-  ".split,.preview,.aligned picture,.reading picture,.vault,.panel,.slip,.agent-demo picture,.privacy-shot,.preview-phone",
+  ".split,.preview,.aligned picture,.reading picture,.vault,.panel,.slip,.agent-demo picture,.privacy-shot,.preview-phone,picture[data-enlarge]",
 )) {
   const image = picture.querySelector("img");
   const button = document.createElement("button");
@@ -103,6 +103,7 @@ for (const picture of document.querySelectorAll(
     let x = 0;
     if (button.matches(".vault")) x = 0.3;
     if (button.matches(".split,.preview,.aligned .shot")) x = 0.54;
+    if (button.matches(".websites")) x = 0.56;
     if (button.matches(".agent-stop")) x = 1;
     frame.scrollTo(x * (frame.scrollWidth - frame.clientWidth), 0);
   });

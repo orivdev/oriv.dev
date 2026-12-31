@@ -178,7 +178,7 @@
                 sizes="(max-width: 860px) 1100px, (max-width: 1250px) 88vw, 1100px"
                 width="2000"
                 height="608"
-                alt="Pulse shows youtube.com, github.com, developer.apple.com and en.wikipedia.org beside CPU and memory use."
+                alt="Pulse lists eight websites open in Oriv, with youtube.com using the most CPU and memory."
                 fetchpriority="high" />
             </picture>
             <figcaption>The readings in these screenshots are examples.</figcaption>
@@ -522,6 +522,17 @@
               </div>
             </details>
             <details>
+              <summary>How does Pulse know the website?</summary>
+              <div>
+                <p>
+                  While Pulse runs, Oriv keeps a small list of its regular tabs’ site names, such as github.com,
+                  on your Mac for Pulse to read. Page titles, full addresses, browsing history and private tabs
+                  stay out of it. Oriv removes the list when either app quits, or the next time it opens
+                  after an unexpected stop.
+                </p>
+              </div>
+            </details>
+            <details>
               <summary>What runs in the background?</summary>
               <div>
                 <p>
@@ -553,7 +564,8 @@
             <p class="fine">
               CPU is the share of one core averaged over several minutes. Memory is the physical footprint.
               The menu bar figures are from before opening a window. After you close it, macOS keeps
-              some of that memory until you restart Pulse.
+              some of that memory until you restart Pulse. In everyday use on an M4 Pro, Pulse
+              levelled off at about 155 MB.
             </p>
           </div>
         </div>

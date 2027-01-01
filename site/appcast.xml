@@ -6,6 +6,16 @@
     <description>Updates for Oriv for Mac.</description>
     <language>en</language>
     <item>
+      <title>Oriv 1.7.8</title>
+      <pubDate>Fri, 01 Jan 2027 19:14:29 GMT</pubDate>
+      <sparkle:version>117</sparkle:version>
+      <sparkle:shortVersionString>1.7.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/orivdev/browser/releases/tag/v1.7.8</sparkle:fullReleaseNotesLink>
+      <description>&lt;style&gt;:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:0 4px}ul{padding-left:18px;margin:6px 0}li{margin:4px 0}p{margin:6px 0}code{font:12px ui-monospace,monospace}&lt;/style&gt;&lt;p&gt;Links from other apps now open in the window you're already using.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Links from other apps&lt;/strong&gt; open as a private tab in your current profile, on Mac and iPhone. The separate private window on Mac, which could disappear until you reopened Oriv, is gone, and so is the separate tab group on iPhone. You still start signed out, and each link gets its own temporary cookies.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Opened privately.&lt;/strong&gt; The bar at the top belongs to that one tab. &lt;strong&gt;Keep Private&lt;/strong&gt; hides it. &lt;strong&gt;Move to…&lt;/strong&gt; opens the page as a normal tab in the profile you pick.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Move any private tab to a profile.&lt;/strong&gt; On Mac, right-click a private tab in the sidebar and choose &lt;strong&gt;Move to Profile&lt;/strong&gt;. On iPhone, use the same item in the tab's menu, where you can also move it to another profile and keep it private. Oriv opens the address again with that profile's sign-ins, and asks first if you'd lose text you typed or a private download.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On Mac,&lt;/strong&gt; a link from another app no longer closes and reopens Oriv's window, or takes it out of full screen. Clicking Oriv in the Dock always brings back a window.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On Mac,&lt;/strong&gt; a page handed off from your iPhone opens even when Oriv isn't running or its window is closed.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;On Mac,&lt;/strong&gt; Control-Return opens the menu of the selected tab in the sidebar.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/orivdev/browser/releases/download/v1.7.8/Oriv-1.7.8-macOS.dmg" length="22821847" type="application/octet-stream" sparkle:edSignature="kqnriuFeLnn92AdjHlu4UIle/vdgRYahoNgDL+zdyXGeMAyo2JWJ9dzb8HwGw3pHOBiBfnP6HRKmfZtFmLbUBQ==" />
+    </item>
+    <item>
       <title>Oriv 1.7.7</title>
       <pubDate>Sun, 27 Dec 2026 02:52:45 GMT</pubDate>
       <sparkle:version>116</sparkle:version>
